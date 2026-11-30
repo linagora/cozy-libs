@@ -19,6 +19,13 @@ const defaultValue = Object.freeze({
   recents: noop,
   requestLink: noop
 })
+// Until DataProxy is ready, or known to be unavailable
+const startingValue = Object.freeze({
+  ...defaultValue,
+  dataProxyServicesAvailable: undefined
+})
+
+const DATAPROXY_READY_TIMEOUT = 10000
 
 export const DataProxyContext = React.createContext(defaultValue)
 
@@ -163,6 +170,8 @@ export const DataProxyProvider = React.memo(
       const ifr = document.getElementById('DataProxy')
       const remote = Comlink.wrap(Comlink.windowEndpoint(ifr.contentWindow))
       setDataProxyCom(() => remote)
+      // It may have been set to false by the timeout
+      setDataProxyServicesAvailable(true)
     }, [setDataProxyCom])
 
     const onReceiveMessage = useCallback(
@@ -240,6 +249,15 @@ export const DataProxyProvider = React.memo(
       }
     }, [dataProxyCom, client, dataProxyServicesAvailable, options])
 
+    useEffect(() => {
+      if (!iframeUrl || dataProxy) return
+      const timeout = setTimeout(() => {
+        log.error('DataProxy not ready, dataproxy features will be disabled')
+        setDataProxyServicesAvailable(false)
+      }, DATAPROXY_READY_TIMEOUT)
+      return () => clearTimeout(timeout)
+    }, [iframeUrl, dataProxy])
+
     // eslint-disable-next-line react-hooks/preserve-manual-memoization
     const reloadIframe = useCallback(() => {
       setIframeVersion(v => v + 1)
@@ -249,7 +267,12 @@ export const DataProxyProvider = React.memo(
     const iframeKey = `${iframeUrl}::${iframeVersion}` // Useful to force iframe reload when key change
 
     return (
-      <DataProxyContext.Provider value={dataProxy || defaultValue}>
+      <DataProxyContext.Provider
+        value={
+          dataProxy ||
+          (dataProxyServicesAvailable === false ? defaultValue : startingValue)
+        }
+      >
         {children ?? null}
         <ErrorBoundary>
           {iframeUrl ? (
