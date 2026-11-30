@@ -53,8 +53,8 @@ const SearchBarDesktop = ({
 
     if (ev.key === 'Enter') {
       ev.preventDefault()
-      if (selectedIndex !== undefined) {
-        const onClickFn = results?.[selectedIndex]?.onClick
+      const onClickFn = results?.[selectedIndex]?.onClick
+      if (onClickFn) {
         onClear()
         onClickFn()
       }
