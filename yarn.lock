@@ -18594,6 +18594,7 @@ __metadata:
     "@babel/cli": "npm:7.16.8"
     "@babel/core": "npm:7.16.12"
     "@linagora/twake-icons": "npm:^2.6.6"
+    "@testing-library/react-hooks": "npm:8.0.1"
     babel-plugin-inline-react-svg: "npm:1.1.2"
     babel-plugin-module-resolver: "npm:^4.0.0"
     babel-plugin-tsconfig-paths: "npm:^1.0.3"
