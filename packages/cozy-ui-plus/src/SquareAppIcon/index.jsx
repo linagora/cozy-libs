@@ -37,8 +37,7 @@ const useStyles = makeStyles(theme => ({
     height: '2.375rem',
     [theme.breakpoints.down('sm')]: {
       width: '3.75rem',
-      margin: '0.25rem 0.25rem 0 0.25rem',
-      height: '2rem'
+      margin: '0.25rem 0.25rem 0 0.25rem'
     }
   },
   squareAppIconGhost: {
