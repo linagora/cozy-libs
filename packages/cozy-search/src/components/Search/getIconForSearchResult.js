@@ -81,6 +81,11 @@ export const getDriveMimeTypeIcon = (file, { isEncrypted = false } = {}) => {
     return FileTypeNote
   } else if (isDocs(file)) {
     return IconDocs
+  } else if (name?.endsWith('.cozy-note')) {
+    // The hits of the stack have no metadata
+    return FileTypeNote
+  } else if (name?.endsWith('.docs-note')) {
+    return IconDocs
   } else {
     const iconsByMimeType = {
       audio: FileTypeAudio,

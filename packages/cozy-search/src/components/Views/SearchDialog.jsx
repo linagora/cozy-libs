@@ -47,10 +47,10 @@ const SearchDialog = () => {
   )
 }
 
-const SearchDialogWithProviders = () => {
+const SearchDialogWithProviders = ({ searchOptions = {} }) => {
   return (
     <CozyTheme variant="normal">
-      <SearchProvider>
+      <SearchProvider searchOptions={searchOptions}>
         <SearchDialog />
       </SearchProvider>
     </CozyTheme>

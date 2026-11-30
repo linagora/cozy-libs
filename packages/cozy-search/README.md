@@ -48,6 +48,14 @@ const AppBarSearch = () => {
 export default AppBarSearch
 ```
 
+By default, the search uses DataProxy. To search the files with the stack, which needs `FileCollection.search` in cozy-client, set `stackSearch`:
+
+```jsx
+<AssistantDesktop searchOptions={{ stackSearch: true }} />
+```
+
+`SearchDialog` has the same option.
+
 ### On mobile
 
 The search is a dialog. Create a route for it and open it when you want:

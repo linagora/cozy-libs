@@ -6,6 +6,7 @@ import { useDataProxy } from 'cozy-dataproxy-lib'
 import Minilog from 'cozy-minilog'
 
 import { getIconForSearchResult } from './getIconForSearchResult'
+import { searchFilesOnStack } from './searchFiles'
 
 const log = Minilog('🔍 [useFetchResult]')
 
@@ -31,6 +32,9 @@ const searchWithRetry = async (dataProxy, searchValue, options = {}) => {
   return []
 }
 
+const isFilesSearched = ({ doctypes }) =>
+  !doctypes?.length || doctypes.includes('io.cozy.files')
+
 export const useFetchResult = (searchValue, searchOptions = {}) => {
   const client = useClient()
   const navigate = useNavigate()
@@ -42,19 +46,34 @@ export const useFetchResult = (searchValue, searchOptions = {}) => {
   const dataProxy = useDataProxy()
 
   useEffect(() => {
-    const fetch = async (searchValue, searchOptions) => {
-      if (!dataProxy.dataProxyServicesAvailable) {
-        log.log('DataProxy services are not available. Skipping search...')
-        return
-      }
-
+    const fetch = async (searchValue, { stackSearch, ...searchOptions }) => {
       setState({ isLoading: true, results: null, searchValue })
 
-      const searchResults = await searchWithRetry(
-        dataProxy,
-        searchValue,
-        searchOptions
-      )
+      let searchResults = null
+      if (stackSearch && isFilesSearched(searchOptions)) {
+        try {
+          searchResults = await searchFilesOnStack(client, searchValue)
+        } catch (err) {
+          log.error('Stack search failed, falling back on DataProxy', err)
+        }
+      }
+      if (searchResults === null) {
+        if (!dataProxy.dataProxyServicesAvailable) {
+          log.log('DataProxy services are not available. Skipping search...')
+          setState({
+            isLoading: false,
+            results: [],
+            searchValue,
+            pendingDataProxy: true
+          })
+          return
+        }
+        searchResults = await searchWithRetry(
+          dataProxy,
+          searchValue,
+          searchOptions
+        )
+      }
 
       const results = searchResults.map(r => {
         // Begin Retrocompatibility code, to be removed when following PR is merged: https://github.com/cozy/cozy-web-data-proxy/pull/10
@@ -90,17 +109,31 @@ export const useFetchResult = (searchValue, searchOptions = {}) => {
     }
 
     if (searchValue) {
-      if (searchValue !== state.searchValue) {
+      if (
+        searchValue !== state.searchValue ||
+        (state.pendingDataProxy && dataProxy.dataProxyServicesAvailable)
+      ) {
         fetch(searchValue, searchOptions)
       }
-    } else {
+    } else if (state.searchValue) {
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setState({ isLoading: true, results: null, searchValue: null })
     }
-  }, [dataProxy, searchValue, state.searchValue, setState])
+  }, [
+    client,
+    dataProxy,
+    navigate,
+    searchOptions,
+    searchValue,
+    state.searchValue,
+    state.pendingDataProxy
+  ])
+
+  const isDataProxyStarting =
+    state.pendingDataProxy && dataProxy.dataProxyServicesAvailable === undefined
 
   return {
-    isLoading: state.isLoading,
+    isLoading: isDataProxyStarting || state.isLoading,
     results: state.results
   }
 }
