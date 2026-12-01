@@ -59,8 +59,6 @@ exports[`The example works 1`] = `
     <style type="text/css">
       @media only screen and (min-width:480px) {
         .mj-column-per-100 { width:100% !important; max-width: 100%; }
-.mj-column-per-49 { width:49.5% !important; max-width: 49.5%; }
-.mj-column-per-1 { width:1% !important; max-width: 1%; }
 .mj-column-per-50 { width:50% !important; max-width: 50%; }
       }
     </style>
@@ -594,40 +592,21 @@ exports[`The example works 1`] = `
         <tr>
       
             <td
-               class="" style="width:600px;"
+               class="" style="vertical-align:top;width:600px;"
             >
           <![endif]-->
             
       <div
-         class="mj-column-per-100 outlook-group-fix" style="font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;"
-      >
-        <!--[if mso | IE]>
-        <table  role="presentation" border="0" cellpadding="0" cellspacing="0">
-          <tr>
-        
-              <td
-                 style="vertical-align:top;width:297px;"
-              >
-              <![endif]-->
-                
-      <div
-         class="mj-column-per-49 outlook-group-fix" style="font-size:13px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:49.5%;"
+         class="mj-column-per-100 outlook-group-fix" style="font-size:13px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;"
       >
         
       <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"
-      >
-        <tbody>
-          <tr>
-            <td  style="vertical-align:top;padding:0;">
-              
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%"
+         border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%"
       >
         
             <tr>
               <td
-                 align="right" vertical-align="middle" style="font-size:0px;padding:0;word-break:break-word;"
+                 align="center" vertical-align="middle" style="font-size:0px;padding:0;word-break:break-word;"
               >
                 
       <table
@@ -638,109 +617,7 @@ exports[`The example works 1`] = `
              align="center" bgcolor="transparent" role="presentation" style="border:none;border-radius:3px;cursor:auto;padding:10px 8px;background:transparent;" valign="middle"
           >
             <a
-               href="https://blog.cozy.io/en/" style="background:transparent;color:#0a84ff;font-family:inter,Arial;font-size:12px;font-weight:bold;line-height:1.5;Margin:0;text-decoration:none;text-transform:none;" target="_blank"
-            >
-              Twake Workplace's blog
-            </a>
-          </td>
-        </tr>
-      </table>
-    
-              </td>
-            </tr>
-          
-      </table>
-    
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    
-      </div>
-    
-              <!--[if mso | IE]>
-              </td>
-              
-              <td
-                 style="vertical-align:top;width:6px;"
-              >
-              <![endif]-->
-                
-      <div
-         class="mj-column-per-1 outlook-group-fix" style="font-size:13px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:1%;"
-      >
-        
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"
-      >
-        <tbody>
-          <tr>
-            <td  style="vertical-align:top;padding:0;">
-              
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%"
-      >
-        
-            <tr>
-              <td
-                 align="center" style="font-size:0px;padding:5px 0;word-break:break-word;"
-              >
-                
-      <div
-         style="font-family:inter,Arial;font-size:16px;line-height:1.5;text-align:center;color:#95999d;"
-      >
-        |
-      </div>
-    
-              </td>
-            </tr>
-          
-      </table>
-    
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    
-      </div>
-    
-              <!--[if mso | IE]>
-              </td>
-              
-              <td
-                 style="vertical-align:top;width:297px;"
-              >
-              <![endif]-->
-                
-      <div
-         class="mj-column-per-49 outlook-group-fix" style="font-size:13px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:49.5%;"
-      >
-        
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"
-      >
-        <tbody>
-          <tr>
-            <td  style="vertical-align:top;padding:0;">
-              
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%"
-      >
-        
-            <tr>
-              <td
-                 align="left" vertical-align="middle" style="font-size:0px;padding:0;word-break:break-word;"
-              >
-                
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;line-height:100%;"
-      >
-        <tr>
-          <td
-             align="center" bgcolor="transparent" role="presentation" style="border:none;border-radius:3px;cursor:auto;padding:10px 8px;background:transparent;" valign="middle"
-          >
-            <a
-               href="https://help.cozy.io/" style="background:transparent;color:#0a84ff;font-family:inter,Arial;font-size:12px;font-weight:bold;line-height:1.5;Margin:0;text-decoration:none;text-transform:none;" target="_blank"
+               href="https://twake-academy.twake.app/en/" style="background:transparent;color:#0a84ff;font-family:inter,Arial;font-size:12px;font-weight:bold;line-height:1.5;Margin:0;text-decoration:none;text-transform:none;" target="_blank"
             >
               Help &amp; support
             </a>
@@ -753,19 +630,6 @@ exports[`The example works 1`] = `
           
       </table>
     
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    
-      </div>
-    
-              <!--[if mso | IE]>
-              </td>
-              
-          </tr>
-          </table>
-        <![endif]-->
       </div>
     
           <!--[if mso | IE]>
@@ -857,7 +721,7 @@ exports[`The example works 1`] = `
             <td  style="width:130px;">
               
         <a
-           href="https://itunes.apple.com/us/developer/cozy-cloud/id1131616091?mt=8" target="_blank"
+           href="https://apps.apple.com/us/developer/linagora/id1110867042" target="_blank"
         >
           
       <img
@@ -907,7 +771,7 @@ exports[`The example works 1`] = `
             <td  style="width:130px;">
               
         <a
-           href="https://play.google.com/store/apps/developer?id=Cozy+Cloud" target="_blank"
+           href="https://play.google.com/store/apps/dev?id=8845244706987756601" target="_blank"
         >
           
       <img
@@ -957,11 +821,11 @@ exports[`The example works 1`] = `
             <td  style="width:130px;">
               
         <a
-           href="https://cozy.io/en/download/#desktop" target="_blank"
+           href="https://twake.app/download/" target="_blank"
         >
           
       <img
-         alt="Cozy Desktop" height="auto" src="https://files.cozycloud.cc/cozy-mjml/twake-desktop-en.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;" width="130"
+         alt="Twake Desktop" height="auto" src="https://files.cozycloud.cc/cozy-mjml/twake-desktop-en.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;" width="130"
       />
     
         </a>
@@ -1058,7 +922,7 @@ exports[`The example works 1`] = `
       <div
          style="font-family:inter,Arial;font-size:12px;line-height:1.5;text-align:center;color:#32363f;"
       >
-        <a href="https://cozy.io/en/legal/" style="color:#5d6165;">Legal</a>
+        <a href="https://twake.app/en/terms-of-use/" style="color:#5d6165;">Legal</a>
       </div>
     
               </td>
@@ -1345,40 +1209,21 @@ exports[`The example works 1`] = `
         <tr>
       
             <td
-               class="" style="width:600px;"
+               class="" style="vertical-align:top;width:600px;"
             >
           <![endif]-->
             
       <div
-         class="mj-column-per-100 outlook-group-fix" style="font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;"
-      >
-        <!--[if mso | IE]>
-        <table  role="presentation" border="0" cellpadding="0" cellspacing="0">
-          <tr>
-        
-              <td
-                 style="vertical-align:top;width:297px;"
-              >
-              <![endif]-->
-                
-      <div
-         class="mj-column-per-49 outlook-group-fix" style="font-size:13px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:49.5%;"
+         class="mj-column-per-100 outlook-group-fix" style="font-size:13px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;"
       >
         
       <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"
-      >
-        <tbody>
-          <tr>
-            <td  style="vertical-align:top;padding:0;">
-              
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%"
+         border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%"
       >
         
             <tr>
               <td
-                 align="right" vertical-align="middle" style="font-size:0px;padding:0;word-break:break-word;"
+                 align="center" vertical-align="middle" style="font-size:0px;padding:0;word-break:break-word;"
               >
                 
       <table
@@ -1389,109 +1234,7 @@ exports[`The example works 1`] = `
              align="center" bgcolor="transparent" role="presentation" style="border:none;border-radius:3px;cursor:auto;padding:10px 8px;background:transparent;" valign="middle"
           >
             <a
-               href="https://blog.cozy.io/fr/" style="background:transparent;color:#0a84ff;font-family:inter,Arial;font-size:12px;font-weight:bold;line-height:1.5;Margin:0;text-decoration:none;text-transform:none;" target="_blank"
-            >
-              Blog de Twake Workplace
-            </a>
-          </td>
-        </tr>
-      </table>
-    
-              </td>
-            </tr>
-          
-      </table>
-    
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    
-      </div>
-    
-              <!--[if mso | IE]>
-              </td>
-              
-              <td
-                 style="vertical-align:top;width:6px;"
-              >
-              <![endif]-->
-                
-      <div
-         class="mj-column-per-1 outlook-group-fix" style="font-size:13px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:1%;"
-      >
-        
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"
-      >
-        <tbody>
-          <tr>
-            <td  style="vertical-align:top;padding:0;">
-              
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%"
-      >
-        
-            <tr>
-              <td
-                 align="center" style="font-size:0px;padding:5px 0;word-break:break-word;"
-              >
-                
-      <div
-         style="font-family:inter,Arial;font-size:16px;line-height:1.5;text-align:center;color:#95999d;"
-      >
-        |
-      </div>
-    
-              </td>
-            </tr>
-          
-      </table>
-    
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    
-      </div>
-    
-              <!--[if mso | IE]>
-              </td>
-              
-              <td
-                 style="vertical-align:top;width:297px;"
-              >
-              <![endif]-->
-                
-      <div
-         class="mj-column-per-49 outlook-group-fix" style="font-size:13px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:49.5%;"
-      >
-        
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"
-      >
-        <tbody>
-          <tr>
-            <td  style="vertical-align:top;padding:0;">
-              
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%"
-      >
-        
-            <tr>
-              <td
-                 align="left" vertical-align="middle" style="font-size:0px;padding:0;word-break:break-word;"
-              >
-                
-      <table
-         border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;line-height:100%;"
-      >
-        <tr>
-          <td
-             align="center" bgcolor="transparent" role="presentation" style="border:none;border-radius:3px;cursor:auto;padding:10px 8px;background:transparent;" valign="middle"
-          >
-            <a
-               href="https://support.cozy.io/" style="background:transparent;color:#0a84ff;font-family:inter,Arial;font-size:12px;font-weight:bold;line-height:1.5;Margin:0;text-decoration:none;text-transform:none;" target="_blank"
+               href="https://twake-academy.twake.app/fr/" style="background:transparent;color:#0a84ff;font-family:inter,Arial;font-size:12px;font-weight:bold;line-height:1.5;Margin:0;text-decoration:none;text-transform:none;" target="_blank"
             >
               Aide et support
             </a>
@@ -1504,19 +1247,6 @@ exports[`The example works 1`] = `
           
       </table>
     
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    
-      </div>
-    
-              <!--[if mso | IE]>
-              </td>
-              
-          </tr>
-          </table>
-        <![endif]-->
       </div>
     
           <!--[if mso | IE]>
@@ -1608,7 +1338,7 @@ exports[`The example works 1`] = `
             <td  style="width:130px;">
               
         <a
-           href="https://itunes.apple.com/fr/developer/cozy-cloud/id1131616091?mt=8" target="_blank"
+           href="https://apps.apple.com/fr/developer/linagora/id1110867042" target="_blank"
         >
           
       <img
@@ -1658,7 +1388,7 @@ exports[`The example works 1`] = `
             <td  style="width:130px;">
               
         <a
-           href="https://play.google.com/store/apps/developer?id=Cozy+Cloud&hl=fr" target="_blank"
+           href="https://play.google.com/store/apps/dev?id=8845244706987756601&hl=fr" target="_blank"
         >
           
       <img
@@ -1708,11 +1438,11 @@ exports[`The example works 1`] = `
             <td  style="width:130px;">
               
         <a
-           href="https://cozy.io/fr/download/#desktop" target="_blank"
+           href="https://twake.app/download/" target="_blank"
         >
           
       <img
-         alt="Cozy Desktop" height="auto" src="https://files.cozycloud.cc/cozy-mjml/twake-desktop-fr.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;" width="130"
+         alt="Twake Desktop" height="auto" src="https://files.cozycloud.cc/cozy-mjml/twake-desktop-fr.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;" width="130"
       />
     
         </a>
@@ -1809,7 +1539,7 @@ exports[`The example works 1`] = `
       <div
          style="font-family:inter,Arial;font-size:12px;line-height:1.5;text-align:center;color:#32363f;"
       >
-        <a href="https://cozy.io/fr/legal/" style="color:#5d6165;">Mentions légales</a>
+        <a href="https://twake.app/en/terms-of-use/" style="color:#5d6165;">Mentions légales</a>
       </div>
     
               </td>
