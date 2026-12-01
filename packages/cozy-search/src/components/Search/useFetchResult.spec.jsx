@@ -1,4 +1,4 @@
-import { renderHook } from '@testing-library/react-hooks/dom'
+import { act, renderHook } from '@testing-library/react-hooks/dom'
 
 import { useClient } from 'cozy-client'
 import { useDataProxy } from 'cozy-dataproxy-lib'
@@ -133,6 +133,32 @@ describe('useFetchResult', () => {
     await waitFor(() =>
       expect(hook.current.results?.map(r => r.primary)).toEqual([expected])
     )
+  })
+
+  it('keeps the last search when an older one answers late', async () => {
+    useDataProxy.mockReturnValue({ dataProxyServicesAvailable: false })
+    let answerRep
+    searchFilesOnStack.mockImplementation((client, value) =>
+      value === 'rep'
+        ? new Promise(resolve => (answerRep = resolve))
+        : Promise.resolve([result('Report.pdf')])
+    )
+
+    const {
+      result: hook,
+      rerender,
+      waitFor
+    } = renderHook(({ value }) => useFetchResult(value, stack), {
+      initialProps: { value: 'rep' }
+    })
+    rerender({ value: 'report' })
+    await waitFor(() =>
+      expect(hook.current.results?.map(r => r.primary)).toEqual(['Report.pdf'])
+    )
+
+    await act(async () => answerRep([result('Rep.pdf')]))
+    expect(hook.current.results.map(r => r.primary)).toEqual(['Report.pdf'])
+    expect(searchFilesOnStack).toHaveBeenCalledTimes(2)
   })
 
   it('does not render forever without a search', () => {

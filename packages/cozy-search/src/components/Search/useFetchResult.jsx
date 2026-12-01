@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 
 import { useClient } from 'cozy-client'
@@ -44,8 +44,10 @@ export const useFetchResult = (searchValue, searchOptions = {}) => {
     searchValue: null
   })
   const dataProxy = useDataProxy()
+  const latestSearch = useRef(null)
 
   useEffect(() => {
+    latestSearch.current = searchValue
     const fetch = async (searchValue, { stackSearch, ...searchOptions }) => {
       setState({ isLoading: true, results: null, searchValue })
 
@@ -57,6 +59,8 @@ export const useFetchResult = (searchValue, searchOptions = {}) => {
           log.error('Stack search failed, falling back on DataProxy', err)
         }
       }
+      // A newer search or a cleared input replaces this one
+      if (latestSearch.current !== searchValue) return
       if (searchResults === null) {
         if (!dataProxy.dataProxyServicesAvailable) {
           log.log('DataProxy services are not available. Skipping search...')
@@ -73,6 +77,7 @@ export const useFetchResult = (searchValue, searchOptions = {}) => {
           searchValue,
           searchOptions
         )
+        if (latestSearch.current !== searchValue) return
       }
 
       const results = searchResults.map(r => {
