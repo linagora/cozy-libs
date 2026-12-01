@@ -111,6 +111,12 @@ To disable search:
 <BarComponent searchOptions={{ enabled: false }} />
 ```
 
+The other search options go to `AssistantDesktop` of cozy-search, for example to search the files with the stack:
+
+```jsx
+<BarComponent searchOptions={{ enabled: true, stackSearch: true }} />
+```
+
 ## Standalone bar
 
 `dist/standalone.js` is a self-contained bundle (React and every dependency included) for apps that are not Cozy React apps. Load it with a script tag, it exposes `window.TwakeBar`:

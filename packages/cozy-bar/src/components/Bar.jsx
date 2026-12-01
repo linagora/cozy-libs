@@ -44,7 +44,8 @@ export const Bar = ({
     [rawApps, appSlug]
   )
 
-  const isSearchEnabled = searchOptions.enabled && !isPublic
+  const { enabled, ...assistantSearchOptions } = searchOptions
+  const isSearchEnabled = enabled && !isPublic
 
   return (
     <div
@@ -71,6 +72,7 @@ export const Bar = ({
             <BarSearch
               {...componentsProps?.BarSearch}
               isSearchEnabled={isSearchEnabled}
+              searchOptions={assistantSearchOptions}
             />
           )}
         </div>
