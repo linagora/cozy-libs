@@ -6,6 +6,7 @@ import { createMockClient } from 'cozy-client'
 import { useInstanceInfo, useQuery } from 'cozy-client'
 import { shouldDisplayOffers } from 'cozy-client/dist/models/instance'
 import { isFlagshipApp } from 'cozy-device-helper'
+import { AssistantDesktop } from 'cozy-search'
 import { useBreakpoints } from 'cozy-ui/transpiled/react/providers/Breakpoints'
 
 import { Bar } from './Bar'
@@ -33,6 +34,8 @@ jest.mock('cozy-ui/transpiled/react/providers/Breakpoints', () => ({
   useBreakpoints: jest.fn()
 }))
 
+jest.mock('cozy-search', () => ({ AssistantDesktop: jest.fn() }))
+
 describe('Bar', () => {
   beforeEach(() => {
     jest.resetAllMocks()
@@ -54,7 +57,10 @@ describe('Bar', () => {
     isFlagshipApp.mockClear()
   })
 
-  const setup = ({ isPublic = false } = {}) => {
+  const setup = ({
+    isPublic = false,
+    searchOptions = { enabled: false }
+  } = {}) => {
     const mockClient = createMockClient({
       clientOptions: {
         uri: 'http://cozy.localhost:8080'
@@ -66,7 +72,7 @@ describe('Bar', () => {
         <Bar
           isPublic={isPublic}
           onDrawer={jest.fn()}
-          searchOptions={{ enabled: false }}
+          searchOptions={searchOptions}
         />
       </BarLike>
     )
@@ -86,6 +92,15 @@ describe('Bar', () => {
     const { getByRole } = setup()
     expect(getByRole('button', { name: 'Apps' })).toBeInTheDocument()
     expect(getByRole('button', { name: 'Profile' })).toBeInTheDocument()
+  })
+
+  it('gives the search options to the search', () => {
+    useBreakpoints.mockReturnValue({ isMobile: false })
+    AssistantDesktop.mockReturnValue(null)
+    setup({ searchOptions: { enabled: true, stackSearch: true } })
+    expect(AssistantDesktop.mock.calls[0][0].searchOptions).toEqual({
+      stackSearch: true
+    })
   })
 
   it('should not fetch apps if public', () => {
