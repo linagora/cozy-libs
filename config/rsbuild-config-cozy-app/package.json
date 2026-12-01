@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@rsbuild/plugin-node-polyfill": "1.4.6",
-    "@rsbuild/plugin-react": "2.1.0",
+    "@rsbuild/plugin-react": "2.1.1",
     "@rsbuild/plugin-stylus": "2.0.1",
     "@rsbuild/plugin-svgr": "2.0.5",
     "@rsdoctor/core": "2.0.1",
