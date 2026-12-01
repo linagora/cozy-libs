@@ -37,7 +37,7 @@
     "rsbuild-plugin-ejs": "2.1.0"
   },
   "peerDependencies": {
-    "@rsbuild/core": ">= 2.2.7",
+    "@rsbuild/core": ">= 2.3.7",
     "core-js": ">= 3.50.0",
     "cozy-ui": ">= 113.2.0"
   }
