@@ -34,7 +34,7 @@
     "@rsbuild/plugin-stylus": "2.0.1",
     "@rsbuild/plugin-svgr": "2.0.5",
     "@rsdoctor/core": "2.0.4",
-    "rsbuild-plugin-ejs": "2.0.1"
+    "rsbuild-plugin-ejs": "2.1.0"
   },
   "peerDependencies": {
     "@rsbuild/core": ">= 2.2.7",

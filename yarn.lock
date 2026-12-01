@@ -20874,12 +20874,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ejs@npm:^5.0.2":
-  version: 5.0.2
-  resolution: "ejs@npm:5.0.2"
+"ejs@npm:^7.0.1":
+  version: 7.0.2
+  resolution: "ejs@npm:7.0.2"
   bin:
     ejs: bin/cli.js
-  checksum: 10c0/6377ba83487e9e818dd77ab92d67a5f6c0d093689fa500aa0654305f4c19af13a30a606cc6286b8dfef1cf8aae89a71130af16aca5b72dc500a4a44ac3aa13bf
+  checksum: 10c0/f5f8b44411766186e38aec59a4974612cc259121e58a6af40c04a5613218503a92386cedc9fe7faf474bf928596c4ede9b7ce98babcf08d6d2e55c7189617259
   languageName: node
   linkType: hard
 
@@ -37197,7 +37197,7 @@ __metadata:
     "@rsdoctor/core": "npm:2.0.4"
     core-js: "npm:3.50.0"
     cozy-ui: "npm:113.2.0"
-    rsbuild-plugin-ejs: "npm:2.0.1"
+    rsbuild-plugin-ejs: "npm:2.1.0"
   peerDependencies:
     "@rsbuild/core": ">= 2.2.7"
     core-js: ">= 3.50.0"
@@ -37224,18 +37224,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rsbuild-plugin-ejs@npm:2.0.1":
-  version: 2.0.1
-  resolution: "rsbuild-plugin-ejs@npm:2.0.1"
+"rsbuild-plugin-ejs@npm:2.1.0":
+  version: 2.1.0
+  resolution: "rsbuild-plugin-ejs@npm:2.1.0"
   dependencies:
     "@types/ejs": "npm:^3.1.5"
-    ejs: "npm:^5.0.2"
+    ejs: "npm:^7.0.1"
   peerDependencies:
-    "@rsbuild/core": ^1.0.0 || ^2.0.0-0
+    "@rsbuild/core": ^1.0.0 || ^2.0.0
   peerDependenciesMeta:
     "@rsbuild/core":
       optional: true
-  checksum: 10c0/d6136572adf0e11b7b63d9dbece31f8242bdf63b03bb45a96896c769bf682f8a087f85e58507db8e89f1bbe49b7d4d87e5e77b9c8c2f10fe96a0fb46d7cd234c
+  checksum: 10c0/eb1c6604168b8dd73dced81099bc312310dc4ad61ce2f6937644c21c99c25fafe172223c9f2a9424905028cb11f17f7bf4d764ff91958592b529c2c20245256b
   languageName: node
   linkType: hard
 
