@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.0.17](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.16...cozy-ui-plus@15.0.17) (2026-12-01)
+
+
+### Bug Fixes
+
+* **cozy-ui-plus:** Show both lines of a SquareAppIcon name on phones ([6c13939](https://github.com/linagora/cozy-libs/commit/6c1393952b09b1097aafe6880f545a1d94547c6d)), closes [linagora/cozy-home#2422](https://github.com/linagora/cozy-home/issues/2422)
+
+
+
+
+
 ## [15.0.16](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.15...cozy-ui-plus@15.0.16) (2026-11-25)
 
 **Note:** Version bump only for package cozy-ui-plus

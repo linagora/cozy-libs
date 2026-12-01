@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.0.8](https://github.com/linagora/cozy-libs/compare/cozy-search@4.0.7...cozy-search@4.0.8) (2026-12-01)
+
+
+### Bug Fixes
+
+* **cozy-search:** Do nothing on Enter when there is no search result ([57aa725](https://github.com/linagora/cozy-libs/commit/57aa725c448f4de101614556dcceab9204f902f7)), closes [linagora/cozy-home#2414](https://github.com/linagora/cozy-home/issues/2414)
+
+
+
+
+
 ## [4.0.7](https://github.com/linagora/cozy-libs/compare/cozy-search@4.0.6...cozy-search@4.0.7) (2026-11-25)
 
 **Note:** Version bump only for package cozy-search
