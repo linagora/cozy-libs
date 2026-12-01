@@ -80,5 +80,20 @@ describe('dataProxyServicesAvailable', () => {
       await sendReady()
       expect(result.current).toBe(true)
     })
+
+    it('stays false when the provider gets new options after the timeout', async () => {
+      useClient.mockReturnValue({ stackClient: { fetchJSON }, links: [] })
+      const { result, rerender } = renderHook(
+        () => useDataProxy().dataProxyServicesAvailable,
+        { wrapper: DataProxyProvider, initialProps: { options: {} } }
+      )
+      await wait(0)
+      await wait(10000)
+      expect(result.current).toBe(false)
+
+      rerender({ options: {} })
+      await wait(0)
+      expect(result.current).toBe(false)
+    })
   })
 })

@@ -69,6 +69,7 @@ export const DataProxyProvider = React.memo(
     const [dataProxyServicesAvailable, setDataProxyServicesAvailable] =
       useState(undefined)
     const [iframeVersion, setIframeVersion] = useState(0)
+    const [hasStartTimedOut, setHasStartTimedOut] = useState(false)
 
     useEffect(() => {
       if (!client) {
@@ -170,8 +171,6 @@ export const DataProxyProvider = React.memo(
       const ifr = document.getElementById('DataProxy')
       const remote = Comlink.wrap(Comlink.windowEndpoint(ifr.contentWindow))
       setDataProxyCom(() => remote)
-      // It may have been set to false by the timeout
-      setDataProxyServicesAvailable(true)
     }, [setDataProxyCom])
 
     const onReceiveMessage = useCallback(
@@ -253,7 +252,7 @@ export const DataProxyProvider = React.memo(
       if (!iframeUrl || dataProxy) return
       const timeout = setTimeout(() => {
         log.error('DataProxy not ready, dataproxy features will be disabled')
-        setDataProxyServicesAvailable(false)
+        setHasStartTimedOut(true)
       }, DATAPROXY_READY_TIMEOUT)
       return () => clearTimeout(timeout)
     }, [iframeUrl, dataProxy])
@@ -264,14 +263,14 @@ export const DataProxyProvider = React.memo(
       log.log('Reload iframe with new version ', iframeVersion)
     }, [])
 
+    const isUnavailable =
+      dataProxyServicesAvailable === false || hasStartTimedOut
+
     const iframeKey = `${iframeUrl}::${iframeVersion}` // Useful to force iframe reload when key change
 
     return (
       <DataProxyContext.Provider
-        value={
-          dataProxy ||
-          (dataProxyServicesAvailable === false ? defaultValue : startingValue)
-        }
+        value={dataProxy || (isUnavailable ? defaultValue : startingValue)}
       >
         {children ?? null}
         <ErrorBoundary>
