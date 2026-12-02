@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [5.0.0](https://github.com/linagora/cozy-libs/compare/cozy-dataproxy-lib@4.15.11...cozy-dataproxy-lib@5.0.0) (2026-12-02)
+
+
+### Bug Fixes
+
+* **cozy-dataproxy-lib:** Keep DataProxy unavailable after its timeout ([a4e1833](https://github.com/linagora/cozy-libs/commit/a4e1833983da4a4faee9c8ce8d1124bb04eb8e23))
+* **cozy-dataproxy-lib:** Tell a starting DataProxy from a missing one ([3590442](https://github.com/linagora/cozy-libs/commit/3590442aba42564cbd46690e79031f3740834015))
+
+
+### BREAKING CHANGES
+
+* **cozy-dataproxy-lib:** useDataProxy().dataProxyServicesAvailable is undefined
+while DataProxy starts, and no longer false. Test `=== false` to know
+that DataProxy is unavailable and `=== undefined` to know that it is
+still starting. A truthiness test needs no change.
+
+
+
+
+
 ## [4.15.11](https://github.com/linagora/cozy-libs/compare/cozy-dataproxy-lib@4.15.10...cozy-dataproxy-lib@4.15.11) (2026-11-25)
 
 

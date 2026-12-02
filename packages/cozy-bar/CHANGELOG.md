@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [38.1.0](https://github.com/linagora/cozy-libs/compare/cozy-bar@38.0.8...cozy-bar@38.1.0) (2026-12-02)
+
+
+### Features
+
+* **cozy-bar:** Give the search options to the search ([1998833](https://github.com/linagora/cozy-libs/commit/19988330e7e056312eb00b54326c88ce71c83fb8))
+
+
+
+
+
 ## [38.0.8](https://github.com/linagora/cozy-libs/compare/cozy-bar@38.0.7...cozy-bar@38.0.8) (2026-12-01)
 
 **Note:** Version bump only for package cozy-bar

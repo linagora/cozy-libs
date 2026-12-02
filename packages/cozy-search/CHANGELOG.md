@@ -3,6 +3,22 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [4.1.0](https://github.com/linagora/cozy-libs/compare/cozy-search@4.0.8...cozy-search@4.1.0) (2026-12-02)
+
+
+### Bug Fixes
+
+* **cozy-search:** Drop the results of an outdated search ([40164cb](https://github.com/linagora/cozy-libs/commit/40164cbe452a395a15d397c4c96764dac85cd44b))
+
+
+### Features
+
+* **cozy-search:** Search files with the stack ([38efe69](https://github.com/linagora/cozy-libs/commit/38efe69ce9b9f7dda4d259e4784225a88b8fe22f))
+
+
+
+
+
 ## [4.0.8](https://github.com/linagora/cozy-libs/compare/cozy-search@4.0.7...cozy-search@4.0.8) (2026-12-01)
 
 
