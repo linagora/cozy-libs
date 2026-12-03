@@ -74,14 +74,6 @@ export const buildTriggersQuery = (accountId, konnector) => ({
   }
 })
 
-export const buildTriggersByIdQuery = id => ({
-  definition: Q('io.cozy.triggers').getById(id),
-  options: {
-    as: `io.cozy.triggers/${id}`,
-    fetchPolicy: defaultFetchPolicy
-  }
-})
-
 export const buildAppsByIdQuery = appSlug => ({
   definition: Q('io.cozy.apps').getById(`io.cozy.apps/${appSlug}`),
   options: {

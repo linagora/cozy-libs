@@ -5,16 +5,6 @@ import keyBy from 'lodash/keyBy'
 import merge from 'lodash/merge'
 import uniq from 'lodash/uniq'
 
-export const collectFeaturesByOid = geojson => {
-  const res = {}
-  for (let item of geojson) {
-    for (let feature of item.features) {
-      res[feature.id] = feature
-    }
-  }
-  return res
-}
-
 /**
  * Prepare timeseries for easier consumption by React components
  *
