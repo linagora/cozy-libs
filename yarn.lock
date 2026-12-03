@@ -17194,7 +17194,6 @@ __metadata:
     cozy-device-helper: "npm:2.6.0"
     cozy-flags: "npm:^4.9.4"
     cozy-intent: "npm:^2.31.3"
-    cozy-logger: "npm:1.9.1"
     cozy-realtime: "npm:^4.0.5"
     cozy-search: "npm:^0.24.0"
     cozy-ui: "npm:^138.1.0"
@@ -18141,16 +18140,6 @@ __metadata:
     typescript: "npm:^5.5.2"
   languageName: unknown
   linkType: soft
-
-"cozy-logger@npm:1.9.1":
-  version: 1.9.1
-  resolution: "cozy-logger@npm:1.9.1"
-  dependencies:
-    chalk: "npm:^2.4.2"
-    json-stringify-safe: "npm:5.0.1"
-  checksum: 10c0/58fb4ef9692d322e961068d5f5bdbbdb8ae8534c747c1f09079585da6b03cbd0c2e3cd74750f5b6d36754e8744ca6c0738ec02eb23cc644b090ef23d51386f7e
-  languageName: node
-  linkType: hard
 
 "cozy-logger@npm:^1.10.1, cozy-logger@npm:^1.18.3, cozy-logger@npm:^1.6.0, cozy-logger@workspace:packages/cozy-logger":
   version: 0.0.0-use.local
