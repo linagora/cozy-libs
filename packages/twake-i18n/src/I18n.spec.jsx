@@ -106,3 +106,89 @@ describe('use i18n with custom locales and fallback to default', () => {
     expect(root.getByText('How are you ?')).toBeInTheDocument()
   })
 })
+
+describe('overrides', () => {
+  const dicts = {
+    en: {
+      calendar: { team: 'Team calendars', mine: 'My calendars' },
+      greeting: 'Hello %{name}'
+    },
+    fr: {
+      calendar: { team: "Calendriers d'équipe", mine: 'Mes calendriers' },
+      greeting: 'Bonjour %{name}'
+    }
+  }
+  const overrides = {
+    fr: { 'calendar.team': "Calendriers d'unité" },
+    en: { calendar: { team: 'Unit calendars' }, greeting: 'Hi %{name}' }
+  }
+
+  const Texts = () => {
+    const { t } = useI18n()
+    return (
+      <ul>
+        <li>{t('calendar.team')}</li>
+        <li>{t('calendar.mine')}</li>
+        <li>{t('greeting', { name: 'Alice' })}</li>
+      </ul>
+    )
+  }
+
+  const renderIn = (lang, overridesOfDeployment) =>
+    render(
+      <I18n
+        lang={lang}
+        dictRequire={l => dicts[l]}
+        overrides={overridesOfDeployment}
+      >
+        <Texts />
+      </I18n>
+    )
+
+  it('replaces a text given by its dotted key, keeping the others', () => {
+    renderIn('fr', overrides)
+    expect(screen.getByText("Calendriers d'unité")).toBeInTheDocument()
+    expect(screen.getByText('Mes calendriers')).toBeInTheDocument()
+    expect(screen.getByText('Bonjour Alice')).toBeInTheDocument()
+  })
+
+  it('replaces texts given as nested objects, with their interpolations', () => {
+    renderIn('en', overrides)
+    expect(screen.getByText('Unit calendars')).toBeInTheDocument()
+    expect(screen.getByText('My calendars')).toBeInTheDocument()
+    expect(screen.getByText('Hi Alice')).toBeInTheDocument()
+  })
+
+  it('applies only the overrides of the language', () => {
+    renderIn('fr', { en: overrides.en })
+    expect(screen.getByText("Calendriers d'équipe")).toBeInTheDocument()
+    expect(screen.getByText('Bonjour Alice')).toBeInTheDocument()
+  })
+
+  it('shows the texts of the dictionaries without overrides', () => {
+    renderIn('en', undefined)
+    expect(screen.getByText('Team calendars')).toBeInTheDocument()
+  })
+
+  it('leaves out a value that is not a text, with a warning', () => {
+    const warn = jest.spyOn(console, 'warn').mockImplementation(() => {})
+    renderIn('en', { en: { 'calendar.team': 42, 'calendar.mine': 'Mine' } })
+    expect(screen.getByText('Team calendars')).toBeInTheDocument()
+    expect(screen.getByText('Mine')).toBeInTheDocument()
+    expect(warn).toHaveBeenCalledWith(
+      'The override of "calendar.team" is not a text, left out'
+    )
+    warn.mockRestore()
+  })
+
+  it('applies the overrides of the new language when the language changes', () => {
+    const { rerender } = renderIn('en', overrides)
+    expect(screen.getByText('Unit calendars')).toBeInTheDocument()
+    rerender(
+      <I18n lang="fr" dictRequire={l => dicts[l]} overrides={overrides}>
+        <Texts />
+      </I18n>
+    )
+    expect(screen.getByText("Calendriers d'unité")).toBeInTheDocument()
+  })
+})
