@@ -18050,7 +18050,7 @@ __metadata:
     "@testing-library/react": "npm:12.1.5"
     "@testing-library/react-hooks": "npm:8.0.1"
     babel-preset-cozy-app: "npm:^2.8.5"
-    cozy-minilog: "npm:^3.3.1"
+    cozy-minilog: "npm:^3.10.3"
     jest: "npm:30.3.0"
     jest-environment-jsdom: "npm:30.3.0"
     mutationobserver-shim: "npm:0.3.7"
@@ -18152,7 +18152,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"cozy-minilog@npm:^3.10.3, cozy-minilog@npm:^3.3.1, cozy-minilog@workspace:packages/cozy-minilog":
+"cozy-minilog@npm:^3.10.3, cozy-minilog@workspace:packages/cozy-minilog":
   version: 0.0.0-use.local
   resolution: "cozy-minilog@workspace:packages/cozy-minilog"
   dependencies:
