@@ -16,16 +16,13 @@
   "devDependencies": {
     "@babel/cli": "7.16.8",
     "@babel/core": "7.16.12",
-    "@testing-library/react": "12.1.5",
     "@testing-library/react-hooks": "8.0.1",
     "babel-plugin-module-resolver": "^4.0.0",
-    "babel-plugin-tsconfig-paths": "^1.0.3",
     "babel-preset-cozy-app": "^2.8.5",
     "cozy-client": "^60.15.2",
     "cozy-device-helper": "^4.0.5",
     "cozy-flags": "^4.9.4",
     "cozy-intent": "^2.31.3",
-    "cozy-logger": "^1.18.3",
     "cozy-minilog": "^3.10.3",
     "cozy-pouch-link": "^60.17.2",
     "cozy-realtime": "^5.9.6",
@@ -34,7 +31,6 @@
     "jest-environment-jsdom": "30.3.0",
     "react": "16.12.0",
     "react-dom": "16.13.0",
-    "react-router-dom": "6.14.2",
     "typescript": "5.5.2"
   },
   "files": [
@@ -56,14 +52,10 @@
     "cozy-device-helper": ">=3.7.1",
     "cozy-flags": ">=4.6.1",
     "cozy-intent": ">=2.26.0",
-    "cozy-logger": ">=1.10.4",
     "cozy-minilog": ">=3.3.1",
     "cozy-pouch-link": "60.10.1",
     "cozy-realtime": ">=5.9.2",
-    "cozy-ui": ">=111.19.0",
-    "react": ">=16.12.0",
-    "react-dom": ">=16.12.0",
-    "react-router-dom": "^6.28.0"
+    "react": ">=16.12.0"
   },
   "peerDependenciesMeta": {
     "cozy-pouch-link": {
