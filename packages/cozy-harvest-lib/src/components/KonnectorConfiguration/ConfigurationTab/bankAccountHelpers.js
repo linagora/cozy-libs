@@ -45,4 +45,3 @@ export const setFields = (account, fields) => {
     }
   })
 }
-
