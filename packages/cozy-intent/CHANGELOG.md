@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.31.4](https://github.com/linagora/cozy-libs/compare/cozy-intent@2.31.3...cozy-intent@2.31.4) (2026-12-03)
+
+**Note:** Version bump only for package cozy-intent
+
+
+
+
+
 ## [2.31.3](https://github.com/linagora/cozy-libs/compare/cozy-intent@2.31.2...cozy-intent@2.31.3) (2026-11-25)
 
 

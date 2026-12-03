@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.0.1](https://github.com/linagora/cozy-libs/compare/cozy-dataproxy-lib@5.0.0...cozy-dataproxy-lib@5.0.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **cozy-dataproxy-lib:** Remove unused dependencies ([9f81305](https://github.com/linagora/cozy-libs/commit/9f813051b73d90cb2b0106a10a7f0eabfcc70b8f))
+
+
+
+
+
 # [5.0.0](https://github.com/linagora/cozy-libs/compare/cozy-dataproxy-lib@4.15.11...cozy-dataproxy-lib@5.0.0) (2026-12-02)
 
 

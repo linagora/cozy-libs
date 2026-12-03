@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.35.4](https://github.com/linagora/cozy-libs/compare/@cozy/codemods@1.35.3...@cozy/codemods@1.35.4) (2026-12-03)
+
+**Note:** Version bump only for package @cozy/codemods
+
+
+
+
+
 ## [1.35.3](https://github.com/linagora/cozy-libs/compare/@cozy/codemods@1.35.2...@cozy/codemods@1.35.3) (2026-11-25)
 
 

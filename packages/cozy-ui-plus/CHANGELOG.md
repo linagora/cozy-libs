@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.0.18](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.17...cozy-ui-plus@15.0.18) (2026-12-03)
+
+
+### Bug Fixes
+
+* **cozy-ui-plus:** Remove unused dependencies ([ed002b6](https://github.com/linagora/cozy-libs/commit/ed002b6011e2884f6056c61582f375d5d315e26d))
+
+
+
+
+
 ## [15.0.17](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.16...cozy-ui-plus@15.0.17) (2026-12-01)
 
 

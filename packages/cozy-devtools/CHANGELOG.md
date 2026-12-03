@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.0.3](https://github.com/linagora/cozy-libs/compare/cozy-devtools@4.0.2...cozy-devtools@4.0.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* **cozy-devtools:** Remove unused dependencies ([5e20a3f](https://github.com/linagora/cozy-libs/commit/5e20a3f54896b5a7f8cf3471f607bd2b9f8f780e))
+
+
+
+
+
 ## [4.0.2](https://github.com/linagora/cozy-libs/compare/cozy-devtools@4.0.1...cozy-devtools@4.0.2) (2026-11-25)
 
 

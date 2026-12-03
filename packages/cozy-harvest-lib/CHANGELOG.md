@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [39.2.51](https://github.com/linagora/cozy-libs/compare/cozy-harvest-lib@39.2.50...cozy-harvest-lib@39.2.51) (2026-12-03)
+
+
+### Bug Fixes
+
+* **cozy-harvest-lib:** Remove unused dependencies ([8696249](https://github.com/linagora/cozy-libs/commit/8696249b7d7ee014c6eb32a8a83ab6915a84bdb7))
+
+
+
+
+
 ## [39.2.50](https://github.com/linagora/cozy-libs/compare/cozy-harvest-lib@39.2.49...cozy-harvest-lib@39.2.50) (2026-12-01)
 
 **Note:** Version bump only for package cozy-harvest-lib

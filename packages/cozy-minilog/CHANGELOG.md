@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.10.4](https://github.com/linagora/cozy-libs/compare/cozy-minilog@3.10.3...cozy-minilog@3.10.4) (2026-12-03)
+
+**Note:** Version bump only for package cozy-minilog
+
+
+
+
+
 ## [3.10.3](https://github.com/linagora/cozy-libs/compare/cozy-minilog@3.10.2...cozy-minilog@3.10.3) (2026-11-25)
 
 

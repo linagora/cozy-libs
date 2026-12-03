@@ -1,6 +1,6 @@
 {
   "name": "cozy-doctypes",
-  "version": "1.99.4",
+  "version": "1.99.5",
   "description": "Definitions for Cozy models",
   "main": "src/index.js",
   "browser": "dist/index.js",
@@ -21,10 +21,10 @@
   "devDependencies": {
     "@babel/cli": "7.16.8",
     "@babel/core": "7.16.12",
-    "babel-preset-cozy-app": "^2.8.5",
+    "babel-preset-cozy-app": "^2.8.6",
     "cozy-client": "13.21.0",
     "cozy-client-js": "0.19.0",
-    "cozy-flags": "^4.9.4",
+    "cozy-flags": "^4.9.5",
     "cozy-stack-client": "13.20.2",
     "fs-extra": "8.1.0",
     "jest": "30.3.0",

@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.22.3](https://github.com/linagora/cozy-libs/compare/cozy-mjml@0.22.2...cozy-mjml@0.22.3) (2026-12-03)
+
+**Note:** Version bump only for package cozy-mjml
+
+
+
+
+
 ## [0.22.2](https://github.com/linagora/cozy-libs/compare/cozy-mjml@0.22.1...cozy-mjml@0.22.2) (2026-11-25)
 
 

@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.8.6](https://github.com/linagora/cozy-libs/compare/babel-preset-cozy-app@2.8.5...babel-preset-cozy-app@2.8.6) (2026-12-03)
+
+
+### Bug Fixes
+
+* **babel-preset-cozy-app:** Remove unused dependencies ([8430164](https://github.com/linagora/cozy-libs/commit/8430164d792f1899fdfdae5aba99c9b6e2fa9ace))
+
+
+
+
+
 ## [2.8.5](https://github.com/linagora/cozy-libs/compare/babel-preset-cozy-app@2.8.4...babel-preset-cozy-app@2.8.5) (2026-11-25)
 
 

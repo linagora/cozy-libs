@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.99.5](https://github.com/linagora/cozy-libs/compare/cozy-doctypes@1.99.4...cozy-doctypes@1.99.5) (2026-12-03)
+
+**Note:** Version bump only for package cozy-doctypes
+
+
+
+
+
 ## [1.99.4](https://github.com/linagora/cozy-libs/compare/cozy-doctypes@1.99.3...cozy-doctypes@1.99.4) (2026-11-25)
 
 
