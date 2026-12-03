@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.45.3](https://github.com/linagora/cozy-libs/compare/cozy-app-publish@0.45.2...cozy-app-publish@0.45.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* **cozy-app-publish:** Remove the unused cross-spawn dependency ([ab7aead](https://github.com/linagora/cozy-libs/commit/ab7aead8e5884afcd692453efa09d919902415c8))
+
+
+
+
+
 ## [0.45.2](https://github.com/linagora/cozy-libs/compare/cozy-app-publish@0.45.1...cozy-app-publish@0.45.2) (2026-11-25)
 
 
