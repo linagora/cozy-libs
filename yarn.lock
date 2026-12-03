@@ -17460,7 +17460,6 @@ __metadata:
   dependencies:
     argparse: "npm:^2.0.1"
     chalk: "npm:^2.4.2"
-    cross-spawn: "npm:^6.0.5"
     fs-extra: "npm:^7.0.1"
     jest: "npm:30.3.0"
     jest-fetch-mock: "npm:2.1.2"
