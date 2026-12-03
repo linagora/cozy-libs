@@ -54,11 +54,13 @@ const I18n = ({
   dictRequire,
   context,
   defaultLang = DEFAULT_LANG,
+  overrides,
   children
 }) => {
   const init = () => {
     const translator =
-      polyglot || initTranslation(lang, dictRequire, context, defaultLang)
+      polyglot ||
+      initTranslation(lang, dictRequire, context, defaultLang, overrides)
 
     return {
       t: translator.t.bind(translator),
@@ -84,7 +86,10 @@ I18n.propTypes = {
   polyglot: PropTypes.object, // A polyglot instance.
   dictRequire: PropTypes.func, // A callback to load locales.
   context: PropTypes.string, // current context.
-  defaultLang: PropTypes.string // default language. By default is 'en'
+  defaultLang: PropTypes.string, // default language. By default is 'en'
+  // Texts of the deployment, by language: { fr: { 'some.key': 'Text' } }.
+  // They replace the ones of the dictionaries of that language.
+  overrides: PropTypes.objectOf(PropTypes.object)
 }
 
 export default I18n

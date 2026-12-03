@@ -10,7 +10,12 @@ export {
 } from './I18n'
 export { default } from './I18n'
 export { default as translate } from './translate'
-export { initTranslation, extend, _polyglot } from './translation'
+export {
+  initTranslation,
+  applyOverrides,
+  extend,
+  _polyglot
+} from './translation'
 export { default as useExtendI18n } from './useExtendI18n'
 export { default as withLocales } from './withLocales'
 export { default as withOnlyLocales } from './withOnlyLocales'
