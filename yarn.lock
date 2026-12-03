@@ -18315,7 +18315,6 @@ __metadata:
     "@testing-library/react-hooks": "npm:8.0.1"
     babel-plugin-inline-react-svg: "npm:1.1.2"
     babel-plugin-module-resolver: "npm:^4.0.0"
-    babel-plugin-tsconfig-paths: "npm:^1.0.3"
     babel-preset-cozy-app: "npm:^2.8.5"
     classnames: "npm:^2.5.1"
     cozy-client: "npm:60.30.6"

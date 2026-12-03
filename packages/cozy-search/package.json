@@ -21,7 +21,6 @@
     "@testing-library/react-hooks": "8.0.1",
     "babel-plugin-inline-react-svg": "1.1.2",
     "babel-plugin-module-resolver": "^4.0.0",
-    "babel-plugin-tsconfig-paths": "^1.0.3",
     "babel-preset-cozy-app": "^2.8.5",
     "cozy-client": "60.30.6",
     "cozy-minilog": "^3.10.3",
