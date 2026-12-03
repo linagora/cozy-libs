@@ -17941,7 +17941,6 @@ __metadata:
     "@rspack/cli": "npm:^1.2.7"
     "@rspack/core": "npm:^1.2.7"
     babel-plugin-module-resolver: "npm:^4.0.0"
-    babel-plugin-tsconfig-paths: "npm:^1.0.3"
     babel-preset-cozy-app: "npm:^2.8.5"
     comlink: "npm:4.4.1"
     cozy-client: "npm:^54.0.0"
