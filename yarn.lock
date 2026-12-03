@@ -17983,8 +17983,6 @@ __metadata:
     babel-preset-cozy-app: "npm:^2.8.5"
     cozy-client: "npm:^60.28.0"
     cozy-flags: "npm:^4.9.4"
-    cozy-intent: "npm:^2.31.3"
-    cozy-pouch-link: "npm:^60.28.0"
     cozy-ui: "npm:^139.0.2"
     date-fns: "npm:2.29.3"
     jest: "npm:30.3.0"
@@ -17993,13 +17991,10 @@ __metadata:
     react: "npm:^16.12.0"
     react-dom: "npm:^16.12.0"
     react-inspector: "npm:5.1.1"
-    stylus: "npm:0.64.0"
   peerDependencies:
     "@linagora/twake-icons": ">=2.6.6"
     cozy-client: ">=60.28.0"
     cozy-flags: ">=4.9.1"
-    cozy-intent: ">=2.31.1"
-    cozy-pouch-link: ">=60.28.0"
     cozy-ui: ">=139.0.2"
     react: ">=16.12.0"
     react-dom: ">=16.12.0"
@@ -18368,21 +18363,6 @@ __metadata:
     "@op-engineering/op-sqlite": "*"
     cozy-device-helper: ">=2.1.0"
   checksum: 10c0/da6ca1f8001b805dab98e23ad04553e2c29b393f255129c29792697512afdb04cf49b3d27b18954a57a18a8dd4fb7a3ce39325bd364ddae6b8b10f9610853a0e
-  languageName: node
-  linkType: hard
-
-"cozy-pouch-link@npm:^60.28.0":
-  version: 60.28.0
-  resolution: "cozy-pouch-link@npm:60.28.0"
-  dependencies:
-    cozy-client: "npm:^60.28.0"
-    pouchdb-browser: "npm:^7.2.2"
-    pouchdb-find: "npm:^7.2.2"
-  peerDependencies:
-    "@cozy/minilog": 1.0.0
-    "@op-engineering/op-sqlite": "*"
-    cozy-device-helper: ">=2.1.0"
-  checksum: 10c0/d8efd06816d139bdfcc2e4547a9c23ed0c96570f5ce4cbcb75cf94ccd32536a6ffed61cc165ea7d5e157c97745eb23b9f253030629dc956c0c6b4af2f5b83077
   languageName: node
   linkType: hard
 
