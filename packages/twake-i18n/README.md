@@ -19,7 +19,7 @@ A deployment can replace texts of the application with its own wording, without 
 </I18n>
 ```
 
-- The overrides of the current language are applied last, after the dictionary of the language and of the context: they replace every other text with the same key. A text keeps the `%{interpolations}` of the one it replaces.
+- The overrides of the current language are applied last, after the dictionary of the language and of the context: they replace every other text with the same key. An override must use the same `%{interpolation}` names as the text it replaces: `t` fills only the names the caller gives, so a renamed one shows as is.
 - A value that is neither a string nor an object is left out, with a warning in the console.
 - The texts that libraries add later with `useExtendI18n` do not replace them.
 - Ignored when a `polyglot` instance is given. `applyOverrides(polyglot, overridesOfOneLanguage)` applies them to an instance of your own.
