@@ -8,7 +8,7 @@ module.exports = {
   moduleDirectories: ['src', 'node_modules'],
   moduleNameMapper: {
     '\\.(png|gif|jpe?g|svg)$': '<rootDir>/test/__mocks__/fileMock.js',
-    '\\.styl$': 'identity-obj-proxy',
+    '\\.(css|styl)$': 'identity-obj-proxy',
     // react-pdf needs react/jsx-runtime, missing from the monorepo's React 16.12
     '^react-pdf$': '<rootDir>/test/__mocks__/react-pdf.js',
     '^cozy-client/src/(.*)$': '<rootDir>/node_modules/cozy-client/dist/$1',

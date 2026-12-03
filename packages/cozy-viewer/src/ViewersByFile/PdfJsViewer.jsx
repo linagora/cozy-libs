@@ -4,6 +4,8 @@ import throttle from 'lodash/throttle'
 import PropTypes from 'prop-types'
 import React, { Component } from 'react'
 import { Document, Page } from 'react-pdf'
+import 'react-pdf/dist/Page/AnnotationLayer.css'
+import 'react-pdf/dist/Page/TextLayer.css'
 
 import { Bottom, Dash, Icon, Pen, Plus, Top } from '@linagora/twake-icons'
 import Button from 'cozy-ui/transpiled/react/Buttons'
