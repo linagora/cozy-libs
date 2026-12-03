@@ -36,18 +36,6 @@ const mappingMimetypeSubtype = {
   powerpoint: 'slide'
 }
 
-export const getFileSubtype = file => {
-  const mimetype = file.mime === 'application/octet-stream' ? 'text' : file.mime
-  const [type, subtype] = mimetype.split('/')
-  if (type === 'application') {
-    const existingType = subtype.match(
-      Object.keys(mappingMimetypeSubtype).join('|')
-    )
-    return existingType ? mappingMimetypeSubtype[existingType[0]] : undefined
-  }
-  return undefined
-}
-
 export const getFileIcon = file => {
   const subtype =
     mappingMimetypeSubtype[file.class] || mappingMimetypeSubtype.text

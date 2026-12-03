@@ -14,7 +14,7 @@ export const OAUTH_REALTIME_CHANNEL = 'oauth-popup'
  * Checks that the given data for the given konnector is consistent with the
  * information stored in localStorage in prepareOAuth method.
  * @param  {Object} konnector
- * @param  {import('../components/OAuthWindow').OAuthData} data
+ * @param  {import('../components/OAuthService').OAuthData} data
  * @return {boolean} `true` if data is consistent and OAuth workflow can
  * be validated, `false` otherwise
  */
