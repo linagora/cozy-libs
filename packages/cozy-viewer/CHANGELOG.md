@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [33.0.19](https://github.com/linagora/cozy-libs/compare/cozy-viewer@33.0.18...cozy-viewer@33.0.19) (2026-12-03)
+
+
+### Bug Fixes
+
+* **cozy-viewer:** Load PDF layer styles ([34173c0](https://github.com/linagora/cozy-libs/commit/34173c071e825a4dd611f84ec2389b4080f1f8ef))
+
+
+
+
+
 ## [33.0.18](https://github.com/linagora/cozy-libs/compare/cozy-viewer@33.0.17...cozy-viewer@33.0.18) (2026-12-03)
 
 **Note:** Version bump only for package cozy-viewer
