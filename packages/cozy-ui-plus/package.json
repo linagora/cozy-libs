@@ -30,8 +30,6 @@
     "@testing-library/react": "12.1.5",
     "@testing-library/react-hooks": "8.0.1",
     "@testing-library/user-event": "14.5.2",
-    "@typescript-eslint/eslint-plugin": "5.54.0",
-    "@typescript-eslint/parser": "5.54.0",
     "babel-plugin-inline-json-import": "0.3.2",
     "babel-preset-cozy-app": "^2.8.5",
     "cozy-client": "^60.21.3",
@@ -56,15 +54,12 @@
   },
   "dependencies": {
     "classnames": "^2.5.1",
-    "filesize": "8.0.7",
     "final-form": "4.20.9",
     "final-form-arrays": "3.1.0",
     "lodash": "^4.17.21",
-    "mime-types": "2.1.35",
     "react-final-form": "6.5.9",
     "react-final-form-arrays": "3.1.4",
-    "react-international-phone": "4.7.0",
-    "rooks": "7.14.1"
+    "react-international-phone": "4.7.0"
   },
   "peerDependencies": {
     "@linagora/twake-icons": ">=2.6.6",
