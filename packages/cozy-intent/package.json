@@ -19,7 +19,6 @@
     "@testing-library/react": "12.1.5",
     "@testing-library/react-hooks": "8.0.1",
     "babel-preset-cozy-app": "^2.8.5",
-    "cozy-minilog": "^3.3.1",
     "jest": "30.3.0",
     "jest-environment-jsdom": "30.3.0",
     "mutationobserver-shim": "0.3.7",
