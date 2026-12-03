@@ -10767,17 +10767,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/testing-library@npm:0.2.2":
-  version: 0.2.2
-  resolution: "@storybook/testing-library@npm:0.2.2"
-  dependencies:
-    "@testing-library/dom": "npm:^9.0.0"
-    "@testing-library/user-event": "npm:^14.4.0"
-    ts-dedent: "npm:^2.2.0"
-  checksum: 10c0/3179c74148c92267ea449068ce9fb00bf960dbf06654354de7869428415d16dc730a0d58b5adca7619d21e5a058ae0bf713e34c09be8bca574388ec0106c5068
-  languageName: node
-  linkType: hard
-
 "@storybook/testing-library@npm:^0.0.14-next.2":
   version: 0.0.14-next.2
   resolution: "@storybook/testing-library@npm:0.0.14-next.2"
@@ -11603,22 +11592,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/dom@npm:^9.0.0":
-  version: 9.3.4
-  resolution: "@testing-library/dom@npm:9.3.4"
-  dependencies:
-    "@babel/code-frame": "npm:^7.10.4"
-    "@babel/runtime": "npm:^7.12.5"
-    "@types/aria-query": "npm:^5.0.1"
-    aria-query: "npm:5.1.3"
-    chalk: "npm:^4.1.0"
-    dom-accessibility-api: "npm:^0.5.9"
-    lz-string: "npm:^1.5.0"
-    pretty-format: "npm:^27.0.2"
-  checksum: 10c0/147da340e8199d7f98f3a4ad8aa22ed55b914b83957efa5eb22bfea021a979ebe5a5182afa9c1e5b7a5f99a7f6744a5a4d9325ae46ec3b33b5a15aed8750d794
-  languageName: node
-  linkType: hard
-
 "@testing-library/jest-dom@npm:5.17.0":
   version: 5.17.0
   resolution: "@testing-library/jest-dom@npm:5.17.0"
@@ -11672,7 +11645,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/user-event@npm:14.5.2, @testing-library/user-event@npm:^14.4.0":
+"@testing-library/user-event@npm:14.5.2":
   version: 14.5.2
   resolution: "@testing-library/user-event@npm:14.5.2"
   peerDependencies:
@@ -18678,10 +18651,7 @@ __metadata:
     "@storybook/addon-essentials": "npm:7.6.0"
     "@storybook/addon-interactions": "npm:7.6.0"
     "@storybook/addon-links": "npm:7.6.0"
-    "@storybook/blocks": "npm:7.6.0"
-    "@storybook/react": "npm:7.6.0"
     "@storybook/react-webpack5": "npm:7.6.0"
-    "@storybook/testing-library": "npm:0.2.2"
     "@testing-library/jest-dom": "npm:5.17.0"
     "@testing-library/react": "npm:12.1.5"
     "@testing-library/react-hooks": "npm:8.0.1"
@@ -18700,7 +18670,6 @@ __metadata:
     jest-environment-jsdom: "npm:30.3.0"
     lodash: "npm:^4.17.21"
     react: "npm:16.12.0"
-    react-autosuggest: "npm:^10.1.0"
     react-dom: "npm:16.13.0"
     react-router: "npm:^5.0.1"
     react-tooltip: "npm:^3.11.1"
@@ -21628,13 +21597,6 @@ __metadata:
   version: 2.5.0
   resolution: "es6-promise-pool@npm:2.5.0"
   checksum: 10c0/ce005cfdbd49c21250d207fc36655169806fa34f49770e226b18c2dba7994de963b213edd7bf68208a121c5e3ebd030bab78770e472eab71261c5cbbe4d82c2b
-  languageName: node
-  linkType: hard
-
-"es6-promise@npm:^4.2.8":
-  version: 4.2.8
-  resolution: "es6-promise@npm:4.2.8"
-  checksum: 10c0/2373d9c5e9a93bdd9f9ed32ff5cb6dd3dd785368d1c21e9bbbfd07d16345b3774ae260f2bd24c8f836a6903f432b4151e7816a7fa8891ccb4e1a55a028ec42c3
   languageName: node
   linkType: hard
 
@@ -31863,13 +31825,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"object-assign@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "object-assign@npm:3.0.0"
-  checksum: 10c0/88d1b93de35a2073df309239486829b8b3252ef86196a0d5e06fae20f9e6e5830a33ccaa1c675bd63191eec4310961797ff577fa586583a92a09ece53e668416
-  languageName: node
-  linkType: hard
-
 "object-assign@npm:^4.0.1, object-assign@npm:^4.1.0, object-assign@npm:^4.1.1":
   version: 4.1.1
   resolution: "object-assign@npm:4.1.1"
@@ -34576,21 +34531,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-autosuggest@npm:^10.1.0":
-  version: 10.1.0
-  resolution: "react-autosuggest@npm:10.1.0"
-  dependencies:
-    es6-promise: "npm:^4.2.8"
-    prop-types: "npm:^15.7.2"
-    react-themeable: "npm:^1.1.0"
-    section-iterator: "npm:^2.0.0"
-    shallow-equal: "npm:^1.2.1"
-  peerDependencies:
-    react: ">=16.3.0"
-  checksum: 10c0/30e8432bc7e9c6a1e8ec5024de4d391f96cd29638d2040de7d348742b534fd4a1f0cd511d08f9bab5104651b31456bf3cbbe5714810458442caec293d5d34880
-  languageName: node
-  linkType: hard
-
 "react-chartjs-2@npm:4.1.0":
   version: 4.1.0
   resolution: "react-chartjs-2@npm:4.1.0"
@@ -35398,15 +35338,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
   checksum: 10c0/3a924db59259a6e3b834dcddc12a8661b43dcdaa1b43c41c732e0548bb2761e9a53dbc6db4e0d9e237728b4869e42c25e5417408b0391aec290c90874733a09f
-  languageName: node
-  linkType: hard
-
-"react-themeable@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "react-themeable@npm:1.1.0"
-  dependencies:
-    object-assign: "npm:^3.0.0"
-  checksum: 10c0/08804b8bee88b483ddc54159c8bf5512615053125223aa57dd702cf871a2244b8e0f5d44de3aa08f10a52d6a959d23537c427fe7a08099a6e02a203370736174
   languageName: node
   linkType: hard
 
@@ -37628,13 +37559,6 @@ __metadata:
     ajv-formats: "npm:^2.1.1"
     ajv-keywords: "npm:^5.1.0"
   checksum: 10c0/c23f0fa73ef71a01d4a2bb7af4c91e0d356ec640e071aa2d06ea5e67f042962bb7ac7c29a60a295bb0125878801bc3209197a2b8a833dd25bd38e37c3ed21427
-  languageName: node
-  linkType: hard
-
-"section-iterator@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "section-iterator@npm:2.0.0"
-  checksum: 10c0/24a88bbf205b1b2daf9da4797fa6b2e135ef291ea91a317ada403fba316cf142716e41f8da2eb27c95ea38ebf603244c4f0b73c8bd1f403f15cba0d4fadc14f6
   languageName: node
   linkType: hard
 
