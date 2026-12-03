@@ -421,20 +421,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/eslint-parser@npm:^7.16.3":
-  version: 7.18.9
-  resolution: "@babel/eslint-parser@npm:7.18.9"
-  dependencies:
-    eslint-scope: "npm:^5.1.1"
-    eslint-visitor-keys: "npm:^2.1.0"
-    semver: "npm:^6.3.0"
-  peerDependencies:
-    "@babel/core": ">=7.11.0"
-    eslint: ^7.5.0 || ^8.0.0
-  checksum: 10c0/141cf633746911895382480c99394c33cc23318b47b79d30dcbd4443394effbfc8ac1febb96bad6bbf86b9811c396eaa087711ff59f61b6c6b32aacf773e2b1f
-  languageName: node
-  linkType: hard
-
 "@babel/generator@npm:^7.16.8, @babel/generator@npm:^7.18.9":
   version: 7.18.9
   resolution: "@babel/generator@npm:7.18.9"
@@ -14911,7 +14897,6 @@ __metadata:
   resolution: "babel-preset-cozy-app@workspace:config/babel-preset-cozy-app"
   dependencies:
     "@babel/core": "npm:7.16.12"
-    "@babel/eslint-parser": "npm:^7.16.3"
     "@babel/helper-plugin-utils": "npm:^7.14.5"
     "@babel/plugin-proposal-class-properties": "npm:^7.16.0"
     "@babel/plugin-proposal-object-rest-spread": "npm:^7.16.0"
@@ -14922,7 +14907,6 @@ __metadata:
     "@babel/runtime": "npm:^7.16.3"
     browserslist-config-cozy: "npm:^0.11.4"
     lodash: "npm:^4.17.21"
-    typescript: "npm:5.5.2"
   languageName: unknown
   linkType: soft
 
@@ -22034,7 +22018,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-visitor-keys@npm:^2.0.0, eslint-visitor-keys@npm:^2.1.0":
+"eslint-visitor-keys@npm:^2.0.0":
   version: 2.1.0
   resolution: "eslint-visitor-keys@npm:2.1.0"
   checksum: 10c0/9f0e3a2db751d84067d15977ac4b4472efd6b303e369e6ff241a99feac04da758f46d5add022c33d06b53596038dbae4b4aceb27c7e68b8dfc1055b35e495787
