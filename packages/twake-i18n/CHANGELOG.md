@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [0.8.0](https://github.com/linagora/cozy-libs/compare/twake-i18n@0.7.4...twake-i18n@0.8.0) (2026-12-07)
+
+
+### Features
+
+* **twake-i18n:** Let a deployment override texts ([cc68641](https://github.com/linagora/cozy-libs/commit/cc6864168446f1f521643935f2907be8a25a1c28))
+
+
+
+
+
 ## [0.7.4](https://github.com/linagora/cozy-libs/compare/twake-i18n@0.7.3...twake-i18n@0.7.4) (2026-12-03)
 
 **Note:** Version bump only for package twake-i18n
