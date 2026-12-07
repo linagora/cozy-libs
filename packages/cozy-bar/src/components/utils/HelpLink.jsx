@@ -2,11 +2,13 @@ import React from 'react'
 
 import { Icon, HelpOutlined } from '@linagora/twake-icons'
 import { useInstanceInfo } from 'cozy-client'
+import flag from 'cozy-flags'
 import IconButton from 'cozy-ui/transpiled/react/IconButton'
 
 const HelpLink = () => {
   const { context } = useInstanceInfo()
-  const helpLink = context.data?.attributes?.help_link || null
+  const helpLink =
+    flag('cozy.help.url') || context.data?.attributes?.help_link || null
 
   if (!helpLink) return null
 
