@@ -46,6 +46,14 @@ export const useI18n = () => {
 /**
  * Provider root component
  *
+ * @param {object} props
+ * @param {any} props.lang
+ * @param {any} props.polyglot
+ * @param {any} props.dictRequire
+ * @param {any} props.context
+ * @param {string} [props.defaultLang]
+ * @param {object | null} [props.overrides] Texts of the deployment, by language: { fr: { 'some.key': 'Text' } }
+ * @param {any} props.children
  * @returns {React.ReactElement}
  */
 const I18n = ({
