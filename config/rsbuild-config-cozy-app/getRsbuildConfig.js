@@ -219,6 +219,8 @@ function getRsbuildConfig({
       }),
       ...(hasServices && {
         services: {
+          // cozy-stack copies only the service file, so no shared chunks
+          splitChunks: false,
           source: {
             entry: getServicesEntries(appPath)
           },
