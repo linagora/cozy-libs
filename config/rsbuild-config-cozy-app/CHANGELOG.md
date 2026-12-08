@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.11.1](https://github.com/linagora/cozy-libs/compare/rsbuild-config-cozy-app@0.11.0...rsbuild-config-cozy-app@0.11.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **rsbuild-config-cozy-app:** Build each service as a single file ([4a2260f](https://github.com/linagora/cozy-libs/commit/4a2260fc1c51a91cb1a9d0b608822796cc0873b0))
+
+
+
+
+
 # [0.11.0](https://github.com/linagora/cozy-libs/compare/rsbuild-config-cozy-app@0.10.1...rsbuild-config-cozy-app@0.11.0) (2026-12-01)
 
 
