@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.8.1](https://github.com/linagora/cozy-libs/compare/twake-i18n@0.8.0...twake-i18n@0.8.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **twake-i18n:** Type the overrides prop of I18n as optional ([c94127d](https://github.com/linagora/cozy-libs/commit/c94127de5100c9e156427f0a34cbb0bcf49fc79e))
+
+
+
+
+
 # [0.8.0](https://github.com/linagora/cozy-libs/compare/twake-i18n@0.7.4...twake-i18n@0.8.0) (2026-12-07)
 
 

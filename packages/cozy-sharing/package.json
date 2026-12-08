@@ -1,6 +1,6 @@
 {
   "name": "cozy-sharing",
-  "version": "47.0.3",
+  "version": "47.0.4",
   "description": "Provides sharing login for React applications.",
   "main": "dist/index.js",
   "author": "Cozy",
@@ -56,14 +56,14 @@
     "cozy-intent": "^2.31.4",
     "cozy-minilog": "^3.10.4",
     "cozy-ui": "^146.5.1",
-    "cozy-ui-plus": "^15.0.19",
+    "cozy-ui-plus": "^15.0.20",
     "jest": "30.3.0",
     "jest-environment-jsdom": "30.3.0",
     "react": "16.12.0",
     "react-dom": "16.13.0",
     "react-router": "^5.0.1",
     "storybook": "7.6.0",
-    "twake-i18n": "^0.8.0"
+    "twake-i18n": "^0.8.1"
   },
   "peerDependencies": {
     "@linagora/twake-icons": ">=2.9.0",
