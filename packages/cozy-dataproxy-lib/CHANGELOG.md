@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.0.2](https://github.com/linagora/cozy-libs/compare/cozy-dataproxy-lib@5.0.1...cozy-dataproxy-lib@5.0.2) (2026-12-09)
+
+**Note:** Version bump only for package cozy-dataproxy-lib
+
+
+
+
+
 ## [5.0.1](https://github.com/linagora/cozy-libs/compare/cozy-dataproxy-lib@5.0.0...cozy-dataproxy-lib@5.0.1) (2026-12-03)
 
 

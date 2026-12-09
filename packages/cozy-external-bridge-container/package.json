@@ -1,7 +1,7 @@
 {
   "name": "cozy-external-bridge-container",
   "description": "Library allows communication between a container app and an app embedded in an iframe",
-  "version": "1.3.7",
+  "version": "1.3.8",
   "author": {
     "name": "Cozy Cloud",
     "url": "https://github.com/cozy"
@@ -28,7 +28,7 @@
     "babel-plugin-module-resolver": "^4.0.0",
     "babel-preset-cozy-app": "^2.8.6",
     "cozy-client": "^58.4.0",
-    "cozy-dataproxy-lib": "^5.0.1",
+    "cozy-dataproxy-lib": "^5.0.2",
     "cozy-flags": "^4.9.5",
     "cozy-minilog": "^3.10.4",
     "jest": "30.3.0",

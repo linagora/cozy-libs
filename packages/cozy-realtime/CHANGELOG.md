@@ -3,6 +3,29 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0](https://github.com/linagora/cozy-libs/compare/cozy-realtime@5.9.7...cozy-realtime@6.0.0) (2026-12-09)
+
+
+### Bug Fixes
+
+* **cozy-realtime:** Cancel pending connections on stop ([dd7aace](https://github.com/linagora/cozy-libs/commit/dd7aace02ef95ec7915fc3eab60b19ed50424cd7))
+
+
+### BREAKING CHANGES
+
+* **cozy-realtime:** Read isStarted to inspect realtime state; it is now
+read-only. Use start() and stop() to control the lifecycle.
+Calling connect(), reconnect(), or createSocket() starts a stopped
+instance, so avoid these calls when realtime must stay stopped. Handle
+null from createSocket() when no socket could be attached.
+Do not rely on waitingForConnect (removed) or retryManager.waiting
+(now a { promise, finish } record rather than a promise). To cancel
+pending connections, use stop().
+
+
+
+
+
 ## [5.9.7](https://github.com/linagora/cozy-libs/compare/cozy-realtime@5.9.6...cozy-realtime@5.9.7) (2026-12-03)
 
 **Note:** Version bump only for package cozy-realtime
