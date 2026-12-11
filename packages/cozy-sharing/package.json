@@ -58,7 +58,6 @@
     "cozy-ui": "^146.5.1",
     "cozy-ui-plus": "^15.0.20",
     "jest": "30.3.0",
-    "jest-environment-jsdom": "30.3.0",
     "react": "16.12.0",
     "react-dom": "16.13.0",
     "react-router": "^5.0.1",

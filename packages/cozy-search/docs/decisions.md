@@ -24,3 +24,10 @@ Categories: UX, UI, Product, Architecture, Infra, Tech.
 - Decided by: shepilov (author), [PR](https://github.com/linagora/cozy-libs/pull/3253)
 - Why: an instance whose files are not indexed gets an empty answer and not an error, so the fallbacks on DataProxy do not cover it; and an upgrade of the lib must not change the search of an app.
 - Scope: `AssistantDesktop`, `SearchDialog`, `useFetchResult`; `BarComponent` of cozy-bar, which gives its `searchOptions` to the search.
+
+## 2026-12-11, \[Tech] Tests run on jsdom 31
+
+- Decision: the Jest tests of cozy-search run on jsdom 31, through the environment `jest-environment-jsdom.js` at the repo root, which replaces `jest-environment-jsdom` (it bundles jsdom 26).
+- Decided by: Crash-- (CTO), Paseo session, 2026-12-11.
+- Why: jsdom 31 is faster than jsdom 26 and closer to what browsers do.
+- Scope: cozy-search, all its specs; the environment is shared by the packages that run DOM tests in the monorepo.

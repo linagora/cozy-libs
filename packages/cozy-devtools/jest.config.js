@@ -1,6 +1,6 @@
 module.exports = {
   testPathIgnorePatterns: ['node_modules', 'dist'],
-  testEnvironment: 'jsdom',
+  testEnvironment: '<rootDir>/../../jest-environment-jsdom.js',
   testEnvironmentOptions: {
     url: 'http://localhost/'
   },
