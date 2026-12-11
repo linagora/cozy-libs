@@ -34,7 +34,10 @@ describe('app icon', () => {
   beforeEach(() => {
     spyConsoleError = jest.spyOn(console, 'error')
     spyConsoleError.mockImplementation(message => {
-      if (message.lastIndexOf('Warning: Failed prop type:') === 0) {
+      if (
+        typeof message === 'string' &&
+        message.lastIndexOf('Warning: Failed prop type:') === 0
+      ) {
         throw new Error(message)
       }
     })
