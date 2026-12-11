@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [33.0.22](https://github.com/linagora/cozy-libs/compare/cozy-viewer@33.0.21...cozy-viewer@33.0.22) (2026-12-11)
+
+
+### Bug Fixes
+
+* **cozy-viewer:** Skip children that are not elements in slot lookup ([df20fc6](https://github.com/linagora/cozy-libs/commit/df20fc65fa74ba155162872e7753c61dcc2dff4c))
+
+
+
+
+
 ## [33.0.21](https://github.com/linagora/cozy-libs/compare/cozy-viewer@33.0.20...cozy-viewer@33.0.21) (2026-12-08)
 
 **Note:** Version bump only for package cozy-viewer
