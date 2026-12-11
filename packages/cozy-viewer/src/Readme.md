@@ -33,6 +33,8 @@ The `Viewer` can display an **information panel** to show additional information
     - **showClose** : `<boolean>` – Whether to show close button in toolbar
     - **showFilePath** : `<boolean>` – Whether to show file path below his name
 
+Children of the Viewer named `ToolbarStart` are shown in the toolbar before the name of the file (an app logo, for instance), and `ToolbarButtons` at its end.
+
 ### Demo
 
 ```jsx

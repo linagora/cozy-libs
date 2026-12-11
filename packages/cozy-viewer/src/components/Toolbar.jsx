@@ -51,6 +51,11 @@ const Toolbar = ({
 
   const isCozySharing = window.location.pathname === '/preview'
   const isShareNotAdded = !loading && !isSharingShortcutCreated
+  const ToolbarStart = extractChildrenCompByName({
+    children,
+    file,
+    name: 'ToolbarStart'
+  })
   const ToolbarButtons = extractChildrenCompByName({
     children,
     file,
@@ -72,6 +77,7 @@ const Toolbar = ({
           <Icon icon={Previous} />
         </IconButton>
       )}
+      {ToolbarStart}
       <div
         className={cx(
           'u-pl-half u-ov-auto',
