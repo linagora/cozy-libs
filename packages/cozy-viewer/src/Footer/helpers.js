@@ -24,6 +24,7 @@ export const mapToAllChildren = (children, cb) => {
 export const extractChildrenCompByName = ({ children, file, name }) => {
   const ChildrenComp =
     Children.toArray(children).find(child => {
+      if (!isValidElement(child)) return false
       return child.type.name === name || child.type.displayName === name
     }) || null
 
