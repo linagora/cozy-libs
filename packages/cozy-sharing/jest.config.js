@@ -11,7 +11,7 @@ module.exports = {
     '<rootDir>/__tests__/'
   ],
   roots: ['<rootDir>/src'],
-  testEnvironment: 'jsdom',
+  testEnvironment: '<rootDir>/../../jest-environment-jsdom.js',
   testEnvironmentOptions: {
     url: 'http://localhost/'
   },

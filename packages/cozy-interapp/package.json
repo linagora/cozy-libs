@@ -26,11 +26,10 @@
     "babel-jest": "30.3.0",
     "babel-preset-cozy-app": "^2.8.6",
     "jest": "30.3.0",
-    "jest-environment-jsdom": "30.3.0",
     "typescript": "5.5.2"
   },
   "jest": {
-    "testEnvironment": "jsdom"
+    "testEnvironment": "<rootDir>/../../jest-environment-jsdom.js"
   },
   "peerDependencies": {
     "@babel/runtime": ">=7.12.5"

@@ -40,7 +40,6 @@
     "date-fns": "2.30.0",
     "identity-obj-proxy": "3.0.0",
     "jest": "30.3.0",
-    "jest-environment-jsdom": "30.3.0",
     "prop-types": "15.8.1",
     "react-dom": "16.12.0",
     "react-router-dom": "^6.14.2",

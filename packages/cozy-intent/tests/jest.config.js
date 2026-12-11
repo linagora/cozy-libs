@@ -1,7 +1,7 @@
 // Sync object
 /** @type {import('@jest/types').Config.InitialOptions} */
 const config = {
-  testEnvironment: 'jsdom',
+  testEnvironment: '<rootDir>/../../jest-environment-jsdom.js',
   collectCoverage: true,
   collectCoverageFrom: ['./**/*.{ts,tsx}'],
   coverageDirectory: './tests/coverage',
