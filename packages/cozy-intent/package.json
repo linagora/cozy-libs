@@ -20,7 +20,6 @@
     "@testing-library/react-hooks": "8.0.1",
     "babel-preset-cozy-app": "^2.8.6",
     "jest": "30.3.0",
-    "jest-environment-jsdom": "30.3.0",
     "mutationobserver-shim": "0.3.7",
     "react": "16.12.0",
     "typescript": "5.5.2"

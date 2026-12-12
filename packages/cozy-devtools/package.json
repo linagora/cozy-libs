@@ -27,7 +27,6 @@
     "cozy-flags": "^4.9.5",
     "cozy-ui": "^139.0.2",
     "jest": "30.3.0",
-    "jest-environment-jsdom": "30.3.0",
     "react": "^16.12.0",
     "react-dom": "^16.12.0"
   },

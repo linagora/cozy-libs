@@ -13,8 +13,7 @@ import {
 import { CozyBar, WebviewService } from '../../api'
 import { WebviewIntentProvider } from '../../view'
 
-// eslint-disable-next-line no-global-assign
-window = mockWebviewWindow()
+mockWebviewWindow()
 
 declare const global: {
   cozy: { bar: CozyBar['bar']; flagship: boolean }
