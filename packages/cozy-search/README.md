@@ -20,6 +20,8 @@ import { DataProxyProvider } from 'cozy-dataproxy-lib'
 import 'cozy-search/dist/stylesheet.css'
 ```
 
+4. cozy-search imports `mime`, which is ESM-only and uses ES2020 syntax: your bundler must parse ES2020 in `node_modules`, or transpile `mime` with your app code. In Jest, add `mime` to the exceptions of `transformIgnorePatterns`.
+
 ### On desktop
 
 You can add the search bar like this :
