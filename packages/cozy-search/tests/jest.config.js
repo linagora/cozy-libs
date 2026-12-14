@@ -15,7 +15,7 @@ const config = {
   },
   testPathIgnorePatterns: ['/node_modules/', '/dist/'],
   transformIgnorePatterns: [
-    'node_modules/(?!(cozy-ui|@linagora/twake-icons)/)'
+    'node_modules/(?!(cozy-ui|@linagora/twake-icons|mime)/)'
   ],
   coverageThreshold: {
     global: {

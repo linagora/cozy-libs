@@ -1,7 +1,7 @@
-import mime from 'mime-types'
+import mime from 'mime'
 
 const getMimetypeFromFilename = name => {
-  return mime.lookup(name) || 'application/octet-stream'
+  return mime.getType(name) || 'application/octet-stream'
 }
 
 const mappingMimetypeSubtype = {
