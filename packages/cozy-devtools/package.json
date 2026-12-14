@@ -1,6 +1,6 @@
 {
   "name": "cozy-devtools",
-  "version": "4.0.3",
+  "version": "4.0.4",
   "description": "Cozy-Devtools exposes a devtool that can be injected in an app for debug and better developer experience.",
   "main": "dist/index.js",
   "license": "MIT",
