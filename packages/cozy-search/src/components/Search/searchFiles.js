@@ -61,7 +61,7 @@ const makeOpenHash = file => {
     return `/note/${drivePrefix}${id}`
   }
   if (!driveId && models.file.shouldBeOpenedByOnlyOffice(file)) {
-    return `/onlyoffice/${id}?redirectLink=drive${parentHash}`
+    return `/onlyoffice/${id}?redirectLink=${encodeURIComponent(`drive#${parentHash}`)}`
   }
   return `${parentHash}/file/${id}`
 }

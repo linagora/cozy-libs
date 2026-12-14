@@ -86,7 +86,7 @@ describe('normalizeStackHit', () => {
       path: '/a.xlsx'
     }
     expect(link(sheet)).toBe(
-      'https://alice-drive.cozy.example/#/onlyoffice/f3?redirectLink=drive/folder/d1'
+      'https://alice-drive.cozy.example/#/onlyoffice/f3?redirectLink=drive%23%2Ffolder%2Fd1'
     )
   })
 })
