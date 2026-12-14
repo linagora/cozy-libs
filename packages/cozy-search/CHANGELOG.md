@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [5.0.0](https://github.com/linagora/cozy-libs/compare/cozy-search@4.1.4...cozy-search@5.0.0) (2026-12-14)
+
+
+### Bug Fixes
+
+* **cozy-search:** Look up mime types with mime instead of mime-types ([cebee6c](https://github.com/linagora/cozy-libs/commit/cebee6c616f94c2b0069e9a77482cd0856d5a5db))
+
+
+### BREAKING CHANGES
+
+* **cozy-search:** mime 4 is ESM-only. An app whose Jest tests load
+cozy-search must add `mime` to the exceptions of its
+`transformIgnorePatterns`, next to cozy-search.
+
+Assisted-by: LLM
+
+
+
+
+
 ## [4.1.4](https://github.com/linagora/cozy-libs/compare/cozy-search@4.1.3...cozy-search@4.1.4) (2026-12-14)
 
 **Note:** Version bump only for package cozy-search
