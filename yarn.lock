@@ -18576,7 +18576,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "cozy-tsconfig@workspace:packages/cozy-tsconfig"
   peerDependencies:
-    typescript: ">=5.5.2"
+    typescript: ">=5.6.0"
   peerDependenciesMeta:
     typescript:
       optional: false
