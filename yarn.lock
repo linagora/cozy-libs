@@ -17821,7 +17821,7 @@ __metadata:
     jest: "npm:30.3.0"
     react: "npm:16.12.0"
     react-dom: "npm:16.13.0"
-    typescript: "npm:5.5.2"
+    typescript: "npm:7.0.2"
   peerDependencies:
     cozy-client: ">=60.10.1"
     cozy-device-helper: ">=3.7.1"
@@ -17880,7 +17880,7 @@ __metadata:
     "@babel/cli": "npm:7.16.8"
     "@babel/core": "npm:7.16.12"
     babel-preset-cozy-app: "npm:^2.8.6"
-    typescript: "npm:5.5.2"
+    typescript: "npm:7.0.2"
   languageName: unknown
   linkType: soft
 
@@ -18100,7 +18100,7 @@ __metadata:
     mutationobserver-shim: "npm:0.3.7"
     post-me: "npm:0.4.5"
     react: "npm:16.12.0"
-    typescript: "npm:5.5.2"
+    typescript: "npm:7.0.2"
   peerDependencies:
     react: ">=16"
   languageName: unknown
@@ -18122,7 +18122,7 @@ __metadata:
     babel-jest: "npm:30.3.0"
     babel-preset-cozy-app: "npm:^2.8.6"
     jest: "npm:30.3.0"
-    typescript: "npm:5.5.2"
+    typescript: "npm:7.0.2"
   peerDependencies:
     "@babel/runtime": ">=7.12.5"
   languageName: unknown
@@ -18182,7 +18182,6 @@ __metadata:
     node-gyp: "npm:^11.1.0"
     remark-cli: "npm:9.0.0"
     rstack: "npm:0.9.5"
-    typescript: "npm:^5.5.2"
   languageName: unknown
   linkType: soft
 
@@ -18204,7 +18203,7 @@ __metadata:
     gluejs: "npm:2.x"
     microee: "npm:0.0.6"
     mocha: "npm:*"
-    typescript: "npm:5.5.2"
+    typescript: "npm:6.0.3"
   languageName: unknown
   linkType: soft
 
@@ -18351,7 +18350,7 @@ __metadata:
     react-router-dom: "npm:6.14.2"
     stylus: "npm:^0.64.0"
     twake-i18n: "npm:^0.8.3"
-    typescript: "npm:5.5.2"
+    typescript: "npm:7.0.2"
   peerDependencies:
     "@linagora/twake-icons": ">=2.6.6"
     cozy-client: ">=60.30.6"
@@ -39989,13 +39988,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:5.5.2":
-  version: 5.5.2
-  resolution: "typescript@npm:5.5.2"
+"typescript@npm:6.0.3":
+  version: 6.0.3
+  resolution: "typescript@npm:6.0.3"
   bin:
     tsc: bin/tsc
     tsserver: bin/tsserver
-  checksum: 10c0/8ca39b27b5f9bd7f32db795045933ab5247897660627251e8254180b792a395bf061ea7231947d5d7ffa5cb4cc771970fd4ef543275f9b559f08c9325cccfce3
+  checksum: 10c0/4a25ff5045b984370f48f196b3a0120779b1b343d40b9a68d114ea5e5fff099809b2bb777576991a63a5cd59cf7bffd96ff6fe10afcefbcb8bd6fb96ad4b6606
   languageName: node
   linkType: hard
 
@@ -40090,23 +40089,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:^5.5.2":
-  version: 5.8.2
-  resolution: "typescript@npm:5.8.2"
+"typescript@patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>":
+  version: 6.0.3
+  resolution: "typescript@patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>::version=6.0.3&hash=5786d5"
   bin:
     tsc: bin/tsc
     tsserver: bin/tsserver
-  checksum: 10c0/5c4f6fbf1c6389b6928fe7b8fcd5dc73bb2d58cd4e3883f1d774ed5bd83b151cbac6b7ecf11723de56d4676daeba8713894b1e9af56174f2f9780ae7848ec3c6
-  languageName: node
-  linkType: hard
-
-"typescript@patch:typescript@npm%3A5.5.2#optional!builtin<compat/typescript>":
-  version: 5.5.2
-  resolution: "typescript@patch:typescript@npm%3A5.5.2#optional!builtin<compat/typescript>::version=5.5.2&hash=379a07"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c0/a7b7ede75dc7fc32a76d0d0af6b91f5fbd8620890d84c906f663d8783bf3de6d7bd50f0430b8bb55eac88a38934af847ff709e7156e5138b95ae94cbd5f73e5b
+  checksum: 10c0/2f25c74e65663c248fa1ade2b8459d9ce5372ff9dad07067310f132966ebec1d93f6c42f0baf77a6b6a7a91460463f708e6887013aaade22111037457c6b25df
   languageName: node
   linkType: hard
 
@@ -40198,16 +40187,6 @@ __metadata:
     tsc: bin/tsc
     tsserver: bin/tsserver
   checksum: 10c0/c699912602518eca36f101f61492608733da8305ba93a82291fbb29508da56e360b10f35f56fd9a53406db9ea2c261d30efd4ec1d9253ff45fdb5541b9d0381c
-  languageName: node
-  linkType: hard
-
-"typescript@patch:typescript@npm%3A^5.5.2#optional!builtin<compat/typescript>":
-  version: 5.8.2
-  resolution: "typescript@patch:typescript@npm%3A5.8.2#optional!builtin<compat/typescript>::version=5.8.2&hash=5786d5"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c0/5448a08e595cc558ab321e49d4cac64fb43d1fa106584f6ff9a8d8e592111b373a995a1d5c7f3046211c8a37201eb6d0f1566f15cdb7a62a5e3be01d087848e2
   languageName: node
   linkType: hard
 
