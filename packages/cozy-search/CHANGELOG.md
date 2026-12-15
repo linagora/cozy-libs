@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.0.2](https://github.com/linagora/cozy-libs/compare/cozy-search@5.0.1...cozy-search@5.0.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **cozy-search:** Encode the redirectLink of office files ([3670561](https://github.com/linagora/cozy-libs/commit/3670561051545f2d0a001436ad52a11c38fa993b))
+
+
+
+
+
 ## [5.0.1](https://github.com/linagora/cozy-libs/compare/cozy-search@5.0.0...cozy-search@5.0.1) (2026-12-14)
 
 **Note:** Version bump only for package cozy-search
