@@ -20,7 +20,7 @@ yarn add --dev cozy-tsconfig
 - \[x] `strict` mode is enabled.
 - \[x] Only emit declaration files, no transpiling, you need Babel or another transpiler to do that.
 - \[x] JavaScript files are not ignored, meaning automatic declaration files *will* be emitted for them.
-- \[x] `jsx` is supported and set to `react`.
+- \[x] `jsx` is supported. It is set to `react-jsx`, the automatic runtime, and to `react` in the library preset.
 - \[x] Imports made for their side effect, such as `import './index.styl'`, are not checked: the bundler resolves them.
 
 ## 🚀 Usage
