@@ -17,8 +17,6 @@
       "one-way": "Người xem",
       "two-way": "Người chỉnh sửa"
     },
-    "locked-type-file": "Sắp ra mắt: bạn sẽ có thể thay đổi quyền mà bạn cấp trên tệp.",
-    "locked-type-folder": "Sắp ra mắt: bạn sẽ có thể thay đổi quyền mà bạn cấp trên thư mục.",
     "recipients": {
       "you": "Bạn",
       "anyoneWithTheLink": "Bất kỳ ai có liên kết"
@@ -28,7 +26,6 @@
       "count": "%{smart_count} thành viên |||| %{smart_count} thành viên",
       "others": "và 1 người khác… |||| và %{smart_count} người khác…",
       "otherContacts": "người liên hệ khác |||| người liên hệ khác",
-      "revoke": "Xóa khỏi chia sẻ",
       "error": {
         "changePermission": "Đã xảy ra lỗi khi thay đổi quyền. Vui lòng thử lại.",
         "remove": "Đã xảy ra lỗi khi xóa thành viên. Vui lòng thử lại."
@@ -37,12 +34,6 @@
     "contacts": {
       "whoHasAccess": "Ai có quyền truy cập?",
       "addUsers": "Mời người dùng",
-      "permissionRequired": {
-        "title": "Lưu danh bạ của bạn vào Twake của bạn?",
-        "desc": "Cho phép ứng dụng truy cập vào danh bạ Twake của bạn: bạn sẽ có thể chọn họ vào lần sau.",
-        "action": "Cho phép truy cập",
-        "success": "Ứng dụng có quyền truy cập vào danh bạ của bạn"
-      },
       "defaultDisplayName": "Ẩn danh"
     },
     "twoStepsConfirmation": {
@@ -93,50 +84,31 @@
       "sendByChat": "Gửi qua chat"
     }
   },
-  "Sharings": {
-    "unavailable": {
-      "title": "Bật trực tuyến!",
-      "message": "Cần có kết nối internet để hiển thị danh sách các chia sẻ gần đây của bạn."
-    }
-  },
   "Files": {
     "share": {
       "cta": "Chia sẻ",
       "title": "Chia sẻ \"%{name}\"",
       "details": {
-        "title": "Chi tiết chia sẻ",
-        "createdAt": "Vào %{date}",
-        "ro": "Người xem",
-        "rw": "Người chỉnh sửa",
-        "desc": {
-          "ro": "Bạn có thể xem, tải xuống và thêm nội dung này vào Twake của mình. Bạn sẽ nhận được các bản cập nhật từ chủ sở hữu, nhưng bạn sẽ không thể tự cập nhật nội dung này.",
-          "rw": "Bạn có thể xem, cập nhật, xóa và thêm nội dung này vào Twake của mình. Các bản cập nhật bạn thực hiện sẽ được thấy trên các Cozies khác."
-        }
+        "title": "Chi tiết chia sẻ"
       },
       "notScannedWarning": "Tệp này chưa được quét vi-rút. Vui lòng lưu ý điều này trước khi chia sẻ.",
       "sharedByMe": "Được chia sẻ bởi tôi",
       "shared": "Đã chia sẻ",
       "sharedWithMe": "Được chia sẻ với tôi",
-      "sharedBy": "Được chia sẻ bởi %{name}",
-      "sharedByLink": "Được chia sẻ qua liên kết",
       "shareByLink": {
         "send": "Gửi liên kết",
         "copy": "Sao chép liên kết",
-        "copied": "Liên kết đã được sao chép vào khay nhớ tạm",
         "copiedButton": "Đã sao chép",
-        "failed": "Không thể sao chép vào khay nhớ tạm",
         "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại.",
         "shareDescription": "Đây là liên kết đến tài liệu %{name}:"
       },
       "shareByEmail": {
-        "subtitle": "Bằng email",
         "emailPlaceholder": "Thêm liên hệ",
         "singleContactSuccess": "Bạn đã gửi lời mời đến %{email}.",
         "contactSuccess": "Bạn đã gửi lời mời đến %{smart_count} liên hệ. |||| Bạn đã gửi lời mời đến %{smart_count} liên hệ.",
         "singleGroupSuccess": "Bạn đã gửi lời mời đến các thành viên của nhóm %{groupName}.",
         "groupSuccess": "Bạn đã gửi lời mời đến các thành viên của %{smart_count} nhóm. |||| Bạn đã gửi lời mời đến các thành viên của %{smart_count} nhóm.",
         "contactAndGroupSuccess": "Bạn đã gửi lời mời đến %{nbContact} liên hệ và các thành viên của %{nbGroup} nhóm.",
-        "comingsoon": "Sắp ra mắt! Bạn sẽ có thể chia sẻ tài liệu và ảnh chỉ trong một cú nhấp chuột với gia đình, bạn bè và cả đồng nghiệp của mình. Đừng lo, chúng tôi sẽ cho bạn biết khi nào nó sẵn sàng!",
         "onlyByLink": "%{type} này chỉ có thể được chia sẻ bằng liên kết, vì",
         "type": {
           "file": "tệp",
@@ -145,25 +117,8 @@
         "hasSharedParent": "nó nằm trong một thư mục đã chia sẻ",
         "hasSharedChild": "nó chứa một phần tử đã chia sẻ"
       },
-      "sharingLink": {
-        "title": "Liên kết để chia sẻ",
-        "copy": "Sao chép",
-        "copied": "Đã sao chép"
-      },
-      "protectedShare": {
-        "title": "Sắp ra mắt!",
-        "desc": "Chia sẻ bất cứ thứ gì qua email với gia đình và bạn bè của bạn!"
-      },
-      "close": "Đóng",
-      "gettingLink": "Đang lấy liên kết của bạn...",
       "error": {
-        "generic": "Đã xảy ra lỗi khi tạo liên kết chia sẻ tệp, vui lòng thử lại.",
-        "revoke": "Ối, đã xảy ra lỗi. Vui lòng liên hệ với chúng tôi để chúng tôi có thể khắc phục sự cố này sớm nhất có thể."
-      },
-      "specialCase": {
-        "base": "%{type} này không thể được chia sẻ ngoại trừ bằng liên kết vì nó",
-        "isInSharedFolder": "nằm trong một thư mục đã chia sẻ",
-        "hasSharedFolder": "chứa một thư mục đã chia sẻ"
+        "generic": "Đã xảy ra lỗi khi tạo liên kết chia sẻ tệp, vui lòng thử lại."
       }
     }
   },
@@ -172,38 +127,25 @@
       "cta": "Chia sẻ",
       "title": "Chia sẻ \"%{name}\"",
       "details": {
-        "title": "Chi tiết chia sẻ",
-        "createdAt": "Vào %{date}",
-        "ro": "Người xem",
-        "rw": "Người chỉnh sửa",
-        "desc": {
-          "ro": "Bạn có thể xem, tải xuống và thêm nội dung này vào Twake của mình. Bạn sẽ nhận được các bản cập nhật từ chủ sở hữu, nhưng bạn sẽ không thể tự cập nhật nội dung này.",
-          "rw": "Bạn có thể xem, cập nhật, xóa và thêm nội dung này vào Twake của mình. Các bản cập nhật bạn thực hiện sẽ được thấy trên các Cozies khác."
-        }
+        "title": "Chi tiết chia sẻ"
       },
       "sharedByMe": "Được chia sẻ bởi tôi",
       "shared": "Đã chia sẻ",
       "sharedWithMe": "Được chia sẻ với tôi",
-      "sharedBy": "Được chia sẻ bởi %{name}",
       "shareByLink": {
         "send": "Gửi liên kết",
         "copy": "Sao chép liên kết",
-        "copied": "Liên kết đã được sao chép vào khay nhớ tạm",
         "copiedButton": "Đã sao chép",
-        "failed": "Không thể sao chép vào khay nhớ tạm",
         "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại.",
         "shareDescription": "Đây là liên kết đến tài liệu %{name}:"
       },
       "shareByEmail": {
-        "subtitle": "Bằng email",
-        "email": "Đến:",
         "emailPlaceholder": "Nhập địa chỉ email hoặc tên người nhận",
         "singleContactSuccess": "Bạn đã gửi lời mời đến %{email}.",
         "contactSuccess": "Bạn đã gửi lời mời đến %{smart_count} liên hệ. |||| Bạn đã gửi lời mời đến %{smart_count} liên hệ.",
         "singleGroupSuccess": "Bạn đã gửi lời mời đến các thành viên của nhóm %{groupName}.",
         "groupSuccess": "Bạn đã gửi lời mời đến các thành viên của %{smart_count} nhóm. |||| Bạn đã gửi lời mời đến các thành viên của %{smart_count} nhóm.",
         "contactAndGroupSuccess": "Bạn đã gửi lời mời đến %{nbContact} liên hệ và các thành viên của %{nbGroup} nhóm.",
-        "comingsoon": "Sắp ra mắt! Bạn sẽ có thể chia sẻ tài liệu và ảnh chỉ trong một cú nhấp chuột với gia đình, bạn bè và cả đồng nghiệp của mình. Đừng lo, chúng tôi sẽ cho bạn biết khi nào nó sẵn sàng!",
         "onlyByLink": "%{type} này chỉ có thể được chia sẻ bằng liên kết, vì",
         "type": {
           "file": "tệp",
@@ -213,28 +155,8 @@
         "hasSharedParent": "nó nằm trong một thư mục đã chia sẻ",
         "hasSharedChild": "nó chứa một phần tử đã chia sẻ"
       },
-      "sharingLink": {
-        "title": "Liên kết để chia sẻ",
-        "copy": "Sao chép",
-        "copied": "Đã sao chép"
-      },
-      "whoHasAccess": {
-        "title": "1 người có quyền truy cập |||| %{smart_count} người có quyền truy cập"
-      },
-      "protectedShare": {
-        "title": "Sắp ra mắt!",
-        "desc": "Chia sẻ bất cứ thứ gì qua email với gia đình và bạn bè của bạn!"
-      },
-      "close": "Đóng",
-      "gettingLink": "Đang lấy liên kết của bạn...",
       "error": {
-        "generic": "Đã xảy ra lỗi khi tạo liên kết chia sẻ ghi chú, vui lòng thử lại.",
-        "revoke": "Ối, đã xảy ra lỗi. Vui lòng liên hệ với chúng tôi để chúng tôi có thể khắc phục sự cố này sớm nhất có thể."
-      },
-      "specialCase": {
-        "base": "%{type} này không thể được chia sẻ ngoại trừ bằng liên kết vì nó",
-        "isInSharedFolder": "nằm trong một thư mục đã chia sẻ",
-        "hasSharedFolder": "chứa một thư mục đã chia sẻ"
+        "generic": "Đã xảy ra lỗi khi tạo liên kết chia sẻ ghi chú, vui lòng thử lại."
       }
     }
   },
@@ -243,10 +165,7 @@
       "cta": "Chia sẻ",
       "title": "Chia sẻ \"%{name}\" với những người khác",
       "details": {
-        "title": "Chi tiết chia sẻ",
-        "createdAt": "Vào %{date}",
-        "ro": "Chỉ đọc",
-        "rw": "Đọc/ghi"
+        "title": "Chi tiết chia sẻ"
       },
       "sharedByMe": "Đã chia sẻ",
       "shared": "Đã chia sẻ",
@@ -254,46 +173,20 @@
       "shareByLink": {
         "send": "Gửi liên kết",
         "copy": "Sao chép liên kết",
-        "copied": "Liên kết đã được sao chép vào khay nhớ tạm",
         "copiedButton": "Đã sao chép",
-        "failed": "Không thể sao chép vào khay nhớ tạm",
         "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại.",
-        "fetchFailed": "Ối! Dường như kết nối của bạn bị giới hạn, hãy thử lại sau khi kết nối tốt hơn.",
         "shareDescription": "Đây là liên kết đến album %{name}:"
       },
       "shareByEmail": {
-        "title": "Bằng email",
-        "subtitle": "Bằng email",
-        "email": "email",
         "emailPlaceholder": "Nhập địa chỉ email hoặc tên người nhận",
         "singleContactSuccess": "Bạn đã gửi lời mời đến %{email}.",
         "contactSuccess": "Bạn đã gửi lời mời đến %{smart_count} liên hệ. |||| Bạn đã gửi lời mời đến %{smart_count} liên hệ.",
         "singleGroupSuccess": "Bạn đã gửi lời mời đến các thành viên của nhóm %{groupName}.",
         "groupSuccess": "Bạn đã gửi lời mời đến các thành viên của %{smart_count} nhóm. |||| Bạn đã gửi lời mời đến các thành viên của %{smart_count} nhóm.",
-        "contactAndGroupSuccess": "Bạn đã gửi lời mời đến %{nbContact} liên hệ và các thành viên của %{nbGroup} nhóm.",
-        "comingsoon": "Sắp ra mắt! Bạn sẽ có thể chia sẻ tài liệu và ảnh chỉ trong một cú nhấp chuột với gia đình, bạn bè và cả đồng nghiệp của mình. Đừng lo, chúng tôi sẽ cho bạn biết khi nào nó sẵn sàng!"
+        "contactAndGroupSuccess": "Bạn đã gửi lời mời đến %{nbContact} liên hệ và các thành viên của %{nbGroup} nhóm."
       },
-      "unshare": {
-        "title": "Xóa khỏi album",
-        "success": "Bạn đã xóa album được chia sẻ này khỏi %{email}."
-      },
-      "sharingLink": {
-        "title": "Liên kết để chia sẻ",
-        "copy": "Sao chép",
-        "copied": "Đã sao chép"
-      },
-      "whoHasAccess": {
-        "title": "Ai có quyền truy cập"
-      },
-      "protectedShare": {
-        "title": "Sắp ra mắt!",
-        "desc": "Chia sẻ bất cứ thứ gì qua email với gia đình và bạn bè của bạn!"
-      },
-      "close": "Đóng",
-      "gettingLink": "Đang lấy liên kết của bạn...",
       "error": {
-        "generic": "Đã xảy ra lỗi khi tạo liên kết chia sẻ album, vui lòng thử lại.",
-        "revoke": "Đã xảy ra lỗi khi thu hồi liên kết chia sẻ album, vui lòng thử lại."
+        "generic": "Đã xảy ra lỗi khi tạo liên kết chia sẻ album, vui lòng thử lại."
       }
     }
   },
@@ -302,42 +195,25 @@
       "cta": "Chia sẻ",
       "title": "Chia sẻ \"%{name}\"",
       "details": {
-        "title": "Chi tiết chia sẻ",
-        "createdAt": "Vào %{date}",
-        "ro": "Người xem",
-        "rw": "Người chỉnh sửa",
-        "desc": {
-          "ro": "Bạn có thể xem, tải xuống và thêm nội dung này vào Twake của mình. Bạn sẽ nhận được các bản cập nhật từ chủ sở hữu, nhưng bạn sẽ không thể tự cập nhật nội dung này.",
-          "rw": "Bạn có thể xem, cập nhật, xóa và thêm nội dung này vào Twake của mình. Các bản cập nhật bạn thực hiện sẽ được thấy trên các Cozies khác."
-        }
+        "title": "Chi tiết chia sẻ"
       },
       "sharedByMe": "Được chia sẻ bởi tôi",
       "shared": "Đã chia sẻ",
       "sharedWithMe": "Được chia sẻ với tôi",
-      "sharedBy": "Được chia sẻ bởi %{name}",
-      "sharedByLink": "Được chia sẻ qua liên kết",
       "shareByLink": {
         "send": "Gửi liên kết",
         "copy": "Sao chép liên kết",
-        "copied": "Liên kết đã được sao chép vào khay nhớ tạm",
         "copiedButton": "Đã sao chép",
-        "failed": "Không thể sao chép vào khay nhớ tạm",
         "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại.",
         "shareDescription": "Đây là liên kết đến tài liệu %{name}:"
       },
       "shareByEmail": {
-        "subtitle": "Bằng email",
-        "email": "Gửi đến:",
         "emailPlaceholder": "Nhập địa chỉ email hoặc tên người nhận",
-        "error": {
-          "addingRecipient": "Đã xảy ra lỗi khi thêm người nhận. Vui lòng thử lại."
-        },
         "singleContactSuccess": "Bạn đã gửi lời mời đến %{email}.",
         "contactSuccess": "Bạn đã gửi lời mời đến %{smart_count} liên hệ. |||| Bạn đã gửi lời mời đến %{smart_count} liên hệ.",
         "singleGroupSuccess": "Bạn đã gửi lời mời đến các thành viên của nhóm %{groupName}.",
         "groupSuccess": "Bạn đã gửi lời mời đến các thành viên của %{smart_count} nhóm. |||| Bạn đã gửi lời mời đến các thành viên của %{smart_count} nhóm.",
         "contactAndGroupSuccess": "Bạn đã gửi lời mời đến %{nbContact} liên hệ và các thành viên của %{nbGroup} nhóm.",
-        "comingsoon": "Sắp ra mắt! Bạn sẽ có thể chia sẻ tài liệu và ảnh chỉ trong một cú nhấp chuột với gia đình, bạn bè và cả đồng nghiệp của mình. Đừng lo, chúng tôi sẽ cho bạn biết khi nào nó sẵn sàng!",
         "onlyByLink": "%{type} này chỉ có thể được chia sẻ bằng liên kết, vì",
         "type": {
           "file": "tệp",
@@ -346,25 +222,8 @@
         "hasSharedParent": "nó nằm trong một thư mục đã chia sẻ",
         "hasSharedChild": "nó chứa một phần tử đã chia sẻ"
       },
-      "sharingLink": {
-        "title": "Liên kết để chia sẻ",
-        "copy": "Sao chép",
-        "copied": "Đã sao chép"
-      },
-      "protectedShare": {
-        "title": "Sắp ra mắt!",
-        "desc": "Chia sẻ bất cứ thứ gì qua email với gia đình và bạn bè của bạn!"
-      },
-      "close": "Đóng",
-      "gettingLink": "Đang lấy liên kết của bạn...",
       "error": {
-        "generic": "Đã xảy ra lỗi khi tạo liên kết chia sẻ tệp, vui lòng thử lại.",
-        "revoke": "Ối, đã xảy ra lỗi. Vui lòng liên hệ với chúng tôi để chúng tôi có thể khắc phục sự cố này sớm nhất có thể."
-      },
-      "specialCase": {
-        "base": "%{type} này không thể được chia sẻ ngoại trừ bằng liên kết vì nó",
-        "isInSharedFolder": "nằm trong một thư mục đã chia sẻ",
-        "hasSharedFolder": "chứa một thư mục đã chia sẻ"
+        "generic": "Đã xảy ra lỗi khi tạo liên kết chia sẻ tệp, vui lòng thử lại."
       }
     },
     "fingerprint": {
@@ -434,33 +293,19 @@
     "label": "Mật khẩu",
     "text": "Giới hạn quyền truy cập bằng mật khẩu"
   },
-  "BoxEditingRights": {
-    "editTitle": "Quyền chỉnh sửa",
-    "readOnlyTitle": "Quyền đọc",
-    "editSubText": "Những người có quyền truy cập vào liên kết có thể sửa đổi nội dung",
-    "readOnlySubText": "Những người có quyền truy cập vào liên kết chỉ có thể xem nội dung"
-  },
   "copyReminderContent": {
     "success": "Đã sao chép vào khay nhớ tạm",
     "error": "Không thể sao chép vào khay nhớ tạm"
   },
-  "shareFile": {
-    "error": "Sự cố với việc khôi phục liên kết: %{error}",
-    "text": "Liên kết đến tài liệu của tôi %{name}: |||| Liên kết đến các tài liệu của tôi %{name}: ",
-    "title": "Liên kết đến tài liệu của tôi %{name} |||| Liên kết đến các tài liệu của tôi %{name}"
-  },
   "FederatedFolder": {
-    "title": "Thư mục chia sẻ",
     "shareTitle": "Chia sẻ \"%{name}\"",
     "successNotification": "Thư mục đã được chia sẻ",
-    "errorNotification": "Lỗi khi chia sẻ thư mục",
-    "add": "Thêm"
+    "errorNotification": "Lỗi khi chia sẻ thư mục"
   },
   "SharedDrive": {
     "sharedDriveModal": {
       "title": "Ổ đĩa nhóm mới",
       "nameLabel": "Tên ổ đĩa",
-      "add": "Thêm",
       "cancel": "Hủy",
       "create": "Tạo",
       "save": "Lưu",

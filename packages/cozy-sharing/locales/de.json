@@ -17,8 +17,6 @@
       "one-way": "Betrachter",
       "two-way": "Bearbeiter"
     },
-    "locked-type-file": "Demnächst: Sie können die Berechtigungen ändern, die Sie für die Datei vergeben.",
-    "locked-type-folder": "Demnächst: Sie können die Berechtigungen ändern, die Sie für den Ordner vergeben.",
     "recipients": {
       "you": "Du",
       "anyoneWithTheLink": "Alle mit dem Link"
@@ -28,7 +26,6 @@
       "count": "%{smart_count} Mitglied |||| %{smart_count} Mitglieder",
       "others": "und 1 weitere Person… |||| und %{smart_count} weitere…",
       "otherContacts": "weiterer Kontakt |||| weitere Kontakte",
-      "revoke": "Aus der Freigabe entfernen",
       "error": {
         "changePermission": "Beim Ändern der Berechtigungen ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "remove": "Beim Entfernen des Mitglieds ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
@@ -37,12 +34,6 @@
     "contacts": {
       "whoHasAccess": "Wer hat Zugriff?",
       "addUsers": "Personen einladen",
-      "permissionRequired": {
-        "title": "Ihre Kontakte in Ihrem Twake speichern?",
-        "desc": "Erlauben Sie der Anwendung den Zugriff auf die Kontakte Ihres Twake: Beim nächsten Mal können Sie sie auswählen.",
-        "action": "Zugriff erlauben",
-        "success": "Die Anwendung hat Zugriff auf Ihre Kontakte"
-      },
       "defaultDisplayName": "Anonym"
     },
     "twoStepsConfirmation": {
@@ -93,50 +84,31 @@
       "sendByChat": "Per Chat senden"
     }
   },
-  "Sharings": {
-    "unavailable": {
-      "title": "Gehen Sie online!",
-      "message": "Zum Anzeigen der Liste Ihrer letzten Freigaben ist eine Internetverbindung erforderlich."
-    }
-  },
   "Files": {
     "share": {
       "cta": "Teilen",
       "title": "„%{name}“ teilen",
       "details": {
-        "title": "Freigabedetails",
-        "createdAt": "Seit %{date}",
-        "ro": "Betrachter",
-        "rw": "Bearbeiter",
-        "desc": {
-          "ro": "Sie können diesen Inhalt ansehen, herunterladen und zu Ihrem Twake hinzufügen. Sie erhalten die Aktualisierungen des Eigentümers, können diesen Inhalt aber nicht selbst ändern.",
-          "rw": "Sie können diesen Inhalt ansehen, ändern, löschen und zu Ihrem Twake hinzufügen. Ihre Änderungen sind auch in den anderen Twake sichtbar."
-        }
+        "title": "Freigabedetails"
       },
       "notScannedWarning": "Diese Datei wurde noch nicht auf Viren geprüft. Bitte berücksichtigen Sie dies, bevor Sie sie teilen.",
       "sharedByMe": "Von mir geteilt",
       "shared": "Geteilt",
       "sharedWithMe": "Mit mir geteilt",
-      "sharedBy": "Geteilt von %{name}",
-      "sharedByLink": "Per Link geteilt",
       "shareByLink": {
         "send": "Link senden",
         "copy": "Link kopieren",
-        "copied": "Der Link wurde in die Zwischenablage kopiert",
         "copiedButton": "Kopiert",
-        "failed": "Kopieren in die Zwischenablage nicht möglich",
         "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "shareDescription": "Hier ist der Link zum Dokument %{name}:"
       },
       "shareByEmail": {
-        "subtitle": "Per E-Mail",
         "emailPlaceholder": "Kontakte hinzufügen",
         "singleContactSuccess": "Sie haben eine Einladung an %{email} gesendet.",
         "contactSuccess": "Sie haben eine Einladung an %{smart_count} Kontakt gesendet. |||| Sie haben eine Einladung an %{smart_count} Kontakte gesendet.",
         "singleGroupSuccess": "Sie haben eine Einladung an die Mitglieder der Gruppe %{groupName} gesendet.",
         "groupSuccess": "Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppe gesendet. |||| Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppen gesendet.",
         "contactAndGroupSuccess": "Sie haben eine Einladung an %{nbContact} Kontakte und die Mitglieder von %{nbGroup} Gruppen gesendet.",
-        "comingsoon": "Demnächst verfügbar! Sie können Dokumente und Fotos mit einem Klick mit Ihrer Familie, Ihren Freunden und sogar Ihren Kollegen teilen. Keine Sorge, wir sagen Ihnen Bescheid, sobald es so weit ist!",
         "onlyByLink": "%{type} kann nur per Link geteilt werden,",
         "type": {
           "file": "Diese Datei",
@@ -145,25 +117,8 @@
         "hasSharedParent": "da ein übergeordneter Ordner bereits geteilt wird",
         "hasSharedChild": "da ein enthaltenes Element bereits geteilt wird"
       },
-      "sharingLink": {
-        "title": "Link zum Teilen",
-        "copy": "Kopieren",
-        "copied": "Kopiert"
-      },
-      "protectedShare": {
-        "title": "Demnächst verfügbar!",
-        "desc": "Teilen Sie alles, was Sie möchten, per E-Mail mit Ihrer Familie und Ihren Freunden!"
-      },
-      "close": "Schließen",
-      "gettingLink": "Ihr Link wird abgerufen...",
       "error": {
-        "generic": "Beim Erstellen des Freigabelinks für die Datei ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-        "revoke": "Hoppla, ein Fehler ist aufgetreten. Bitte kontaktieren Sie uns, damit wir das Problem so schnell wie möglich beheben können."
-      },
-      "specialCase": {
-        "base": "%{type} kann nur per Link geteilt werden,",
-        "isInSharedFolder": "da sich das Element in einem geteilten Ordner befindet",
-        "hasSharedFolder": "da das Element einen geteilten Ordner enthält"
+        "generic": "Beim Erstellen des Freigabelinks für die Datei ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
       }
     }
   },
@@ -172,38 +127,25 @@
       "cta": "Teilen",
       "title": "„%{name}“ teilen",
       "details": {
-        "title": "Freigabedetails",
-        "createdAt": "Seit %{date}",
-        "ro": "Betrachter",
-        "rw": "Bearbeiter",
-        "desc": {
-          "ro": "Sie können diesen Inhalt ansehen, herunterladen und zu Ihrem Twake hinzufügen. Sie erhalten die Aktualisierungen des Eigentümers, können diesen Inhalt aber nicht selbst ändern.",
-          "rw": "Sie können diesen Inhalt ansehen, ändern, löschen und zu Ihrem Twake hinzufügen. Ihre Änderungen sind auch in den anderen Twake sichtbar."
-        }
+        "title": "Freigabedetails"
       },
       "sharedByMe": "Von mir geteilt",
       "shared": "Geteilt",
       "sharedWithMe": "Mit mir geteilt",
-      "sharedBy": "Geteilt von %{name}",
       "shareByLink": {
         "send": "Link senden",
         "copy": "Link kopieren",
-        "copied": "Der Link wurde in die Zwischenablage kopiert",
         "copiedButton": "Kopiert",
-        "failed": "Kopieren in die Zwischenablage nicht möglich",
         "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "shareDescription": "Hier ist der Link zum Dokument %{name}:"
       },
       "shareByEmail": {
-        "subtitle": "Per E-Mail",
-        "email": "An:",
         "emailPlaceholder": "Geben Sie die E-Mail-Adresse oder den Namen des Empfängers ein",
         "singleContactSuccess": "Sie haben eine Einladung an %{email} gesendet.",
         "contactSuccess": "Sie haben eine Einladung an %{smart_count} Kontakt gesendet. |||| Sie haben eine Einladung an %{smart_count} Kontakte gesendet.",
         "singleGroupSuccess": "Sie haben eine Einladung an die Mitglieder der Gruppe %{groupName} gesendet.",
         "groupSuccess": "Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppe gesendet. |||| Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppen gesendet.",
         "contactAndGroupSuccess": "Sie haben eine Einladung an %{nbContact} Kontakte und die Mitglieder von %{nbGroup} Gruppen gesendet.",
-        "comingsoon": "Demnächst verfügbar! Sie können Dokumente und Fotos mit einem Klick mit Ihrer Familie, Ihren Freunden und sogar Ihren Kollegen teilen. Keine Sorge, wir sagen Ihnen Bescheid, sobald es so weit ist!",
         "onlyByLink": "%{type} kann nur per Link geteilt werden,",
         "type": {
           "file": "Diese Datei",
@@ -213,28 +155,8 @@
         "hasSharedParent": "da ein übergeordneter Ordner bereits geteilt wird",
         "hasSharedChild": "da ein enthaltenes Element bereits geteilt wird"
       },
-      "sharingLink": {
-        "title": "Link zum Teilen",
-        "copy": "Kopieren",
-        "copied": "Kopiert"
-      },
-      "whoHasAccess": {
-        "title": "1 Person hat Zugriff |||| %{smart_count} Personen haben Zugriff"
-      },
-      "protectedShare": {
-        "title": "Demnächst verfügbar!",
-        "desc": "Teilen Sie alles, was Sie möchten, per E-Mail mit Ihrer Familie und Ihren Freunden!"
-      },
-      "close": "Schließen",
-      "gettingLink": "Ihr Link wird abgerufen...",
       "error": {
-        "generic": "Beim Erstellen des Freigabelinks für die Notiz ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-        "revoke": "Hoppla, ein Fehler ist aufgetreten. Bitte kontaktieren Sie uns, damit wir das Problem so schnell wie möglich beheben können."
-      },
-      "specialCase": {
-        "base": "%{type} kann nur per Link geteilt werden,",
-        "isInSharedFolder": "da sich das Element in einem geteilten Ordner befindet",
-        "hasSharedFolder": "da das Element einen geteilten Ordner enthält"
+        "generic": "Beim Erstellen des Freigabelinks für die Notiz ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
       }
     }
   },
@@ -243,10 +165,7 @@
       "cta": "Teilen",
       "title": "„%{name}“ mit anderen teilen",
       "details": {
-        "title": "Freigabedetails",
-        "createdAt": "Seit %{date}",
-        "ro": "Nur lesen",
-        "rw": "Lesen/Schreiben"
+        "title": "Freigabedetails"
       },
       "sharedByMe": "Geteilt",
       "shared": "Geteilt",
@@ -254,46 +173,20 @@
       "shareByLink": {
         "send": "Link senden",
         "copy": "Link kopieren",
-        "copied": "Der Link wurde in die Zwischenablage kopiert",
         "copiedButton": "Kopiert",
-        "failed": "Kopieren in die Zwischenablage nicht möglich",
         "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-        "fetchFailed": "Hoppla! Ihre Verbindung scheint eingeschränkt zu sein. Versuchen Sie es später erneut, wenn sie besser ist.",
         "shareDescription": "Hier ist der Link zum Album %{name}:"
       },
       "shareByEmail": {
-        "title": "Per E-Mail",
-        "subtitle": "Per E-Mail",
-        "email": "E-Mail",
         "emailPlaceholder": "Geben Sie die E-Mail-Adresse oder den Namen des Empfängers ein",
         "singleContactSuccess": "Sie haben eine Einladung an %{email} gesendet.",
         "contactSuccess": "Sie haben eine Einladung an %{smart_count} Kontakt gesendet. |||| Sie haben eine Einladung an %{smart_count} Kontakte gesendet.",
         "singleGroupSuccess": "Sie haben eine Einladung an die Mitglieder der Gruppe %{groupName} gesendet.",
         "groupSuccess": "Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppe gesendet. |||| Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppen gesendet.",
-        "contactAndGroupSuccess": "Sie haben eine Einladung an %{nbContact} Kontakte und die Mitglieder von %{nbGroup} Gruppen gesendet.",
-        "comingsoon": "Demnächst verfügbar! Sie können Dokumente und Fotos mit einem Klick mit Ihrer Familie, Ihren Freunden und sogar Ihren Kollegen teilen. Keine Sorge, wir sagen Ihnen Bescheid, sobald es so weit ist!"
+        "contactAndGroupSuccess": "Sie haben eine Einladung an %{nbContact} Kontakte und die Mitglieder von %{nbGroup} Gruppen gesendet."
       },
-      "unshare": {
-        "title": "Aus dem Album entfernen",
-        "success": "Sie teilen dieses Album nicht mehr mit %{email}."
-      },
-      "sharingLink": {
-        "title": "Link zum Teilen",
-        "copy": "Kopieren",
-        "copied": "Kopiert"
-      },
-      "whoHasAccess": {
-        "title": "Wer hat Zugriff"
-      },
-      "protectedShare": {
-        "title": "Demnächst verfügbar!",
-        "desc": "Teilen Sie alles, was Sie möchten, per E-Mail mit Ihrer Familie und Ihren Freunden!"
-      },
-      "close": "Schließen",
-      "gettingLink": "Ihr Link wird abgerufen...",
       "error": {
-        "generic": "Beim Erstellen des Freigabelinks für das Album ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-        "revoke": "Beim Widerrufen des Freigabelinks für das Album ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+        "generic": "Beim Erstellen des Freigabelinks für das Album ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
       }
     }
   },
@@ -302,42 +195,25 @@
       "cta": "Teilen",
       "title": "„%{name}“ teilen",
       "details": {
-        "title": "Freigabedetails",
-        "createdAt": "Seit %{date}",
-        "ro": "Betrachter",
-        "rw": "Bearbeiter",
-        "desc": {
-          "ro": "Sie können diesen Inhalt ansehen, herunterladen und zu Ihrem Twake hinzufügen. Sie erhalten die Aktualisierungen des Eigentümers, können diesen Inhalt aber nicht selbst ändern.",
-          "rw": "Sie können diesen Inhalt ansehen, ändern, löschen und zu Ihrem Twake hinzufügen. Ihre Änderungen sind auch in den anderen Twake sichtbar."
-        }
+        "title": "Freigabedetails"
       },
       "sharedByMe": "Von mir geteilt",
       "shared": "Geteilt",
       "sharedWithMe": "Mit mir geteilt",
-      "sharedBy": "Geteilt von %{name}",
-      "sharedByLink": "Per Link geteilt",
       "shareByLink": {
         "send": "Link senden",
         "copy": "Link kopieren",
-        "copied": "Der Link wurde in die Zwischenablage kopiert",
         "copiedButton": "Kopiert",
-        "failed": "Kopieren in die Zwischenablage nicht möglich",
         "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "shareDescription": "Hier ist der Link zum Dokument %{name}:"
       },
       "shareByEmail": {
-        "subtitle": "Per E-Mail",
-        "email": "Senden an:",
         "emailPlaceholder": "Geben Sie die E-Mail-Adresse oder den Namen des Empfängers ein",
-        "error": {
-          "addingRecipient": "Beim Hinzufügen des Empfängers ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
-        },
         "singleContactSuccess": "Sie haben eine Einladung an %{email} gesendet.",
         "contactSuccess": "Sie haben eine Einladung an %{smart_count} Kontakt gesendet. |||| Sie haben eine Einladung an %{smart_count} Kontakte gesendet.",
         "singleGroupSuccess": "Sie haben eine Einladung an die Mitglieder der Gruppe %{groupName} gesendet.",
         "groupSuccess": "Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppe gesendet. |||| Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppen gesendet.",
         "contactAndGroupSuccess": "Sie haben eine Einladung an %{nbContact} Kontakte und die Mitglieder von %{nbGroup} Gruppen gesendet.",
-        "comingsoon": "Demnächst verfügbar! Sie können Dokumente und Fotos mit einem Klick mit Ihrer Familie, Ihren Freunden und sogar Ihren Kollegen teilen. Keine Sorge, wir sagen Ihnen Bescheid, sobald es so weit ist!",
         "onlyByLink": "%{type} kann nur per Link geteilt werden,",
         "type": {
           "file": "Diese Datei",
@@ -346,25 +222,8 @@
         "hasSharedParent": "da ein übergeordneter Ordner bereits geteilt wird",
         "hasSharedChild": "da ein enthaltenes Element bereits geteilt wird"
       },
-      "sharingLink": {
-        "title": "Link zum Teilen",
-        "copy": "Kopieren",
-        "copied": "Kopiert"
-      },
-      "protectedShare": {
-        "title": "Demnächst verfügbar!",
-        "desc": "Teilen Sie alles, was Sie möchten, per E-Mail mit Ihrer Familie und Ihren Freunden!"
-      },
-      "close": "Schließen",
-      "gettingLink": "Ihr Link wird abgerufen...",
       "error": {
-        "generic": "Beim Erstellen des Freigabelinks für die Datei ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-        "revoke": "Hoppla, ein Fehler ist aufgetreten. Bitte kontaktieren Sie uns, damit wir das Problem so schnell wie möglich beheben können."
-      },
-      "specialCase": {
-        "base": "%{type} kann nur per Link geteilt werden,",
-        "isInSharedFolder": "da sich das Element in einem geteilten Ordner befindet",
-        "hasSharedFolder": "da das Element einen geteilten Ordner enthält"
+        "generic": "Beim Erstellen des Freigabelinks für die Datei ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
       }
     },
     "fingerprint": {
@@ -434,33 +293,19 @@
     "label": "Passwort",
     "text": "Zugriff mit einem Passwort beschränken"
   },
-  "BoxEditingRights": {
-    "editTitle": "Bearbeitungsrechte",
-    "readOnlyTitle": "Leserechte",
-    "editSubText": "Personen mit Zugriff auf den Link können den Inhalt ändern",
-    "readOnlySubText": "Personen mit Zugriff auf den Link können den Inhalt nur ansehen"
-  },
   "copyReminderContent": {
     "success": "In die Zwischenablage kopiert",
     "error": "Kopieren in die Zwischenablage nicht möglich"
   },
-  "shareFile": {
-    "error": "Problem beim Abrufen des Links: %{error}",
-    "text": "Link zu meinem Dokument %{name}: |||| Link zu meinen Dokumenten %{name}: ",
-    "title": "Link zu meinem Dokument %{name} |||| Link zu meinen Dokumenten %{name}"
-  },
   "FederatedFolder": {
-    "title": "Geteilter Ordner",
     "shareTitle": "„%{name}“ teilen",
     "successNotification": "Der Ordner wurde geteilt",
-    "errorNotification": "Fehler beim Teilen des Ordners",
-    "add": "Hinzufügen"
+    "errorNotification": "Fehler beim Teilen des Ordners"
   },
   "SharedDrive": {
     "sharedDriveModal": {
       "title": "Neues Team-Drive",
       "nameLabel": "Name des Team-Drives",
-      "add": "Hinzufügen",
       "cancel": "Abbrechen",
       "create": "Erstellen",
       "save": "Speichern",
