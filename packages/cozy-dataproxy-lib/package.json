@@ -1,7 +1,7 @@
 {
   "name": "cozy-dataproxy-lib",
   "description": "Library meant to be by Cozy Cloud's DataProxy apps for data manipulation",
-  "version": "5.0.3",
+  "version": "5.0.4",
   "author": {
     "name": "Cozy Cloud",
     "url": "https://github.com/cozy"
@@ -21,7 +21,7 @@
     "babel-preset-cozy-app": "^2.8.6",
     "cozy-client": "^60.15.2",
     "cozy-device-helper": "^4.0.6",
-    "cozy-flags": "^4.9.5",
+    "cozy-flags": "^4.9.6",
     "cozy-intent": "^2.31.5",
     "cozy-minilog": "^3.10.4",
     "cozy-pouch-link": "^60.17.2",
