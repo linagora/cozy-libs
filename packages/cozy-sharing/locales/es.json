@@ -17,8 +17,6 @@
       "one-way": "Lector",
       "two-way": "Editor"
     },
-    "locked-type-file": "Próximamente: podrá cambiar los permisos que concede sobre el archivo.",
-    "locked-type-folder": "Próximamente: podrá cambiar los permisos que concede sobre la carpeta.",
     "recipients": {
       "you": "Tú",
       "anyoneWithTheLink": "Cualquier persona con el enlace"
@@ -28,7 +26,6 @@
       "count": "%{smart_count} miembro |||| %{smart_count} miembros",
       "others": "y 1 más… |||| y %{smart_count} más…",
       "otherContacts": "otro contacto |||| otros contactos",
-      "revoke": "Quitar del uso compartido",
       "error": {
         "changePermission": "Se ha producido un error al cambiar los permisos. Inténtelo de nuevo.",
         "remove": "Se ha producido un error al eliminar al miembro. Inténtelo de nuevo."
@@ -37,12 +34,6 @@
     "contacts": {
       "whoHasAccess": "¿Quién tiene acceso?",
       "addUsers": "Invitar usuarios",
-      "permissionRequired": {
-        "title": "¿Guardar sus contactos en su Twake?",
-        "desc": "Autorice a la aplicación a acceder a los contactos de su Twake: podrá seleccionarlos la próxima vez.",
-        "action": "Autorizar el acceso",
-        "success": "La aplicación tiene acceso a sus contactos"
-      },
       "defaultDisplayName": "Anónimo"
     },
     "twoStepsConfirmation": {
@@ -93,50 +84,31 @@
       "sendByChat": "Enviar por chat"
     }
   },
-  "Sharings": {
-    "unavailable": {
-      "title": "¡Conéctese!",
-      "message": "Se necesita una conexión a Internet para mostrar la lista de sus últimos usos compartidos."
-    }
-  },
   "Files": {
     "share": {
       "cta": "Compartir",
       "title": "Compartir \"%{name}\"",
       "details": {
-        "title": "Detalles del uso compartido",
-        "createdAt": "Desde el %{date}",
-        "ro": "Lector",
-        "rw": "Editor",
-        "desc": {
-          "ro": "Puede ver, descargar y añadir este contenido a su Twake. Recibirá las actualizaciones del propietario, pero no podrá modificar este contenido usted mismo.",
-          "rw": "Puede ver, modificar, eliminar y añadir este contenido a su Twake. Las modificaciones que haga se verán en los demás Twake."
-        }
+        "title": "Detalles del uso compartido"
       },
       "notScannedWarning": "El antivirus aún no ha analizado este archivo. Téngalo en cuenta antes de compartirlo.",
       "sharedByMe": "Compartido por mí",
       "shared": "Compartido",
       "sharedWithMe": "Compartido conmigo",
-      "sharedBy": "Compartido por %{name}",
-      "sharedByLink": "Compartido mediante enlace",
       "shareByLink": {
         "send": "Enviar el enlace",
         "copy": "Copiar el enlace",
-        "copied": "El enlace se ha copiado en el portapapeles",
         "copiedButton": "Copiado",
-        "failed": "No se puede copiar en el portapapeles",
         "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo.",
         "shareDescription": "Este es el enlace al documento %{name}:"
       },
       "shareByEmail": {
-        "subtitle": "Por correo electrónico",
         "emailPlaceholder": "Añadir contactos",
         "singleContactSuccess": "Ha enviado una invitación a %{email}.",
         "contactSuccess": "Ha enviado una invitación a %{smart_count} contacto. |||| Ha enviado una invitación a %{smart_count} contactos.",
         "singleGroupSuccess": "Ha enviado una invitación a los miembros del grupo %{groupName}.",
         "groupSuccess": "Ha enviado una invitación a los miembros de %{smart_count} grupo. |||| Ha enviado una invitación a los miembros de %{smart_count} grupos.",
         "contactAndGroupSuccess": "Ha enviado una invitación a %{nbContact} contactos y a los miembros de %{nbGroup} grupos.",
-        "comingsoon": "¡Próximamente! Podrá compartir documentos y fotos con un solo clic con su familia, sus amigos e incluso sus compañeros de trabajo. No se preocupe, le avisaremos cuando esté listo.",
         "onlyByLink": "Solo se puede compartir %{type} mediante un enlace, porque",
         "type": {
           "file": "este archivo",
@@ -145,25 +117,8 @@
         "hasSharedParent": "se encuentra en una carpeta compartida",
         "hasSharedChild": "contiene un elemento compartido"
       },
-      "sharingLink": {
-        "title": "Enlace para compartir",
-        "copy": "Copiar",
-        "copied": "Copiado"
-      },
-      "protectedShare": {
-        "title": "¡Próximamente!",
-        "desc": "¡Comparta lo que quiera por correo electrónico con su familia y sus amigos!"
-      },
-      "close": "Cerrar",
-      "gettingLink": "Obteniendo su enlace...",
       "error": {
-        "generic": "Se ha producido un error al crear el enlace para compartir el archivo. Inténtelo de nuevo.",
-        "revoke": "Vaya, se ha producido un error. Póngase en contacto con nosotros para que podamos solucionar este problema lo antes posible."
-      },
-      "specialCase": {
-        "base": "Solo se puede compartir %{type} mediante un enlace, porque",
-        "isInSharedFolder": "se encuentra en una carpeta compartida",
-        "hasSharedFolder": "contiene una carpeta compartida"
+        "generic": "Se ha producido un error al crear el enlace para compartir el archivo. Inténtelo de nuevo."
       }
     }
   },
@@ -172,38 +127,25 @@
       "cta": "Compartir",
       "title": "Compartir \"%{name}\"",
       "details": {
-        "title": "Detalles del uso compartido",
-        "createdAt": "Desde el %{date}",
-        "ro": "Lector",
-        "rw": "Editor",
-        "desc": {
-          "ro": "Puede ver, descargar y añadir este contenido a su Twake. Recibirá las actualizaciones del propietario, pero no podrá modificar este contenido usted mismo.",
-          "rw": "Puede ver, modificar, eliminar y añadir este contenido a su Twake. Las modificaciones que haga se verán en los demás Twake."
-        }
+        "title": "Detalles del uso compartido"
       },
       "sharedByMe": "Compartido por mí",
       "shared": "Compartido",
       "sharedWithMe": "Compartido conmigo",
-      "sharedBy": "Compartido por %{name}",
       "shareByLink": {
         "send": "Enviar el enlace",
         "copy": "Copiar el enlace",
-        "copied": "El enlace se ha copiado en el portapapeles",
         "copiedButton": "Copiado",
-        "failed": "No se puede copiar en el portapapeles",
         "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo.",
         "shareDescription": "Este es el enlace al documento %{name}:"
       },
       "shareByEmail": {
-        "subtitle": "Por correo electrónico",
-        "email": "Para:",
         "emailPlaceholder": "Introduzca la dirección de correo electrónico o el nombre del destinatario",
         "singleContactSuccess": "Ha enviado una invitación a %{email}.",
         "contactSuccess": "Ha enviado una invitación a %{smart_count} contacto. |||| Ha enviado una invitación a %{smart_count} contactos.",
         "singleGroupSuccess": "Ha enviado una invitación a los miembros del grupo %{groupName}.",
         "groupSuccess": "Ha enviado una invitación a los miembros de %{smart_count} grupo. |||| Ha enviado una invitación a los miembros de %{smart_count} grupos.",
         "contactAndGroupSuccess": "Ha enviado una invitación a %{nbContact} contactos y a los miembros de %{nbGroup} grupos.",
-        "comingsoon": "¡Próximamente! Podrá compartir documentos y fotos con un solo clic con su familia, sus amigos e incluso sus compañeros de trabajo. No se preocupe, le avisaremos cuando esté listo.",
         "onlyByLink": "Solo se puede compartir %{type} mediante un enlace, porque",
         "type": {
           "file": "este archivo",
@@ -213,28 +155,8 @@
         "hasSharedParent": "se encuentra en una carpeta compartida",
         "hasSharedChild": "contiene un elemento compartido"
       },
-      "sharingLink": {
-        "title": "Enlace para compartir",
-        "copy": "Copiar",
-        "copied": "Copiado"
-      },
-      "whoHasAccess": {
-        "title": "1 persona tiene acceso |||| %{smart_count} personas tienen acceso"
-      },
-      "protectedShare": {
-        "title": "¡Próximamente!",
-        "desc": "¡Comparta lo que quiera por correo electrónico con su familia y sus amigos!"
-      },
-      "close": "Cerrar",
-      "gettingLink": "Obteniendo su enlace...",
       "error": {
-        "generic": "Se ha producido un error al crear el enlace para compartir la nota. Inténtelo de nuevo.",
-        "revoke": "Vaya, se ha producido un error. Póngase en contacto con nosotros para que podamos solucionar este problema lo antes posible."
-      },
-      "specialCase": {
-        "base": "Solo se puede compartir %{type} mediante un enlace, porque",
-        "isInSharedFolder": "se encuentra en una carpeta compartida",
-        "hasSharedFolder": "contiene una carpeta compartida"
+        "generic": "Se ha producido un error al crear el enlace para compartir la nota. Inténtelo de nuevo."
       }
     }
   },
@@ -243,10 +165,7 @@
       "cta": "Compartir",
       "title": "Compartir \"%{name}\" con otras personas",
       "details": {
-        "title": "Detalles del uso compartido",
-        "createdAt": "Desde el %{date}",
-        "ro": "Solo lectura",
-        "rw": "Lectura y escritura"
+        "title": "Detalles del uso compartido"
       },
       "sharedByMe": "Compartido",
       "shared": "Compartido",
@@ -254,46 +173,20 @@
       "shareByLink": {
         "send": "Enviar el enlace",
         "copy": "Copiar el enlace",
-        "copied": "El enlace se ha copiado en el portapapeles",
         "copiedButton": "Copiado",
-        "failed": "No se puede copiar en el portapapeles",
         "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo.",
-        "fetchFailed": "Vaya, parece que su conexión es limitada. Vuelva a intentarlo más tarde, cuando mejore.",
         "shareDescription": "Este es el enlace al álbum %{name}:"
       },
       "shareByEmail": {
-        "title": "Por correo electrónico",
-        "subtitle": "Por correo electrónico",
-        "email": "correo electrónico",
         "emailPlaceholder": "Introduzca la dirección de correo electrónico o el nombre del destinatario",
         "singleContactSuccess": "Ha enviado una invitación a %{email}.",
         "contactSuccess": "Ha enviado una invitación a %{smart_count} contacto. |||| Ha enviado una invitación a %{smart_count} contactos.",
         "singleGroupSuccess": "Ha enviado una invitación a los miembros del grupo %{groupName}.",
         "groupSuccess": "Ha enviado una invitación a los miembros de %{smart_count} grupo. |||| Ha enviado una invitación a los miembros de %{smart_count} grupos.",
-        "contactAndGroupSuccess": "Ha enviado una invitación a %{nbContact} contactos y a los miembros de %{nbGroup} grupos.",
-        "comingsoon": "¡Próximamente! Podrá compartir documentos y fotos con un solo clic con su familia, sus amigos e incluso sus compañeros de trabajo. No se preocupe, le avisaremos cuando esté listo."
+        "contactAndGroupSuccess": "Ha enviado una invitación a %{nbContact} contactos y a los miembros de %{nbGroup} grupos."
       },
-      "unshare": {
-        "title": "Quitar del álbum",
-        "success": "Ha dejado de compartir este álbum con %{email}."
-      },
-      "sharingLink": {
-        "title": "Enlace para compartir",
-        "copy": "Copiar",
-        "copied": "Copiado"
-      },
-      "whoHasAccess": {
-        "title": "Quién tiene acceso"
-      },
-      "protectedShare": {
-        "title": "¡Próximamente!",
-        "desc": "¡Comparta lo que quiera por correo electrónico con su familia y sus amigos!"
-      },
-      "close": "Cerrar",
-      "gettingLink": "Obteniendo su enlace...",
       "error": {
-        "generic": "Se ha producido un error al crear el enlace para compartir el álbum. Inténtelo de nuevo.",
-        "revoke": "Se ha producido un error al revocar el enlace para compartir el álbum. Inténtelo de nuevo."
+        "generic": "Se ha producido un error al crear el enlace para compartir el álbum. Inténtelo de nuevo."
       }
     }
   },
@@ -302,42 +195,25 @@
       "cta": "Compartir",
       "title": "Compartir \"%{name}\"",
       "details": {
-        "title": "Detalles del uso compartido",
-        "createdAt": "Desde el %{date}",
-        "ro": "Lector",
-        "rw": "Editor",
-        "desc": {
-          "ro": "Puede ver, descargar y añadir este contenido a su Twake. Recibirá las actualizaciones del propietario, pero no podrá modificar este contenido usted mismo.",
-          "rw": "Puede ver, modificar, eliminar y añadir este contenido a su Twake. Las modificaciones que haga se verán en los demás Twake."
-        }
+        "title": "Detalles del uso compartido"
       },
       "sharedByMe": "Compartido por mí",
       "shared": "Compartido",
       "sharedWithMe": "Compartido conmigo",
-      "sharedBy": "Compartido por %{name}",
-      "sharedByLink": "Compartido mediante enlace",
       "shareByLink": {
         "send": "Enviar el enlace",
         "copy": "Copiar el enlace",
-        "copied": "El enlace se ha copiado en el portapapeles",
         "copiedButton": "Copiado",
-        "failed": "No se puede copiar en el portapapeles",
         "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo.",
         "shareDescription": "Este es el enlace al documento %{name}:"
       },
       "shareByEmail": {
-        "subtitle": "Por correo electrónico",
-        "email": "Enviar a:",
         "emailPlaceholder": "Introduzca la dirección de correo electrónico o el nombre del destinatario",
-        "error": {
-          "addingRecipient": "Se ha producido un error al añadir el destinatario. Inténtelo de nuevo."
-        },
         "singleContactSuccess": "Ha enviado una invitación a %{email}.",
         "contactSuccess": "Ha enviado una invitación a %{smart_count} contacto. |||| Ha enviado una invitación a %{smart_count} contactos.",
         "singleGroupSuccess": "Ha enviado una invitación a los miembros del grupo %{groupName}.",
         "groupSuccess": "Ha enviado una invitación a los miembros de %{smart_count} grupo. |||| Ha enviado una invitación a los miembros de %{smart_count} grupos.",
         "contactAndGroupSuccess": "Ha enviado una invitación a %{nbContact} contactos y a los miembros de %{nbGroup} grupos.",
-        "comingsoon": "¡Próximamente! Podrá compartir documentos y fotos con un solo clic con su familia, sus amigos e incluso sus compañeros de trabajo. No se preocupe, le avisaremos cuando esté listo.",
         "onlyByLink": "Solo se puede compartir %{type} mediante un enlace, porque",
         "type": {
           "file": "este archivo",
@@ -346,25 +222,8 @@
         "hasSharedParent": "se encuentra en una carpeta compartida",
         "hasSharedChild": "contiene un elemento compartido"
       },
-      "sharingLink": {
-        "title": "Enlace para compartir",
-        "copy": "Copiar",
-        "copied": "Copiado"
-      },
-      "protectedShare": {
-        "title": "¡Próximamente!",
-        "desc": "¡Comparta lo que quiera por correo electrónico con su familia y sus amigos!"
-      },
-      "close": "Cerrar",
-      "gettingLink": "Obteniendo su enlace...",
       "error": {
-        "generic": "Se ha producido un error al crear el enlace para compartir el archivo. Inténtelo de nuevo.",
-        "revoke": "Vaya, se ha producido un error. Póngase en contacto con nosotros para que podamos solucionar este problema lo antes posible."
-      },
-      "specialCase": {
-        "base": "Solo se puede compartir %{type} mediante un enlace, porque",
-        "isInSharedFolder": "se encuentra en una carpeta compartida",
-        "hasSharedFolder": "contiene una carpeta compartida"
+        "generic": "Se ha producido un error al crear el enlace para compartir el archivo. Inténtelo de nuevo."
       }
     },
     "fingerprint": {
@@ -434,33 +293,19 @@
     "label": "Contraseña",
     "text": "Limitar el acceso con una contraseña"
   },
-  "BoxEditingRights": {
-    "editTitle": "Derechos de edición",
-    "readOnlyTitle": "Derechos de lectura",
-    "editSubText": "Las personas con acceso al enlace pueden modificar el contenido",
-    "readOnlySubText": "Las personas con acceso al enlace solo pueden ver el contenido"
-  },
   "copyReminderContent": {
     "success": "Copiado en el portapapeles",
     "error": "No se puede copiar en el portapapeles"
   },
-  "shareFile": {
-    "error": "Problema al recuperar el enlace: %{error}",
-    "text": "Enlace a mi documento %{name}: |||| Enlace a mis documentos %{name}: ",
-    "title": "Enlace a mi documento %{name} |||| Enlace a mis documentos %{name}"
-  },
   "FederatedFolder": {
-    "title": "Carpeta compartida",
     "shareTitle": "Compartir \"%{name}\"",
     "successNotification": "La carpeta se ha compartido",
-    "errorNotification": "Error al compartir la carpeta",
-    "add": "Añadir"
+    "errorNotification": "Error al compartir la carpeta"
   },
   "SharedDrive": {
     "sharedDriveModal": {
       "title": "Nueva unidad de equipo",
       "nameLabel": "Nombre de la unidad de equipo",
-      "add": "Añadir",
       "cancel": "Cancelar",
       "create": "Crear",
       "save": "Guardar",
