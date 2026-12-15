@@ -25,89 +25,79 @@ yarn add --dev cozy-tsconfig
 
 ## 🚀 Usage
 
-### Typechecking in the IDE
+The package provides three configurations:
 
-The basic usage is to extend the configuration file to have Typechecking in your IDE.<br/>
+| Extends                 | For                                        | Paths it sets                                                                 |
+| ----------------------- | ------------------------------------------ | ----------------------------------------------------------------------------- |
+| `cozy-tsconfig/app`     | an application compiled by a bundler       | `@/*` is `src/*`, `node_modules` and `build` are excluded                     |
+| `cozy-tsconfig/library` | a library that emits its declaration files | `src` is included, declarations go from `src` (`rootDir`) to `dist`           |
+| `cozy-tsconfig`         | anything else                              | none, only the compiler options: provide `include` and the directories yourself |
 
-To use it, create a `tsconfig.json` file in the root of your project and extend the configuration. Please note that you have to provide paths to your source and output directories, as it can not be provided by the configuration file itself.<br/>
+The presets write their paths with `${configDir}`, the directory of the project that extends them, so your `tsconfig.json` does not repeat them.
 
-Here is an example where your work is in `src` and `test` and your output is in `dist`.
-Obviously, you don't want to typecheck `dist` files so you ignore them alongside `node_modules` or anything else unwanted.
+### An application
+
+Create a `tsconfig.json` file in the root of your project:
 
 ```json
 {
-  "extends": "cozy-tsconfig",
-  "include": ["src/**/*", "test/**/*"],
-  "exclude": [
-    "node_modules",
-    "dist"
-  ]
+  "extends": "cozy-tsconfig/app"
 }
 ```
 
-### Typechecking in the CI/CD pipeline (optional)
+TypeScript only checks the types and emits nothing, the bundler compiles the code. Rsbuild reads the `@/*` alias from this file.<br/>
 
-If you want to use TypeScript in your CI/CD pipeline (for instance if you just run linter and tests without building yet), you can use the following script to check your codebase:
+`paths` is replaced as a whole when you define it. To add an alias, repeat the one of the preset:
+
+```json
+{
+  "extends": "cozy-tsconfig/app",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/test/*": ["./test/*"]
+    }
+  }
+}
+```
+
+You can then check your codebase in your CI/CD pipeline:
 
 ```json
 {
   "scripts": {
-    "typecheck": "yarn tsc --noEmit"
+    "typecheck": "yarn tsc"
   }
 }
 ```
 
-### Emit declaration files (useful for libraries)
+### A library
 
-To emit declaration files, create a **new** file in the root of your project, for instance `tsconfig-build.json`.<br/>
-
-The configuration does not say where to emit them: provide `declarationDir`, and `rootDir`, in the `compilerOptions` field of your `tsconfig.json`. TypeScript 6 and later no longer infer `rootDir` from the files, and stop with an error when it is missing.<br/>
-
-This file will be used to emit declarations, it will extend the base config but only include the files you want to actually emit declarations for.<br/>
-
-Here is a basic example of what you can do:
+Create a `tsconfig.json` file in the root of your project:
 
 ```json
 {
-  "extends": "./tsconfig.json",
-  "include": [
-    "src/**/*",
-  ],
-  "exclude": [
-    "**/*.spec.js",
-    "**/*.spec.jsx",
-    "**/*.spec.ts",
-    "**/*.spec.tsx",
-    "**/*.test.js"
-    "**/*.test.jsx",
-    "**/*.test.ts",
-    "**/*.test.tsx",
-    "tests"
-  ],
-  "compilerOptions": {
-    "declarationDir": "dist",
-    "rootDir": "src"
-  }
+  "extends": "cozy-tsconfig/library"
 }
 ```
 
-Following the example above where we typechecked our tests, we now only emit declaration files for the `src` directory, and we ignore all test files. We don't want to emit declaration files for our tests, as they are not part of the public API of our library.<br/>
+The files of `src` are checked and their declaration files are emitted to `dist`. `jsx` is set to `react`, the classic runtime, which is what Babel compiles with `babel-preset-cozy-app`.<br/>
 
-Then, you can use the following scripts to build your project and your declarations in sequence:
+You can use the following scripts to build your project and your declarations in sequence:
 
 ```json
 {
   "scripts": {
     "build": "yarn build:js && yarn build:types",
     "build:js": "babel ./src -d ./dist",
-    "build:types": "yarn tsc -p tsconfig-build.json"
+    "build:types": "yarn tsc"
   }
 }
 ```
 
-This will use the build config to emit declaration files (the build config ignores test files and won't emit declaration files for them). As mentionned earlier, TypeScript will not transpile your code, so you need to use another tool to do that. In this example, we used Babel to transpile our code.<br/>
+As mentionned earlier, TypeScript will not transpile your code, so you need to use another tool to do that. In this example, we used Babel to transpile our code.<br/>
 
-Do not forget to update your `package.json` accordingly. You need to point to the `dist` directory for the `main` field, and to the `dist/index.d.ts` file for the `types` field (assuming your build directory is called `dist`).
+Do not forget to update your `package.json` accordingly. You need to point to the `dist` directory for the `main` field, and to the `dist/index.d.ts` file for the `types` field.
 
 ```json
 {
@@ -118,6 +108,47 @@ Do not forget to update your `package.json` accordingly. You need to point to th
 }
 ```
 
+### A library that also typechecks its tests
+
+The test files are not part of the public API of your library: they must be typechecked, but must not get declaration files. Use two files.<br/>
+
+`tsconfig.json`, read by your IDE, includes the tests. They are outside `src`, so `rootDir` moves to the root of the project:
+
+```json
+{
+  "extends": "cozy-tsconfig/library",
+  "include": ["src/**/*", "tests"],
+  "compilerOptions": {
+    "rootDir": ".",
+    "types": ["jest"]
+  }
+}
+```
+
+`tsconfig-build.json` emits the declaration files, for `src` only and without the test files:
+
+```json
+{
+  "extends": "./tsconfig.json",
+  "include": ["src/**/*"],
+  "exclude": [
+    "**/*.spec.js",
+    "**/*.spec.jsx",
+    "**/*.spec.ts",
+    "**/*.spec.tsx",
+    "**/*.test.js",
+    "**/*.test.jsx",
+    "**/*.test.ts",
+    "**/*.test.tsx"
+  ],
+  "compilerOptions": {
+    "rootDir": "./src"
+  }
+}
+```
+
+The build script then uses this file: `"build:types": "yarn tsc -p tsconfig-build.json"`.
+
 ### Overriding the configuration
 
 If the provided configuration file don't exactly fit your needs, you can override it.<br/>
@@ -126,7 +157,7 @@ For example, if you want to disable strict mode, you can do:
 
 ```json
 {
-  "extends": "cozy-tsconfig",
+  "extends": "cozy-tsconfig/library",
   "compilerOptions": {
     "strict": false
   }
@@ -141,7 +172,7 @@ TypeScript 6 and later no longer include every `@types` package of `node_modules
 
 ```json
 {
-  "extends": "cozy-tsconfig",
+  "extends": "cozy-tsconfig/app",
   "compilerOptions": {
     "types": ["jest", "node"]
   }
