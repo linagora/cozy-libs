@@ -1,23 +1,11 @@
 {
-  // Paths related properties don't work when extending from a package
-  //"include": [
-  //  "src/**/*",
-  //  "tests"
-  //],
-  //"exclude": [
-  //  "node_modules",
-  //  "dist"
-  //],
+  // The options shared by every project. Paths are set by the presets, `library.json`
+  // and `app.json`, or by the project itself.
   "compilerOptions": {
     "allowJs": true, // Disable if you don't have any .js files or if you have too many errors
-    "allowSyntheticDefaultImports": true,
     "declaration": true,
-    // "declarationDir": "./dist" is intentionally omitted - when extending this config,
-    // TypeScript resolves relative paths from the config file location, not the project root.
-    // Define "declarationDir" in your project's tsconfig.json instead.
     "emitDeclarationOnly": true,
     "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true,
     "isolatedModules": true,
     // The automatic JSX runtime, as the bundler of the applications compiles it
     "jsx": "react-jsx",
@@ -29,9 +17,6 @@
     // resolved by the bundler. TypeScript checks these imports by default since 6.0
     // and cannot resolve them.
     "noUncheckedSideEffectImports": false,
-    // "outDir": "./dist" is intentionally omitted - when extending this config,
-    // TypeScript resolves relative paths from the config file location, not the project root.
-    // Define "outDir" in your project's tsconfig.json instead.
     "resolveJsonModule": true,
     "skipLibCheck": true,
     "strict": true, // Disable if you have too many errors
