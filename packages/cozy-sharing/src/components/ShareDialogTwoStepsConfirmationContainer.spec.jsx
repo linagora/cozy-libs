@@ -390,7 +390,6 @@ const getMockProps = () => {
     showShareByEmail: true,
     showShareByLink: false,
     showShareOnlyByLink: null,
-    showWhoHasAccess: true,
     onRevoke: jest.fn(),
     onShare: jest.fn(),
     createContact: jest.fn()

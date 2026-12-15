@@ -100,7 +100,6 @@ const ShareDialogTwoStepsConfirmationContainer = ({
   showShareByEmail,
   showShareByLink,
   showShareOnlyByLink,
-  showWhoHasAccess,
   isAutoOpenSettings,
   twoStepsConfirmationMethods = {},
   dialogContentOnShare: DialogContentOnShare,
@@ -223,7 +222,6 @@ const ShareDialogTwoStepsConfirmationContainer = ({
         showShareByEmail={showShareByEmail}
         showShareByLink={showShareByLink}
         showShareOnlyByLink={showShareOnlyByLink}
-        showWhoHasAccess={showWhoHasAccess}
         isAutoOpenSettings={isAutoOpenSettings}
         recipientsToBeConfirmed={recipientsToBeConfirmed}
         verifyRecipient={showConfirmationDialog}

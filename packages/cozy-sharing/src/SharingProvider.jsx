@@ -620,8 +620,7 @@ export class SharingProvider extends Component {
         file: document,
         sharecode,
         getOwner: this.state.getOwner,
-        getSharingById: this.state.getSharingById,
-        documentType: this.state.documentType
+        getSharingById: this.state.getSharingById
       })
     }
   }
@@ -645,8 +644,7 @@ export class SharingProvider extends Component {
       file: document,
       sharecode: code,
       getOwner: this.state.getOwner,
-      getSharingById: this.state.getSharingById,
-      documentType: this.state.documentType
+      getSharingById: this.state.getSharingById
     })
   }
 

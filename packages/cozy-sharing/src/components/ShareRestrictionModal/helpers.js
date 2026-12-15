@@ -3,7 +3,6 @@ import { endOfDay } from 'date-fns'
 import { generateWebLink } from 'cozy-client'
 import minilog from 'cozy-minilog'
 
-import { getAppSlugFromDocumentType } from '../../helpers/link'
 import { getShortcode } from '../../helpers/shortcodes'
 
 const log = minilog('ShareRestrictionModal/helpers')
@@ -73,8 +72,7 @@ export const createSharingLink = async ({
     file,
     sharecode: code,
     getOwner,
-    getSharingById,
-    documentType
+    getSharingById
   })
 }
 
@@ -86,7 +84,6 @@ export const createSharingLink = async ({
  * @param {string} options.sharecode - Share code
  * @param {Function} options.getOwner - Function to get the owner of a sharing
  * @param {Function} options.getSharingById - Function to get a sharing by ID
- * @param {string} options.documentType - Type of the document
  * @returns {string} - The generated web link
  */
 export const generateShareLinkFromFile = ({
@@ -94,8 +91,7 @@ export const generateShareLinkFromFile = ({
   file,
   sharecode,
   getOwner,
-  getSharingById,
-  documentType
+  getSharingById
 }) => {
   let cozyUrl = client.getStackClient().uri
   if (file.driveId) {
@@ -107,7 +103,7 @@ export const generateShareLinkFromFile = ({
     cozyUrl,
     searchParams: [['sharecode', sharecode]],
     pathname: '/public',
-    slug: getAppSlugFromDocumentType({ documentType }),
+    slug: 'drive',
     subDomainType: client.capabilities.flat_subdomains ? 'flat' : 'nested'
   })
 }

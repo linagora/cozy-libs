@@ -160,36 +160,6 @@
       }
     }
   },
-  "Albums": {
-    "share": {
-      "cta": "Partager",
-      "title": "Partager « %{name} » avec d'autres",
-      "details": {
-        "title": "Détails du partage"
-      },
-      "sharedByMe": "Partagé",
-      "shared": "Partagé",
-      "sharedWithMe": "Partagé avec moi",
-      "shareByLink": {
-        "send": "Envoyer le lien",
-        "copy": "Copier le lien",
-        "copiedButton": "Copié",
-        "permserror": "Une erreur est survenue lors du changement de permissions du lien, merci de réessayer.",
-        "shareDescription": "Voici le lien de partage de l'album %{name} :"
-      },
-      "shareByEmail": {
-        "emailPlaceholder": "Saisissez l'email ou le nom du destinataire.",
-        "singleContactSuccess": "Vous avez envoyé une invitation à %{email}.",
-        "contactSuccess": "Vous avez invité %{smart_count} contact. |||| Vous avez invité %{smart_count} contacts.",
-        "singleGroupSuccess": "Vous avez invité les membres du groupe %{groupName}.",
-        "groupSuccess": "Vous avez invité les membres de %{smart_count} groupe. |||| Vous avez invité les membres de %{smart_count} groupes.",
-        "contactAndGroupSuccess": "Vous avez invité %{nbContact} contacts et les membres de %{nbGroup} groupes."
-      },
-      "error": {
-        "generic": "Une erreur est survenue lors de la création du lien de partage de l'album, merci de réessayer"
-      }
-    }
-  },
   "Organizations": {
     "share": {
       "cta": "Partager",

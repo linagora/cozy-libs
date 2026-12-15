@@ -218,9 +218,8 @@ Link and email sharing can coexist on the same resource. The recipient's permiss
 |-----------|------|--------|
 | Who can create/manage | Owner or Editor (`canReshare` = owner, or `open_sharing && !read_only`) | `canReshare()` in `state.js` |
 | Document type restriction | Hidden when `documentType === 'Organizations'` | `ShareModal.jsx:33` |
-| Albums | Link-only, read-only permissions only | `ShareModal.jsx:30`, `link.js:3` |
 | Public access block | Shown under the members when the modal enables it (`showPublicAccess`) and the user can manage the link (`canManageLink`); not shown in `EditSharedDriveModal` | `WhoHasAccess.jsx` |
-| Link rights | Viewer only for albums and for read-only members of a shared drive (the stack refuses editor links to them) | `helpers/publicAccess.js` |
+| Link rights | Viewer only for read-only members of a shared drive (the stack refuses editor links to them) | `helpers/publicAccess.js` |
 | Expiration date toggle default | Controlled by `sharing.date-toggle.enabled` flag (default: false) | `ShareRestrictionModal.jsx:62` |
 | Link deactivation | Revokes the permission document; regenerates a new URL on reactivation | `SharingProvider.jsx:635` |
 | Apps readable by the link | Only when `linkAppSlugs` is set, for new links outside shared drives; if the stack refuses the rule, the link is kept without it; the rule is not sent again when the link's rights change | `letLinkReadApps` in `SharingProvider.jsx` |

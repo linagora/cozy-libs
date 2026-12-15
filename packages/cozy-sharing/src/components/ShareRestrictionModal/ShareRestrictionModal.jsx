@@ -170,8 +170,7 @@ export const ShareRestrictionModal = ({ file, onClose }) => {
         file,
         sharecode: perms.attributes.shortcodes.code,
         getOwner,
-        getSharingById,
-        documentType
+        getSharingById
       })
     )
 

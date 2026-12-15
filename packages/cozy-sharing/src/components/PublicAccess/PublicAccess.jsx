@@ -58,7 +58,6 @@ const PublicAccess = ({
   })
   const menuValue = getMenuValue({ link, permissions })
   const isViewerOnly = isViewerOnlyLink({
-    documentType,
     document,
     hasWriteAccess,
     getSharingById
