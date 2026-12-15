@@ -20,7 +20,6 @@ const SharingContent = ({
   showShareByEmail,
   showShareByLink,
   showShareOnlyByLink,
-  showWhoHasAccess,
   isAutoOpenSettings,
   recipientsToBeConfirmed,
   verifyRecipient,
@@ -77,22 +76,20 @@ const SharingContent = ({
           />
         )}
       </div>
-      {showWhoHasAccess && (
-        <WhoHasAccessWrapper
-          showEmptyState={isEmptyStateShown}
-          showPublicAccess={showShareByLink}
-          isAutoOpenSettings={isAutoOpenSettings}
-          document={document}
-          documentType={documentType}
-          isOwner={isOwner}
-          onRevoke={onRevoke}
-          onRevokeSelf={onRevokeSelf}
-          recipients={recipients}
-          recipientsToBeConfirmed={recipientsToBeConfirmed}
-          verifyRecipient={verifyRecipient}
-          link={link}
-        />
-      )}
+      <WhoHasAccessWrapper
+        showEmptyState={isEmptyStateShown}
+        showPublicAccess={showShareByLink}
+        isAutoOpenSettings={isAutoOpenSettings}
+        document={document}
+        documentType={documentType}
+        isOwner={isOwner}
+        onRevoke={onRevoke}
+        onRevokeSelf={onRevokeSelf}
+        recipients={recipients}
+        recipientsToBeConfirmed={recipientsToBeConfirmed}
+        verifyRecipient={verifyRecipient}
+        link={link}
+      />
     </div>
   )
 }

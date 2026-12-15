@@ -888,9 +888,6 @@ describe('generating a sharing link', () => {
     expect(getSharingLink(state, 'folder_1', 'Files')).toBe(
       'https://drive.cozy.tools/public?sharecode=longcode'
     )
-    expect(getSharingLink(state, 'folder_1', 'Albums')).toBe(
-      'https://photos.cozy.tools/public?sharecode=longcode'
-    )
   })
 
   it('should throw when no doctype mapping is found', () => {

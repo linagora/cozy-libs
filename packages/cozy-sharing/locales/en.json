@@ -160,36 +160,6 @@
       }
     }
   },
-  "Albums": {
-    "share": {
-      "cta": "Share",
-      "title": "Share  \"%{name}\" with others",
-      "details": {
-        "title": "Sharing details"
-      },
-      "sharedByMe": "Shared",
-      "shared": "Shared",
-      "sharedWithMe": "Shared with me",
-      "shareByLink": {
-        "send": "Send link",
-        "copy": "Copy link",
-        "copiedButton": "Copied",
-        "permserror": "An error occurred while changing the permissions of the link, please try again.",
-        "shareDescription": "Here is the link to the album %{name}:"
-      },
-      "shareByEmail": {
-        "emailPlaceholder": "Enter the email address or name of the recipient",
-        "singleContactSuccess": "You sent an invite to %{email}.",
-        "contactSuccess": "You sent an invite to %{smart_count} contact. |||| You sent an invite to %{smart_count} contacts.",
-        "singleGroupSuccess": "You sent an invite to the members of the %{groupName} group.",
-        "groupSuccess": "You sent an invite to the members of %{smart_count} group. |||| You sent an invite to the members of %{smart_count} groups.",
-        "contactAndGroupSuccess": "You sent an invite to %{nbContact} contacts and the members of %{nbGroup} groups."
-      },
-      "error": {
-        "generic": "An error occurred when creating the album share link, please try again."
-      }
-    }
-  },
   "Organizations": {
     "share": {
       "cta": "Share",

@@ -796,8 +796,6 @@ const getSlugForDoctype = documentType => {
     case 'Files':
     case 'Document':
       return 'drive'
-    case 'Albums':
-      return 'photos'
     default:
       throw new Error(
         `Sharing link: don't know which app to use for doctype ${documentType}`

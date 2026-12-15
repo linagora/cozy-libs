@@ -1,4 +1,3 @@
-import { isOnlyReadOnlyLinkAllowed } from './link'
 import {
   checkIsPermissionHasPassword,
   checkIsReadOnlyPermissions,
@@ -37,19 +36,16 @@ export const getPublicAccessStatus = ({ link, permissions }) => {
  * editor links.
  *
  * @param {object} params
- * @param {string} params.documentType - Type of the shared document
  * @param {object} params.document - Shared document
  * @param {Function} params.hasWriteAccess - From the sharing context
  * @param {Function} params.getSharingById - From the sharing context
  * @returns {boolean}
  */
 export const isViewerOnlyLink = ({
-  documentType,
   document,
   hasWriteAccess,
   getSharingById
 }) => {
-  if (isOnlyReadOnlyLinkAllowed({ documentType })) return true
   if (!document.driveId || !getSharingById(document.driveId)) return false
   return !hasWriteAccess(document._id, document.driveId)
 }

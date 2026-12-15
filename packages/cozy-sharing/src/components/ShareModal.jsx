@@ -26,13 +26,11 @@ export const ShareModal = ({
   sharingDesc,
   twoStepsConfirmationMethods
 }) => {
-  const shareDialogOnlyByLink =
-    flag('cozy.hide-sharing-cozy-to-cozy') || documentType === 'Albums'
+  const shareDialogOnlyByLink = flag('cozy.hide-sharing-cozy-to-cozy')
 
   const showShareByEmail = !hasSharedParent && !hasSharedChild
   const showShareByLink = documentType !== 'Organizations'
   const showShareOnlyByLink = hasSharedParent || hasSharedChild
-  const showWhoHasAccess = documentType !== 'Albums'
 
   return shareDialogOnlyByLink ? (
     <ShareDialogOnlyByLink
@@ -67,7 +65,6 @@ export const ShareModal = ({
       showShareByEmail={showShareByEmail}
       showShareByLink={showShareByLink}
       showShareOnlyByLink={showShareOnlyByLink}
-      showWhoHasAccess={showWhoHasAccess}
       autoOpenShareRestriction={autoOpenShareRestriction}
       twoStepsConfirmationMethods={twoStepsConfirmationMethods}
     />

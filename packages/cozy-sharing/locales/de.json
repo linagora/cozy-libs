@@ -160,36 +160,6 @@
       }
     }
   },
-  "Albums": {
-    "share": {
-      "cta": "Teilen",
-      "title": "„%{name}“ mit anderen teilen",
-      "details": {
-        "title": "Freigabedetails"
-      },
-      "sharedByMe": "Geteilt",
-      "shared": "Geteilt",
-      "sharedWithMe": "Mit mir geteilt",
-      "shareByLink": {
-        "send": "Link senden",
-        "copy": "Link kopieren",
-        "copiedButton": "Kopiert",
-        "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-        "shareDescription": "Hier ist der Link zum Album %{name}:"
-      },
-      "shareByEmail": {
-        "emailPlaceholder": "Geben Sie die E-Mail-Adresse oder den Namen des Empfängers ein",
-        "singleContactSuccess": "Sie haben eine Einladung an %{email} gesendet.",
-        "contactSuccess": "Sie haben eine Einladung an %{smart_count} Kontakt gesendet. |||| Sie haben eine Einladung an %{smart_count} Kontakte gesendet.",
-        "singleGroupSuccess": "Sie haben eine Einladung an die Mitglieder der Gruppe %{groupName} gesendet.",
-        "groupSuccess": "Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppe gesendet. |||| Sie haben eine Einladung an die Mitglieder von %{smart_count} Gruppen gesendet.",
-        "contactAndGroupSuccess": "Sie haben eine Einladung an %{nbContact} Kontakte und die Mitglieder von %{nbGroup} Gruppen gesendet."
-      },
-      "error": {
-        "generic": "Beim Erstellen des Freigabelinks für das Album ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
-      }
-    }
-  },
   "Organizations": {
     "share": {
       "cta": "Teilen",

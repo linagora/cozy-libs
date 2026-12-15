@@ -34,12 +34,6 @@ describe('ShareModal component', () => {
     expect(root.getByText('ShareDialogCozyToCozy'))
   })
 
-  it('should render ShareDialogOnlyByLink if type is Albums', () => {
-    const root = setup({ documentType: 'Albums' })
-
-    expect(root.getByText('ShareDialogOnlyByLink'))
-  })
-
   it('should render ShareDialogCozyToCozy if type is Notes', () => {
     const root = setup({ documentType: 'Notes' })
 

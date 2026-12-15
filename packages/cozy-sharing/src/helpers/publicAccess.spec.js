@@ -54,20 +54,9 @@ describe('getPublicAccessStatus', () => {
 })
 
 describe('isViewerOnlyLink', () => {
-  it('allows only viewer links on albums', () => {
-    expect(
-      isViewerOnlyLink({
-        documentType: 'Albums',
-        document: { _id: '1' },
-        hasWriteAccess: () => true
-      })
-    ).toBe(true)
-  })
-
   it('allows only viewer links to a read-only shared drive member', () => {
     expect(
       isViewerOnlyLink({
-        documentType: 'Files',
         document: { _id: '1', driveId: 'd' },
         hasWriteAccess: () => false,
         getSharingById: () => ({ id: 'd' })
@@ -78,7 +67,6 @@ describe('isViewerOnlyLink', () => {
   it('allows editor links on a folder whose shared drive no longer exists', () => {
     expect(
       isViewerOnlyLink({
-        documentType: 'Files',
         document: { _id: '1', driveId: 'd' },
         hasWriteAccess: () => false,
         getSharingById: () => undefined
@@ -89,7 +77,6 @@ describe('isViewerOnlyLink', () => {
   it('allows editor links otherwise', () => {
     expect(
       isViewerOnlyLink({
-        documentType: 'Files',
         document: { _id: '1', driveId: 'd' },
         hasWriteAccess: () => true,
         getSharingById: () => ({ id: 'd' })
@@ -97,7 +84,6 @@ describe('isViewerOnlyLink', () => {
     ).toBe(false)
     expect(
       isViewerOnlyLink({
-        documentType: 'Files',
         document: { _id: '1' },
         hasWriteAccess: () => false
       })
