@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [47.0.6](https://github.com/linagora/cozy-libs/compare/cozy-sharing@47.0.5...cozy-sharing@47.0.6) (2026-12-15)
+
+**Note:** Version bump only for package cozy-sharing
+
+
+
+
+
 ## [47.0.5](https://github.com/linagora/cozy-libs/compare/cozy-sharing@47.0.4...cozy-sharing@47.0.5) (2026-12-14)
 
 **Note:** Version bump only for package cozy-sharing
