@@ -1,32 +1,38 @@
+import { spawnSync } from 'child_process'
+import fs from 'fs'
 import path from 'path'
 
-import ts from 'typescript'
-
 const root = path.join(__dirname, '..')
-const options = {
-  strict: true,
-  noEmit: true,
-  esModuleInterop: true,
-  module: ts.ModuleKind.ESNext,
-  moduleResolution: ts.ModuleResolutionKind.Bundler,
-  target: ts.ScriptTarget.ES2020,
-  lib: ['lib.es2020.d.ts', 'lib.dom.d.ts'],
-  types: []
-}
+const tsc = require.resolve('typescript/bin/tsc')
+const options = [
+  '--ignoreConfig',
+  '--strict',
+  '--noEmit',
+  '--module',
+  'esnext',
+  '--moduleResolution',
+  'bundler',
+  '--target',
+  'es2020',
+  '--lib',
+  'es2020,dom',
+  '--pretty',
+  'false'
+]
 
 // The errors of a client written against index.d.ts
 const typeErrors = source => {
-  const file = path.join(root, 'client-check.ts')
-  const host = ts.createCompilerHost(options)
-  const getSourceFile = host.getSourceFile
-  host.getSourceFile = (name, ...rest) =>
-    name === file
-      ? ts.createSourceFile(name, source, ts.ScriptTarget.ES2020)
-      : getSourceFile(name, ...rest)
-  const program = ts.createProgram([file], options, host)
-  return ts
-    .getPreEmitDiagnostics(program)
-    .map(diagnostic => ts.flattenDiagnosticMessageText(diagnostic.messageText))
+  // One file per process: Jest runs this spec in several workers
+  const file = path.join(root, `client-check-${process.pid}.ts`)
+  fs.writeFileSync(file, source)
+  try {
+    const { stdout } = spawnSync(process.execPath, [tsc, ...options, file], {
+      encoding: 'utf8'
+    })
+    return stdout.split('\n').filter(line => /error TS\d+/.test(line))
+  } finally {
+    fs.unlinkSync(file)
+  }
 }
 
 describe('index.d.ts', () => {

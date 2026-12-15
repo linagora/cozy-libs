@@ -10,7 +10,7 @@
     "@babel/cli": "7.16.8",
     "@babel/core": "7.16.12",
     "babel-preset-cozy-app": "^2.8.6",
-    "typescript": "5.5.2"
+    "typescript": "7.0.2"
   },
   "files": [
     "dist"
