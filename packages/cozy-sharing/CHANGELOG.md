@@ -3,6 +3,27 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [48.0.0](https://github.com/linagora/cozy-libs/compare/cozy-sharing@47.0.7...cozy-sharing@48.0.0) (2026-12-15)
+
+
+### Features
+
+* **cozy-sharing:** Remove the Albums document type ([9ad952e](https://github.com/linagora/cozy-libs/commit/9ad952e31724ed41900092e975589138ac1b2c34))
+
+
+### BREAKING CHANGES
+
+* **cozy-sharing:** `documentType="Albums"` is no longer supported. Its
+wording, its link-only dialog, its viewer-only links and its link to
+the photos app are removed, and `DOCUMENT_TYPE.ALBUMS` no longer
+exists. An app that shares albums must stay on cozy-sharing 47.
+
+Assisted-by: LLM
+
+
+
+
+
 ## [47.0.7](https://github.com/linagora/cozy-libs/compare/cozy-sharing@47.0.6...cozy-sharing@47.0.7) (2026-12-15)
 
 **Note:** Version bump only for package cozy-sharing
