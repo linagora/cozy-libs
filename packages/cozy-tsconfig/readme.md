@@ -13,7 +13,7 @@
 yarn add --dev cozy-tsconfig
 ```
 
-*This config requires TypeScript 4.5 or later*
+*This config requires TypeScript 5.6 or later*
 
 ## 📦 What's included by default
 
@@ -21,6 +21,7 @@ yarn add --dev cozy-tsconfig
 - \[x] Only emit declaration files, no transpiling, you need Babel or another transpiler to do that.
 - \[x] JavaScript files are not ignored, meaning automatic declaration files *will* be emitted for them.
 - \[x] `jsx` is supported and set to `react`.
+- \[x] Imports made for their side effect, such as `import './index.styl'`, are not checked: the bundler resolves them.
 
 ## 🚀 Usage
 
@@ -60,7 +61,7 @@ If you want to use TypeScript in your CI/CD pipeline (for instance if you just r
 
 To emit declaration files, create a **new** file in the root of your project, for instance `tsconfig-build.json`.<br/>
 
-By default, this configuration will emit declaration files in the `dist` directory, but you can overwrite it by providing a `declarationDir` option in the `compilerOptions` field.<br/>
+The configuration does not say where to emit them: provide `declarationDir`, and `rootDir`, in the `compilerOptions` field of your `tsconfig.json`. TypeScript 6 and later no longer infer `rootDir` from the files, and stop with an error when it is missing.<br/>
 
 This file will be used to emit declarations, it will extend the base config but only include the files you want to actually emit declarations for.<br/>
 
@@ -84,7 +85,8 @@ Here is a basic example of what you can do:
     "tests"
   ],
   "compilerOptions": {
-    "declarationDir": "build" // If your lib directory is not named `dist`, you can overwrite it here
+    "declarationDir": "dist",
+    "rootDir": "src"
   }
 }
 ```
@@ -132,6 +134,19 @@ For example, if you want to disable strict mode, you can do:
 ```
 
 Please refer to the [TypeScript documentation](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) for more information.
+
+### Global types
+
+TypeScript 6 and later no longer include every `@types` package of `node_modules`. List the ones whose globals you use, for instance the test globals:
+
+```json
+{
+  "extends": "cozy-tsconfig",
+  "compilerOptions": {
+    "types": ["jest", "node"]
+  }
+}
+```
 
 ## 💡 Recommendations
 

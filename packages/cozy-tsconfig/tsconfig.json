@@ -24,6 +24,10 @@
     "module": "esnext",
     "moduleResolution": "bundler",
     "noFallthroughCasesInSwitch": true,
+    // Style files are imported for their side effect (`import './index.styl'`) and
+    // resolved by the bundler. TypeScript checks these imports by default since 6.0
+    // and cannot resolve them.
+    "noUncheckedSideEffectImports": false,
     // "outDir": "./dist" is intentionally omitted - when extending this config,
     // TypeScript resolves relative paths from the config file location, not the project root.
     // Define "outDir" in your project's tsconfig.json instead.
