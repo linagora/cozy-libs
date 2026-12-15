@@ -3,7 +3,9 @@ import fs from 'fs'
 import path from 'path'
 
 const root = path.join(__dirname, '..')
-const tsc = require.resolve('typescript/bin/tsc')
+// TypeScript 7 exports its package.json, not its binary
+const packageFile = require.resolve('typescript/package.json')
+const tsc = path.join(path.dirname(packageFile), require(packageFile).bin.tsc)
 const options = [
   '--ignoreConfig',
   '--strict',
