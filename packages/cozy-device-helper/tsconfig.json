@@ -1,10 +1,6 @@
 {
-  "extends": "cozy-tsconfig",
-  "include": ["src/**/*"],
-  "exclude": ["node_modules", "dist"],
+  "extends": "cozy-tsconfig/library",
   "compilerOptions": {
-    "declarationDir": "./dist",
-    "rootDir": "./src",
     "strict": false
   }
 }
