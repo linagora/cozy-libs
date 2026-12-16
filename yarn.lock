@@ -17257,6 +17257,7 @@ __metadata:
     stylus: "npm:^0.64.0"
     stylus-loader: "npm:^9.0.0"
     twake-i18n: "npm:^0.3.0"
+    typescript: "npm:7.0.2"
   peerDependencies:
     "@cozy/minilog": ">=1.0.0"
     "@linagora/twake-icons": ">=2.10.0"
