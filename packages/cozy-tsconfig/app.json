@@ -1,6 +1,4 @@
 {
-  // An application: the bundler compiles it, TypeScript only checks the types.
-  // `${configDir}` is the directory of the project that extends this file.
   "extends": "./tsconfig.json",
   "exclude": ["${configDir}/node_modules", "${configDir}/build"],
   "compilerOptions": {
