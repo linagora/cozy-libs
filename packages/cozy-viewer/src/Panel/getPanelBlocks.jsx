@@ -14,7 +14,7 @@ import { getAntivirusStatus } from './helpers'
  */
 
 /**
- * @typedef {Object.<string, PanelBlockSpec>} PanelBlocksSpecs
+ * @typedef {Record<string, PanelBlockSpec>} PanelBlocksSpecs
  */
 
 /**
@@ -80,6 +80,7 @@ export const getPanelBlocksSpecs = (isPublic = false, panelProps) =>
  * @param {Object} options
  * @param {PanelBlocksSpecs} options.panelBlocksSpecs - Specs of the blocks to display in the panel
  * @param {import('cozy-client/types/types').FileDocument} options.file - File object
+ * @param {Function} options.t - Translation function
  * @returns {Array.<React.Component>}
  */
 const getPanelBlocks = ({ panelBlocksSpecs, file, t }) => {
