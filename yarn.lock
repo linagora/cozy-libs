@@ -18182,6 +18182,7 @@ __metadata:
     node-gyp: "npm:^11.1.0"
     remark-cli: "npm:9.0.0"
     rstack: "npm:0.9.5"
+    typescript: "npm:6.0.3"
   languageName: unknown
   linkType: soft
 

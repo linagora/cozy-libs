@@ -32,7 +32,8 @@
     "lerna": "9.0.7",
     "node-gyp": "^11.1.0",
     "remark-cli": "9.0.0",
-    "rstack": "0.9.5"
+    "rstack": "0.9.5",
+    "typescript": "6.0.3"
   },
   "husky": {
     "hooks": {

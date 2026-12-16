@@ -1,3 +1,11 @@
 {
-  "extends": ["cozy-libs"]
+  "extends": ["cozy-libs"],
+  "packageRules": [
+    {
+      "description": "TypeScript 7 has no compiler API, which Storybook and typescript-eslint load from the root, and loses typings of cozy-minilog",
+      "matchFileNames": ["package.json", "packages/cozy-minilog/package.json"],
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7.0.0"
+    }
+  ]
 }
