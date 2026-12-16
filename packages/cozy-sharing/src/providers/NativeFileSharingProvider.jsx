@@ -3,6 +3,7 @@ import React, { useState, useEffect, createContext, useContext } from 'react'
 import { isFlagshipApp } from 'cozy-device-helper'
 import { useWebviewIntent } from 'cozy-intent'
 
+/** @type {React.Context<{ isNativeFileSharingAvailable: boolean, shareFilesNative: (filesIds: string[]) => Promise<any> }>} */
 const NativeFileSharingContext = createContext()
 
 export const useNativeFileSharing = () => {
@@ -14,6 +15,9 @@ export const useNativeFileSharing = () => {
   return context
 }
 
+/**
+ * @param {{ children?: React.ReactNode }} props
+ */
 export const NativeFileSharingProvider = ({ children }) => {
   const webviewIntent = useWebviewIntent()
 

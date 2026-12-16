@@ -76,6 +76,7 @@ const ShareModalContent = props => {
   )
 }
 
+/** @type {React.ComponentType<{ document?: object, autoOpenShareRestriction?: boolean, enableActivityReport?: boolean, onRevokeSuccess?: Function, [prop: string]: any }>} */
 export const ShareModal = withLocales(ShareModalContent)
 
 ShareModal.propTypes = {

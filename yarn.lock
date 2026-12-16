@@ -18401,6 +18401,7 @@ __metadata:
     snarkdown: "npm:^2.0.0"
     storybook: "npm:7.6.0"
     twake-i18n: "npm:^0.8.4"
+    typescript: "npm:7.0.2"
   peerDependencies:
     "@linagora/twake-icons": ">=2.9.0"
     cozy-client: ">=62.4.0"
