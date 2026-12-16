@@ -3,9 +3,16 @@
   "include": ["src/**/*.js", "src/**/*.jsx", "src/**/*.ts", "src/**/*.tsx"],
   "exclude": [
     "test",
-    "**/*.spec.tsx",
+    "**/*.spec.js",
+    "**/*.spec.jsx",
     "**/*.spec.ts",
-    "**/*.test.tsx",
-    "**/*.test.ts"
-  ]
+    "**/*.spec.tsx",
+    "**/*.test.js",
+    "**/*.test.jsx",
+    "**/*.test.ts",
+    "**/*.test.tsx"
+  ],
+  "compilerOptions": {
+    "rootDir": "src"
+  }
 }
