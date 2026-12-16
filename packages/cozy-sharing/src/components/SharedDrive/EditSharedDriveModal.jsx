@@ -18,6 +18,7 @@ import { default as DumbShareByEmail } from '../ShareByEmail'
 import WhoHasAccessWrapper from '../WhoHasAccessWrapper'
 import SharedDriveHeader from './SharedDriveHeader'
 
+/** @type {React.ComponentType<{ onClose: Function, document: object, autoOpenShareRestriction?: boolean }>} */
 export const EditSharedDriveModal = withLocales(({ onClose, document }) => {
   const client = useClient()
   const { t } = useI18n()

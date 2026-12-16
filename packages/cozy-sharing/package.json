@@ -3,6 +3,7 @@
   "version": "48.0.1",
   "description": "Provides sharing login for React applications.",
   "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "author": "Cozy",
   "license": "MIT",
   "homepage": "https://github.com/linagora/cozy-libs/blob/master/packages/cozy-sharing/README.md",
@@ -15,7 +16,8 @@
     "url": "https://github.com/linagora/cozy-libs/issues"
   },
   "scripts": {
-    "build": "env BABEL_ENV=transpilation babel src -d dist --copy-files --verbose",
+    "build": "yarn build:types && env BABEL_ENV=transpilation babel src -d dist --copy-files --verbose",
+    "build:types": "tsc -p tsconfig-build.json",
     "postbuild": "find dist -name '*.snap' -exec rm {} \\;",
     "build:doc:react": "(cd ../.. && TARGET=cozy-sharing yarn build:doc:react)",
     "deploy:doc": "(cd ../.. && yarn deploy:doc)",
@@ -62,7 +64,8 @@
     "react-dom": "16.13.0",
     "react-router": "^5.0.1",
     "storybook": "7.6.0",
-    "twake-i18n": "^0.8.4"
+    "twake-i18n": "^0.8.4",
+    "typescript": "7.0.2"
   },
   "peerDependencies": {
     "@linagora/twake-icons": ">=2.9.0",

@@ -17257,6 +17257,7 @@ __metadata:
     stylus: "npm:^0.64.0"
     stylus-loader: "npm:^9.0.0"
     twake-i18n: "npm:^0.3.0"
+    typescript: "npm:7.0.2"
   peerDependencies:
     "@cozy/minilog": ">=1.0.0"
     "@linagora/twake-icons": ">=2.10.0"
@@ -18282,6 +18283,7 @@ __metadata:
     cozy-client: "npm:13.21.0"
     jest: "npm:30.3.0"
     mock-socket: "npm:9.0.0"
+    typescript: "npm:7.0.2"
   peerDependencies:
     cozy-client: ">=13.15.1"
   languageName: unknown
@@ -18401,6 +18403,7 @@ __metadata:
     snarkdown: "npm:^2.0.0"
     storybook: "npm:7.6.0"
     twake-i18n: "npm:^0.8.4"
+    typescript: "npm:7.0.2"
   peerDependencies:
     "@linagora/twake-icons": ">=2.9.0"
     cozy-client: ">=62.4.0"

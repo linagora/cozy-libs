@@ -2,6 +2,9 @@ import { useEffect } from 'react'
 
 import { useBarContext } from './BarProvider'
 
+/**
+ * @param {{ children?: React.ReactNode }} props
+ */
 function BarSearch({ children }) {
   const barContext = useBarContext()
 
