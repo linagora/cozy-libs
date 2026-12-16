@@ -1,5 +1,6 @@
 import { spawnSync } from 'child_process'
 import fs from 'fs'
+import os from 'os'
 import path from 'path'
 
 const root = path.join(__dirname, '..')
@@ -22,18 +23,30 @@ const options = [
   'false'
 ]
 
+// The typings, as the client imports them from outside the package
+const typings = JSON.stringify(path.join(root, 'index'))
+
 // The errors of a client written against index.d.ts
 const typeErrors = source => {
-  // One file per process: Jest runs this spec in several workers
-  const file = path.join(root, `client-check-${process.pid}.ts`)
-  fs.writeFileSync(file, source)
+  // The client is written outside the package: Jest watches the package, and a
+  // file written there starts the tests again
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cozy-interapp-types-'))
+  const file = path.join(dir, 'client.ts')
+  fs.writeFileSync(file, source.replace(/'\.\/index'/g, typings))
   try {
-    const { stdout } = spawnSync(process.execPath, [tsc, ...options, file], {
-      encoding: 'utf8'
-    })
-    return stdout.split('\n').filter(line => /error TS\d+/.test(line))
+    const { error, status, stdout, stderr } = spawnSync(
+      process.execPath,
+      [tsc, ...options, file],
+      { encoding: 'utf8' }
+    )
+    const errors = stdout.split('\n').filter(line => /error TS\d+/.test(line))
+    // Without any diagnostic, a failure means that tsc did not check the client
+    if (error || (status !== 0 && errors.length === 0)) {
+      throw error || new Error(`tsc failed (${status}): ${stderr || stdout}`)
+    }
+    return errors
   } finally {
-    fs.unlinkSync(file)
+    fs.rmSync(dir, { recursive: true, force: true })
   }
 }
 
