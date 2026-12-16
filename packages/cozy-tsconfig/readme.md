@@ -47,6 +47,17 @@ Create a `tsconfig.json` file in the root of your project:
 
 TypeScript only checks the types and emits nothing, the bundler compiles the code. Rsbuild reads the `@/*` alias from this file.<br/>
 
+`jsx` is set to `react-jsx`, the automatic runtime. Its types come with `@types/react` 16.14 or later: with an older version, every TSX file gets the error `TS7016` on `react/jsx-runtime`. Upgrade `@types/react`, or go back to the classic runtime if your bundler compiles with it:
+
+```json
+{
+  "extends": "cozy-tsconfig/app",
+  "compilerOptions": {
+    "jsx": "react"
+  }
+}
+```
+
 `paths` is replaced as a whole when you define it. To add an alias, repeat the one of the preset:
 
 ```json
