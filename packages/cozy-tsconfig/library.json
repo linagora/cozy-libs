@@ -1,12 +1,8 @@
 {
-  // A library: its declarations are emitted from `src` to `dist`.
-  // `${configDir}` is the directory of the project that extends this file.
   "extends": "./tsconfig.json",
   "include": ["${configDir}/src/**/*"],
   "compilerOptions": {
     "declarationDir": "${configDir}/dist",
-    // The classic JSX runtime: Babel compiles the libraries with it, as they support
-    // React versions that have no automatic runtime
     "jsx": "react",
     "rootDir": "${configDir}/src"
   }
