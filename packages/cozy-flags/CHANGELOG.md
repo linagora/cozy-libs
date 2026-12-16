@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.9.7](https://github.com/linagora/cozy-libs/compare/cozy-flags@4.9.6...cozy-flags@4.9.7) (2026-12-16)
+
+
+### Bug Fixes
+
+* **cozy-flags:** Keep pluginName in the typings ([0f6c166](https://github.com/linagora/cozy-libs/commit/0f6c1660a4465b777e9dd652712e2e5a114261b5))
+
+
+
+
+
 ## [4.9.6](https://github.com/linagora/cozy-libs/compare/cozy-flags@4.9.5...cozy-flags@4.9.6) (2026-12-15)
 
 **Note:** Version bump only for package cozy-flags

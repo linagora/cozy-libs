@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.0.25](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.24...cozy-ui-plus@15.0.25) (2026-12-16)
+
+
+### Bug Fixes
+
+* **cozy-ui-plus:** Fix JSDoc types emitted as invalid typings ([4cb5973](https://github.com/linagora/cozy-libs/commit/4cb5973b36b2a2afc4a634686fc4f888d1cf8009))
+
+
+
+
+
 ## [15.0.24](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.23...cozy-ui-plus@15.0.24) (2026-12-15)
 
 **Note:** Version bump only for package cozy-ui-plus

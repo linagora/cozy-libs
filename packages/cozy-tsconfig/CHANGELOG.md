@@ -3,6 +3,34 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.0.0](https://github.com/linagora/cozy-libs/compare/cozy-tsconfig@2.0.2...cozy-tsconfig@3.0.0) (2026-12-16)
+
+
+### Features
+
+* **cozy-tsconfig:** Add the library and app presets ([463e54e](https://github.com/linagora/cozy-libs/commit/463e54eadb3a7933129141d7688f0fe7d9f8baad))
+* **cozy-tsconfig:** Do not check side-effect imports ([45e994e](https://github.com/linagora/cozy-libs/commit/45e994e39739656a25035785c63b71aa022ea149))
+* **cozy-tsconfig:** Use the automatic JSX runtime ([88d07a8](https://github.com/linagora/cozy-libs/commit/88d07a89aef58c6732ed5306af12ffc3cf40079b))
+
+
+### BREAKING CHANGES
+
+* **cozy-tsconfig:** the base config sets `jsx` to `react-jsx`. It
+needs the types of `react/jsx-runtime`, which `@types/react` 16.9
+does not have. A project compiled with the classic runtime extends
+`cozy-tsconfig/library` or sets `jsx` to `react`.
+
+Assisted-by: LLM
+* **cozy-tsconfig:** cozy-tsconfig requires TypeScript 5.6 or later, the
+first version that knows `noUncheckedSideEffectImports`. An older
+version stops on the unknown option.
+
+Assisted-by: LLM
+
+
+
+
+
 ## [2.0.2](https://github.com/linagora/cozy-libs/compare/cozy-tsconfig@2.0.1...cozy-tsconfig@2.0.2) (2026-11-25)
 
 

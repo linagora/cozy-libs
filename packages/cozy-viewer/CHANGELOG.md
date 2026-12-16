@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [33.0.27](https://github.com/linagora/cozy-libs/compare/cozy-viewer@33.0.26...cozy-viewer@33.0.27) (2026-12-16)
+
+
+### Bug Fixes
+
+* **cozy-viewer:** Fix the JSDoc types of getPanelBlocks ([8b322e4](https://github.com/linagora/cozy-libs/commit/8b322e4990fcb0afb6479b60a73e6b7051810504))
+
+
+
+
+
 ## [33.0.26](https://github.com/linagora/cozy-libs/compare/cozy-viewer@33.0.25...cozy-viewer@33.0.26) (2026-12-15)
 
 **Note:** Version bump only for package cozy-viewer
