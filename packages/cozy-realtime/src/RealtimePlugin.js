@@ -2,7 +2,7 @@ import CozyRealtime from './CozyRealtime'
 
 /**
  * A cozy-client instance.
- * @typedef {import("cozy-client/dist/index").CozyClient} CozyClient
+ * @typedef {import("cozy-client").default} CozyClient
  */
 
 /**

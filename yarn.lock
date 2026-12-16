@@ -18282,6 +18282,7 @@ __metadata:
     cozy-client: "npm:13.21.0"
     jest: "npm:30.3.0"
     mock-socket: "npm:9.0.0"
+    typescript: "npm:7.0.2"
   peerDependencies:
     cozy-client: ">=13.15.1"
   languageName: unknown
