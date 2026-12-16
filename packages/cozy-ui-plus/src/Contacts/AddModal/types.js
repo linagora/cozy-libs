@@ -12,11 +12,17 @@ import PropTypes from 'prop-types'
  */
 
 /**
+ * @typedef {Object} LabelOption
+ * @property {string} value - The value of the option
+ * @property {string} label - The translation key of the option
+ */
+
+/**
  * @typedef {Object} LabelField
  * @property {string} name - The name of the label field
  * @property {boolean} select - Whether the field is a select
  * @property {CustomLabelOptions} customLabelOptions - The custom label field options
- * @property {Option[]} options - The options of the label field
+ * @property {LabelOption[]} options - The options of the label field
  */
 
 /**

@@ -62,7 +62,7 @@ const makeHeaderForIndexedContacts = (contact, t) => {
 }
 
 /**
- * @typedef {Object.<string, Object>} CategorizedContactsResult
+ * @typedef {Record<string, object[]>} CategorizedContactsResult
  */
 
 /**

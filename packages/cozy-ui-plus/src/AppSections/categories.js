@@ -33,6 +33,14 @@ const getAppCategory = app => app.categories
 export const groupApps = apps => multiGroupBy(apps, getAppCategory)
 
 /**
+ * @typedef {Object} CategoryOption
+ * @property {string} value - Slug of the category, or 'all', 'konnectors', 'shortcuts'
+ * @property {string} [label] - Translated name of the category
+ * @property {string} [type] - Type of the apps of the category
+ * @property {boolean} [secondary] - Whether the option is shown under another one
+ */
+
+/**
  * Function to sort category options
  *
  * Alphabetical sort on label except for
@@ -78,7 +86,7 @@ export const addLabel = (cat, t) => ({
 
 /**
  * Returns category options from a list of apps
- * @param  {Array<App>}  apps
+ * @param  {Array<object>}  apps
  * @param  {Object}  options
  * @param  {Boolean} options.includeAll - Whether to add an "All" option
  * @param  {Boolean} options.addLabel - Function to add a label to generated categories.

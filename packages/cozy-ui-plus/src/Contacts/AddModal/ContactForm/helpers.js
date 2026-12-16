@@ -335,7 +335,7 @@ export const removeField = (fields, index) => {
 /**
  *
  * @param {string} value
- * @param {func} t
+ * @param {Function} t
  * @returns {string}
  */
 export const makeCustomLabel = (value, t) => {
