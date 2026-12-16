@@ -48,11 +48,26 @@ const searchAttrToMatcher = {
 }
 
 /**
+ * @typedef {import('./categories').CategoryOption} CategoryOption
+ */
+
+/**
+ * @typedef {Object} Search
+ * @property {string} [type] - Type of the apps
+ * @property {string} [category] - Category of the apps
+ * @property {string} [tag] - Tag of the apps
+ * @property {string} [doctype] - Doctype the apps have a permission on
+ * @property {boolean} [pendingUpdate] - Only the apps with an available update
+ * @property {boolean} [showMaintenance] - Whether the apps in maintenance match
+ * @property {string} [qualificationLabels] - Qualification label of the apps
+ */
+
+/**
  * Returns a predicate function to match an app based on
  * a search specification.
  *
  * @param  {Search} search - What to search, ex: { type: 'webapp', category: 'banking'}
- * @return {Function<App>}
+ * @return {Function}
  */
 export const makeMatcherFromSearch = (search = {}) => {
   // Create all predicates from the search object
@@ -69,8 +84,8 @@ export const makeMatcherFromSearch = (search = {}) => {
  * Returns a predicate to find the corresponding category option for
  * a search
  *
- * @param  {Search}
- * @return {Function<CategoryOption>}
+ * @param  {Search} search
+ * @return {Function}
  */
 export const makeOptionMatcherFromSearch = (search = {}) => {
   const typeParam = search.type
@@ -86,7 +101,7 @@ export const makeOptionMatcherFromSearch = (search = {}) => {
 /**
  * Returns a Search from a category option
  *
- * @param  {CategoryOption}
+ * @param  {CategoryOption} option
  * @return {Search}
  */
 export const makeSearchFromOption = option => {
