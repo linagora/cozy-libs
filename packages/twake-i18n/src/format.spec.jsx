@@ -1,8 +1,13 @@
 /* eslint-disable no-console */
 
 import { initFormat, formatLocallyDistanceToNow } from './format'
+import { loadRegisteredLocales } from './locales'
 
 describe('initFormat', () => {
+  beforeAll(async () => {
+    await loadRegisteredLocales('fr', 'es', 'de', 'it')
+  })
+
   beforeEach(() => {
     jest.spyOn(console, 'warn').mockImplementation(() => {})
   })

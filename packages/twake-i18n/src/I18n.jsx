@@ -5,9 +5,14 @@
 'use strict'
 
 import PropTypes from 'prop-types'
-import React, { useContext, useState } from 'react'
+import React, { useContext, useEffect, useState } from 'react'
 
 import { initFormat } from './format'
+import {
+  getRegisteredLocalesVersion,
+  loadRegisteredLocales,
+  subscribeToRegisteredLocales
+} from './locales'
 import { initTranslation } from './translation'
 
 export const DEFAULT_LANG = 'en'
@@ -78,10 +83,31 @@ const I18n = ({
     }
   }
 
-  const [contextValue, setContextValue] = useState(init)
+  // The dictionaries registered by the libraries can load after the first
+  // render: the texts are then made again with them
+  const [localesVersion, setLocalesVersion] = useState(
+    getRegisteredLocalesVersion
+  )
+  useEffect(() => {
+    const update = () => setLocalesVersion(getRegisteredLocalesVersion())
+    const unsubscribe = subscribeToRegisteredLocales(update)
+    update()
+    return unsubscribe
+  }, [])
+  useEffect(() => {
+    if (lang) {
+      loadRegisteredLocales(lang)
+    }
+  }, [lang])
 
-  if (contextValue.lang !== lang) {
-    setContextValue(init())
+  const [state, setState] = useState(() => ({
+    localesVersion,
+    contextValue: init()
+  }))
+  const { contextValue } = state
+
+  if (contextValue.lang !== lang || state.localesVersion !== localesVersion) {
+    setState({ localesVersion, contextValue: init() })
   }
 
   return (
