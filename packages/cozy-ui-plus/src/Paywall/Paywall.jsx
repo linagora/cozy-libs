@@ -8,11 +8,11 @@ import { isFlagshipApp } from 'cozy-device-helper'
 import { useWebviewIntent } from 'cozy-intent'
 import Button from 'cozy-ui/transpiled/react/Buttons'
 import { IllustrationDialog } from 'cozy-ui/transpiled/react/CozyDialogs'
-import Markdown from 'cozy-ui/transpiled/react/Markdown'
 import Spinner from 'cozy-ui/transpiled/react/Spinner'
 import Typography from 'cozy-ui/transpiled/react/Typography'
 import { useI18n } from 'twake-i18n'
 
+import PaywallContent from './PaywallContent'
 import { makeType } from './helpers'
 import withPaywallLocales from './locales/withPaywallLocales'
 
@@ -96,7 +96,7 @@ const Paywall = ({
         />
       }
       content={
-        <Markdown
+        <PaywallContent
           content={t(`${variant}Paywall.${type}.content`, {
             ...contentInterpolation
           })}
