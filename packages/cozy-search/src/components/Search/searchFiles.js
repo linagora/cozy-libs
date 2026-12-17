@@ -75,7 +75,8 @@ const makeOpenHash = file => {
  *
  * @param {import('cozy-client').default} client - cozy client
  * @param {object} file - a hit of FileCollection.search
- * @returns {object} the result
+ * @returns {object} the result, with the snippet of its text when it was found
+ * by its text
  */
 export const normalizeStackHit = (client, file) => ({
   doc: { ...file, _type: FILES_DOCTYPE },
@@ -84,7 +85,11 @@ export const normalizeStackHit = (client, file) => ({
   // The folder of the item, as DataProxy shows it
   subTitle: file.path.slice(0, file.path.lastIndexOf('/')) || '/',
   url: makeDriveLink(client, makeOpenHash(file)),
-  secondaryUrl: makeDriveLink(client, makeFolderHash(file.driveId, file.dir_id))
+  secondaryUrl: makeDriveLink(
+    client,
+    makeFolderHash(file.driveId, file.dir_id)
+  ),
+  snippet: file.meta?.highlights?.[0] ?? null
 })
 
 // For the tests
