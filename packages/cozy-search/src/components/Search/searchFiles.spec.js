@@ -27,9 +27,23 @@ describe('normalizeStackHit', () => {
       title: 'Report.pdf',
       subTitle: '/Documents',
       url: 'https://alice-drive.cozy.example/#/folder/d1/file/f1',
-      secondaryUrl: 'https://alice-drive.cozy.example/#/folder/d1'
+      secondaryUrl: 'https://alice-drive.cozy.example/#/folder/d1',
+      snippet: null
     })
     expect(res.doc._type).toBe('io.cozy.files')
+  })
+
+  it('keeps the snippet of a hit found by its text', () => {
+    const highlight = { text: 'Sales invoices', ranges: [[6, 8]] }
+    const res = normalizeStackHit(client, {
+      _id: 'f1',
+      type: 'file',
+      name: 'Notes.txt',
+      dir_id: 'd1',
+      path: '/Notes.txt',
+      meta: { highlights: [highlight] }
+    })
+    expect(res.snippet).toEqual(highlight)
   })
 
   it('links a shared drive folder to the shared drive route', () => {
