@@ -1,36 +1,39 @@
 import format from 'date-fns/format'
 import formatDistanceToNow from 'date-fns/formatDistanceToNow'
-import deLocale from 'date-fns/locale/de'
 import enLocale from 'date-fns/locale/en-GB'
-import esLocale from 'date-fns/locale/es'
-import frLocale from 'date-fns/locale/fr'
-import itLocale from 'date-fns/locale/it'
-import ruLocale from 'date-fns/locale/ru'
-import viLocale from 'date-fns/locale/vi'
 
 import { DEFAULT_LANG } from '.'
+import { registerLocales } from './locales'
 
 let currentLocale
 
+/* eslint-disable import/no-unresolved */
+const dateFnsLocales = registerLocales({
+  en: enLocale,
+  de: () =>
+    import(/* webpackChunkName: "locale-de-json" */ 'date-fns/locale/de'),
+  es: () =>
+    import(/* webpackChunkName: "locale-es-json" */ 'date-fns/locale/es'),
+  fr: () =>
+    import(/* webpackChunkName: "locale-fr-json" */ 'date-fns/locale/fr'),
+  it: () =>
+    import(/* webpackChunkName: "locale-it-json" */ 'date-fns/locale/it'),
+  ru: () =>
+    import(/* webpackChunkName: "locale-ru-json" */ 'date-fns/locale/ru'),
+  vi: () =>
+    import(/* webpackChunkName: "locale-vi-json" */ 'date-fns/locale/vi')
+})
+/* eslint-enable import/no-unresolved */
+
+const SUPPORTED_LANGS = ['en', 'de', 'es', 'fr', 'it', 'ru', 'vi']
+
 const getDateFnsLocale = lang => {
-  switch (lang) {
-    case 'en':
-      return enLocale
-    case 'fr':
-      return frLocale
-    case 'es':
-      return esLocale
-    case 'de':
-      return deLocale
-    case 'it':
-      return itLocale
-    case 'ru':
-      return ruLocale
-    case 'vi':
-      return viLocale
-    default:
-      throw new Error('Locale not found')
+  if (!SUPPORTED_LANGS.includes(lang)) {
+    throw new Error('Locale not found')
   }
+  // English until the locale of the language is loaded
+  const locale = dateFnsLocales(lang)
+  return locale.formatDistance ? locale : enLocale
 }
 
 const getWarningMessage = lang =>

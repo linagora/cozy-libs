@@ -2,6 +2,11 @@ export { default as createUseI18n } from './createUseI18n'
 export { initFormat, formatLocallyDistanceToNow } from './format'
 export { getI18n } from './helpers'
 export {
+  loadRegisteredLocales,
+  registerLocales,
+  subscribeToRegisteredLocales
+} from './locales'
+export {
   default as I18n,
   useI18n,
   I18nContext,
