@@ -1,0 +1,26 @@
+import PropTypes from 'prop-types'
+import React from 'react'
+
+import Typography from 'cozy-ui/transpiled/react/Typography'
+
+/**
+ * Renders the text of a paywall. Its translations only use paragraphs,
+ * separated by a blank line, and **bold**: no markdown renderer for them.
+ */
+const PaywallContent = ({ content }) =>
+  content.split(/\n{2,}/).map((paragraph, index) => (
+    <Typography key={index} variant="body1" className="u-mb-1">
+      {paragraph
+        .trim()
+        .split(/\*\*(.+?)\*\*/)
+        .map((part, partIndex) =>
+          partIndex % 2 === 1 ? <strong key={partIndex}>{part}</strong> : part
+        )}
+    </Typography>
+  ))
+
+PaywallContent.propTypes = {
+  content: PropTypes.string.isRequired
+}
+
+export default PaywallContent
