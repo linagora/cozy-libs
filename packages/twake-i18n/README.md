@@ -51,9 +51,11 @@ const WithLocales = ({ lang, children }) => (
 )
 ```
 
-Name the chunk of each import `locale-<lang>-json`: the bundler then puts the
-dictionaries of a language, from every library, in one chunk, with the app's
-own if it uses that name.
+Name the chunk of each import `locale-<lang>-json`: the bundler then loads the
+dictionaries of a language, from every library, together, with the app's own
+if it uses that name. The `import()` makes a chunk only in the ES modules a
+bundler reads: a library publishing CommonJS also publishes them in the
+`module` field of its package.json, as twake-i18n does.
 
 An app awaits `loadRegisteredLocales(lang)` before its first render, so that
 the libraries show their texts in that language at once:
