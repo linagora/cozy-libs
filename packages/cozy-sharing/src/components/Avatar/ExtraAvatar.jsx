@@ -1,25 +1,23 @@
-import uniqueId from 'lodash/uniqueId'
 import PropTypes from 'prop-types'
 import React from 'react'
 
 import Avatar from 'cozy-ui/transpiled/react/Avatar'
+import Tooltip from 'cozy-ui/transpiled/react/Tooltip'
 
-import { SharingTooltip, TooltipRecipientList } from '../Tooltip'
+import { TooltipRecipientList } from '../Tooltip'
 
-const ExtraAvatar = ({ className, size, extraRecipients = [] }) => {
-  const sharingTooltipId = uniqueId('extra-recipients-avatar-')
-
-  return (
-    <span data-tip data-for={sharingTooltipId} className="u-db">
+const ExtraAvatar = ({ className, size, extraRecipients = [] }) => (
+  <Tooltip
+    placement="bottom"
+    title={<TooltipRecipientList recipientNames={extraRecipients} />}
+  >
+    <span className="u-db">
       <Avatar className={className} size={size} color="none" border innerBorder>
         {`+${Math.min(extraRecipients.length, 99)}`}
       </Avatar>
-      <SharingTooltip id={sharingTooltipId}>
-        <TooltipRecipientList recipientNames={extraRecipients} />
-      </SharingTooltip>
     </span>
-  )
-}
+  </Tooltip>
+)
 
 ExtraAvatar.propTypes = {
   extraRecipients: PropTypes.arrayOf(PropTypes.string),
