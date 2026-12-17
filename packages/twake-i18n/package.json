@@ -3,6 +3,7 @@
   "version": "0.8.4",
   "description": "Twake-i18n provides everything to deal with translation",
   "main": "dist/index.js",
+  "module": "dist/esm/index.js",
   "license": "MIT",
   "homepage": "https://github.com/linagora/cozy-libs/blob/master/packages/twake-i18n/README.md",
   "repository": {
@@ -14,7 +15,8 @@
     "url": "https://github.com/linagora/cozy-libs/issues"
   },
   "scripts": {
-    "build": "yarn build:clean && yarn build:types && env BABEL_ENV=transpilation babel --extensions .ts,.tsx,.js,.jsx,.md,.styl,.json,.snap ./src -d ./dist --copy-files --no-copy-ignored --verbose",
+    "build": "yarn build:clean && yarn build:types && env BABEL_ENV=transpilation babel --extensions .ts,.tsx,.js,.jsx,.md,.styl,.json,.snap ./src -d ./dist --copy-files --no-copy-ignored --verbose && yarn build:esm",
+    "build:esm": "env BABEL_ENV=transpilation-esm babel --extensions .ts,.tsx,.js,.jsx ./src -d ./dist/esm",
     "build:clean": "rm -rf ./dist",
     "build:types": "tsc -p tsconfig-build.json",
     "start": "yarn build --watch",
