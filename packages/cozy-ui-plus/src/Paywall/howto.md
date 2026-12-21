@@ -8,12 +8,14 @@ To create a new one, add your translation to the `src/react/Paywall/locales` dir
 "variantNamePaywall": {
     "premium": {
       "title": "Upgrade your Cozy!",
-      "content": "Your offer allows you to connect %{max} in your Cozy.  \n  \nTo unlock this feature, or simply support us, you can change your Cozy offer.",
+      "content": "Your offer allows you to connect **%{max} accounts** in your Cozy.\n\nTo unlock this feature, or simply support us, you can change your Cozy offer.",
       "action": "Check our plans"
     },
     ...otherCase
   }
 ```
+
+The content is not markdown: it only supports paragraphs, separated by a blank line (`\n\n`), and bold text between `**`. Any other markdown syntax, such as links, lists or titles, is shown as is.
 
 Next, we create a new component returning the `Paywall`, specifying the name of the new variant. You can also use `contentInterpolation` to insert variables into the content translation.
 
