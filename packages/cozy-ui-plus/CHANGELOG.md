@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.0.27](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.26...cozy-ui-plus@15.0.27) (2026-12-21)
+
+**Note:** Version bump only for package cozy-ui-plus
+
+
+
+
+
 ## [15.0.26](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.25...cozy-ui-plus@15.0.26) (2026-12-21)
 
 

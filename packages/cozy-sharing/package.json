@@ -1,6 +1,6 @@
 {
   "name": "cozy-sharing",
-  "version": "48.0.2",
+  "version": "48.0.3",
   "description": "Provides sharing login for React applications.",
   "main": "dist/index.js",
   "author": "Cozy",
@@ -55,7 +55,7 @@
     "cozy-intent": "^2.31.6",
     "cozy-minilog": "^3.10.5",
     "cozy-ui": "^146.5.1",
-    "cozy-ui-plus": "^15.0.26",
+    "cozy-ui-plus": "^15.0.27",
     "jest": "30.3.0",
     "react": "16.12.0",
     "react-dom": "16.13.0",

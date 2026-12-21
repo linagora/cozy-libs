@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.0.8](https://github.com/linagora/cozy-libs/compare/cozy-search@5.0.7...cozy-search@5.0.8) (2026-12-21)
+
+**Note:** Version bump only for package cozy-search
+
+
+
+
+
 ## [5.0.7](https://github.com/linagora/cozy-libs/compare/cozy-search@5.0.6...cozy-search@5.0.7) (2026-12-21)
 
 **Note:** Version bump only for package cozy-search

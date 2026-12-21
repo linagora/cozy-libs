@@ -1,6 +1,6 @@
 {
   "name": "cozy-harvest-lib",
-  "version": "39.2.62",
+  "version": "39.2.63",
   "description": "Provides logic, modules and components for Cozy's harvest applications.",
   "main": "dist/index.js",
   "author": "Cozy",
@@ -73,8 +73,8 @@
     "cozy-realtime": "^6.0.1",
     "cozy-tsconfig": "^3.0.0",
     "cozy-ui": "^138.1.0",
-    "cozy-ui-plus": "^15.0.26",
-    "cozy-viewer": "^33.0.28",
+    "cozy-ui-plus": "^15.0.27",
+    "cozy-viewer": "^33.0.29",
     "form-data": "4.0.0",
     "identity-obj-proxy": "3.0.0",
     "isomorphic-fetch": "^2.2.1",

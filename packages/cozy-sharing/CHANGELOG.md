@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [48.0.3](https://github.com/linagora/cozy-libs/compare/cozy-sharing@48.0.2...cozy-sharing@48.0.3) (2026-12-21)
+
+
+### Bug Fixes
+
+* **cozy-sharing:** Show the extra recipients in a cozy-ui tooltip ([4013e5f](https://github.com/linagora/cozy-libs/commit/4013e5f4c2ecdc25fd875b9b9b031f808043c2ec))
+
+
+
+
+
 ## [48.0.2](https://github.com/linagora/cozy-libs/compare/cozy-sharing@48.0.1...cozy-sharing@48.0.2) (2026-12-21)
 
 **Note:** Version bump only for package cozy-sharing
