@@ -17,3 +17,10 @@ Categories: UX, UI, Product, Architecture, Infra, Tech.
 - Decided by: Bob Podvalnyi (PO), [linagora/twake-drive#4737](https://github.com/linagora/twake-drive/issues/4737).
 - Why: "Copy link" is the main action of the bar and takes most of its width.
 - Scope: mobile, every dialog that shows the link bar (`ShareByLink`).
+
+## 2026-12-21, \[UI] The empty members card does not fill the free height
+
+- Decision: on mobile, the card shown when nobody is invited gets its height from its padding, close to the 226px of the mockup; it does not stretch to fill the free height of the dialog.
+- Decided by: JF-Cozy, [linagora/cozy-libs#3290](https://github.com/linagora/cozy-libs/pull/3290).
+- Why: filling the height needs a layout mechanism through every level of the dialog, for little visual gain.
+- Scope: mobile, share dialogs with the members empty state; the card itself is `EmptyMembers` in cozy-ui.
