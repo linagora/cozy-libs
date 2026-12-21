@@ -96,11 +96,9 @@
       "shared": "Geteilt",
       "sharedWithMe": "Mit mir geteilt",
       "shareByLink": {
-        "send": "Link senden",
         "copy": "Link kopieren",
         "copiedButton": "Kopiert",
-        "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-        "shareDescription": "Hier ist der Link zum Dokument %{name}:"
+        "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
       },
       "shareByEmail": {
         "emailPlaceholder": "Kontakte hinzufügen",
@@ -133,11 +131,9 @@
       "shared": "Geteilt",
       "sharedWithMe": "Mit mir geteilt",
       "shareByLink": {
-        "send": "Link senden",
         "copy": "Link kopieren",
         "copiedButton": "Kopiert",
-        "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-        "shareDescription": "Hier ist der Link zum Dokument %{name}:"
+        "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
       },
       "shareByEmail": {
         "emailPlaceholder": "Geben Sie die E-Mail-Adresse oder den Namen des Empfängers ein",
@@ -171,11 +167,9 @@
       "shared": "Geteilt",
       "sharedWithMe": "Mit mir geteilt",
       "shareByLink": {
-        "send": "Link senden",
         "copy": "Link kopieren",
         "copiedButton": "Kopiert",
-        "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-        "shareDescription": "Hier ist der Link zum Dokument %{name}:"
+        "permserror": "Beim Ändern der Berechtigungen des Links ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
       },
       "shareByEmail": {
         "emailPlaceholder": "Geben Sie die E-Mail-Adresse oder den Namen des Empfängers ein",

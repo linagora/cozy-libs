@@ -96,11 +96,9 @@
       "shared": "Condiviso",
       "sharedWithMe": "Condiviso con me",
       "shareByLink": {
-        "send": "Invia il link",
         "copy": "Copia il link",
         "copiedButton": "Copiato",
-        "permserror": "Si è verificato un errore durante la modifica delle autorizzazioni del link, riprova.",
-        "shareDescription": "Ecco il link al documento %{name}:"
+        "permserror": "Si è verificato un errore durante la modifica delle autorizzazioni del link, riprova."
       },
       "shareByEmail": {
         "emailPlaceholder": "Aggiungi contatti",
@@ -133,11 +131,9 @@
       "shared": "Condiviso",
       "sharedWithMe": "Condiviso con me",
       "shareByLink": {
-        "send": "Invia il link",
         "copy": "Copia il link",
         "copiedButton": "Copiato",
-        "permserror": "Si è verificato un errore durante la modifica delle autorizzazioni del link, riprova.",
-        "shareDescription": "Ecco il link al documento %{name}:"
+        "permserror": "Si è verificato un errore durante la modifica delle autorizzazioni del link, riprova."
       },
       "shareByEmail": {
         "emailPlaceholder": "Inserisci l'indirizzo email o il nome del destinatario",
@@ -171,11 +167,9 @@
       "shared": "Condiviso",
       "sharedWithMe": "Condiviso con me",
       "shareByLink": {
-        "send": "Invia il link",
         "copy": "Copia il link",
         "copiedButton": "Copiato",
-        "permserror": "Si è verificato un errore durante la modifica delle autorizzazioni del link, riprova.",
-        "shareDescription": "Ecco il link al documento %{name}:"
+        "permserror": "Si è verificato un errore durante la modifica delle autorizzazioni del link, riprova."
       },
       "shareByEmail": {
         "emailPlaceholder": "Inserisci l'indirizzo email o il nome del destinatario",

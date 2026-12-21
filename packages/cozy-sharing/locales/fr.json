@@ -96,11 +96,9 @@
       "shared": "Partagé",
       "sharedWithMe": "Partagé avec moi",
       "shareByLink": {
-        "send": "Envoyer le lien",
         "copy": "Copier le lien",
         "copiedButton": "Copié",
-        "permserror": "Une erreur est survenue lors du changement de permissions du lien, merci de réessayer.",
-        "shareDescription": "Voici le lien de partage du document %{name} :"
+        "permserror": "Une erreur est survenue lors du changement de permissions du lien, merci de réessayer."
       },
       "shareByEmail": {
         "emailPlaceholder": "Ajouter des contacts",
@@ -133,11 +131,9 @@
       "shared": "Partagé",
       "sharedWithMe": "Partagé avec moi",
       "shareByLink": {
-        "send": "Envoyer le lien",
         "copy": "Copier le lien",
         "copiedButton": "Copié",
-        "permserror": "Une erreur est survenue lors du changement de permissions du lien, merci de réessayer.",
-        "shareDescription": "Voici le lien de partage du document %{name} :"
+        "permserror": "Une erreur est survenue lors du changement de permissions du lien, merci de réessayer."
       },
       "shareByEmail": {
         "emailPlaceholder": "Saisissez le courriel ou le nom du destinataire.",
@@ -171,11 +167,9 @@
       "shared": "Partagé",
       "sharedWithMe": "Partagé avec moi",
       "shareByLink": {
-        "send": "Envoyer le lien",
         "copy": "Copier le lien",
         "copiedButton": "Copié",
-        "permserror": "Une erreur est survenue lors du changement de permissions du lien, merci de réessayer.",
-        "shareDescription": "Voici le lien de partage du document %{name} :"
+        "permserror": "Une erreur est survenue lors du changement de permissions du lien, merci de réessayer."
       },
       "shareByEmail": {
         "emailPlaceholder": "Saisissez le courriel ou le nom du destinataire.",

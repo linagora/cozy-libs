@@ -96,11 +96,9 @@
       "shared": "Đã chia sẻ",
       "sharedWithMe": "Được chia sẻ với tôi",
       "shareByLink": {
-        "send": "Gửi liên kết",
         "copy": "Sao chép liên kết",
         "copiedButton": "Đã sao chép",
-        "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại.",
-        "shareDescription": "Đây là liên kết đến tài liệu %{name}:"
+        "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại."
       },
       "shareByEmail": {
         "emailPlaceholder": "Thêm liên hệ",
@@ -133,11 +131,9 @@
       "shared": "Đã chia sẻ",
       "sharedWithMe": "Được chia sẻ với tôi",
       "shareByLink": {
-        "send": "Gửi liên kết",
         "copy": "Sao chép liên kết",
         "copiedButton": "Đã sao chép",
-        "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại.",
-        "shareDescription": "Đây là liên kết đến tài liệu %{name}:"
+        "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại."
       },
       "shareByEmail": {
         "emailPlaceholder": "Nhập địa chỉ email hoặc tên người nhận",
@@ -171,11 +167,9 @@
       "shared": "Đã chia sẻ",
       "sharedWithMe": "Được chia sẻ với tôi",
       "shareByLink": {
-        "send": "Gửi liên kết",
         "copy": "Sao chép liên kết",
         "copiedButton": "Đã sao chép",
-        "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại.",
-        "shareDescription": "Đây là liên kết đến tài liệu %{name}:"
+        "permserror": "Đã xảy ra lỗi khi thay đổi quyền của liên kết, vui lòng thử lại."
       },
       "shareByEmail": {
         "emailPlaceholder": "Nhập địa chỉ email hoặc tên người nhận",

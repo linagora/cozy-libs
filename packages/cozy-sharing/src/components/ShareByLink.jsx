@@ -6,7 +6,6 @@ import { Icon, Check, Discuss, EmailOpen, Link } from '@linagora/twake-icons'
 import { models, useClient, useQuery, hasQueryBeenLoaded } from 'cozy-client'
 import Button from 'cozy-ui/transpiled/react/Buttons'
 import { useAlert } from 'cozy-ui/transpiled/react/providers/Alert'
-import useBreakpoints from 'cozy-ui/transpiled/react/providers/Breakpoints'
 import { useI18n } from 'twake-i18n'
 
 import { useSharingContext } from '../hooks/useSharingContext'
@@ -33,7 +32,6 @@ const ShareByLink = ({
   isAutoOpenSettings = false
 }) => {
   const { t } = useI18n()
-  const { isMobile } = useBreakpoints()
   const { showAlert } = useAlert()
   const client = useClient()
   const { shareByLink, getOwner, getSharingById } = useSharingContext()
@@ -49,8 +47,6 @@ const ShareByLink = ({
   const hasMailApp = mailUrl !== null
   const hasChatApp = chatUrl !== null
   const hasAppButtons = hasMailApp || hasChatApp
-
-  const isSendLinkShown = isMobile && typeof navigator?.share === 'function'
 
   const [isEditDialogOpen, toggleEditDialogOpen] = useReducer(
     state => !state,
@@ -132,49 +128,12 @@ const ShareByLink = ({
     }
   }
 
-  const shareLink = async () => {
-    let linkToShare = link
-    if (!linkToShare) {
-      linkToShare = await handleGenerateLink()
-    }
-    if (!linkToShare) {
-      showGenericError()
-      return
-    }
-
-    try {
-      const shareData = {
-        text: t(`${documentType}.share.shareByLink.shareDescription`, {
-          name: document.name || ''
-        }),
-        url: linkToShare
-      }
-      await navigator.share(shareData)
-    } catch (error) {
-      // Don't show error when user cancels the share dialog
-      if (error.name !== 'AbortError') {
-        showGenericError()
-      }
-    }
-  }
-
   return (
     <div
       className={cx('u-w-100 u-flex u-flex-items-center', {
         'u-flex-justify-end': !hasAppButtons
       })}
     >
-      {isSendLinkShown && (
-        <Button
-          className="u-mr-half"
-          label={t(`${documentType}.share.shareByLink.send`)}
-          variant="secondary"
-          size="medium"
-          startIcon={<Icon icon={Link} />}
-          onClick={shareLink}
-          disabled={isGenerating}
-        />
-      )}
       <Button
         label={
           isCopied
