@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [48.1.0](https://github.com/linagora/cozy-libs/compare/cozy-sharing@48.0.3...cozy-sharing@48.1.0) (2026-12-21)
+
+
+### Bug Fixes
+
+* **cozy-sharing:** Scroll the whole share dialog on small screens ([f921a2b](https://github.com/linagora/cozy-libs/commit/f921a2bac36fa8069d9345c6c281dc4585e579ba))
+
+
+### Features
+
+* **cozy-sharing:** Align the share dialogs on the mobile side padding ([ab05b67](https://github.com/linagora/cozy-libs/commit/ab05b67b2c98e625f8c533e61971e322a002571e))
+* **cozy-sharing:** Make copy link the main button of the link bar ([b898821](https://github.com/linagora/cozy-libs/commit/b8988215789ef323dea91b6b7d6bf10531e05cf7))
+* **cozy-sharing:** Make the public access block more compact ([9011dd7](https://github.com/linagora/cozy-libs/commit/9011dd73a4275abc30fcad6dc0701fd6394ead04))
+* **cozy-sharing:** Move the edit shared drive buttons to the dialog bar ([9c50646](https://github.com/linagora/cozy-libs/commit/9c50646f7d530db696ec5e738616f71a37c57ceb))
+* **cozy-sharing:** Remove the send link button on mobile ([bb4e435](https://github.com/linagora/cozy-libs/commit/bb4e435a26e8be96c7f733e91cb443f513d9b6fe))
+
+
+
+
+
 ## [48.0.3](https://github.com/linagora/cozy-libs/compare/cozy-sharing@48.0.2...cozy-sharing@48.0.3) (2026-12-21)
 
 
