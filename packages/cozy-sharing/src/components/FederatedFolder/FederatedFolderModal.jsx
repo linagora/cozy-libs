@@ -233,7 +233,7 @@ const FederatedFolderModalContent = ({
       }}
       content={
         <div className={styles['share-dialog-scrollable-body']}>
-          <div className="u-ph-2">
+          <div className="u-ph-2 u-ph-1-s">
             <AntivirusAlert
               document={isSending ? frozenDoc : existingDocument}
             />
