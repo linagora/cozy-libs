@@ -6,6 +6,8 @@ import { Icon, Check, Discuss, EmailOpen, Link } from '@linagora/twake-icons'
 import { models, useClient, useQuery, hasQueryBeenLoaded } from 'cozy-client'
 import Button from 'cozy-ui/transpiled/react/Buttons'
 import { useAlert } from 'cozy-ui/transpiled/react/providers/Alert'
+import useBreakpoints from 'cozy-ui/transpiled/react/providers/Breakpoints'
+import { makeStyles } from 'cozy-ui/transpiled/react/styles'
 import { useI18n } from 'twake-i18n'
 
 import { useSharingContext } from '../hooks/useSharingContext'
@@ -17,7 +19,12 @@ import {
 } from './ShareRestrictionModal/helpers'
 
 const COPIED_DURATION = 2000
-const ROUND_BUTTON_CLASSNAME = 'u-miw-auto u-mih-auto u-w-2 u-h-2 u-bdrs-circle'
+
+const useStyles = makeStyles({
+  roundButton: {
+    aspectRatio: '1'
+  }
+})
 
 const findAppUrl = ({ apps, slug }) => {
   const app = models.applications.isInstalled(apps, { slug })
@@ -32,6 +39,8 @@ const ShareByLink = ({
   isAutoOpenSettings = false
 }) => {
   const { t } = useI18n()
+  const { isMobile } = useBreakpoints()
+  const classes = useStyles()
   const { showAlert } = useAlert()
   const client = useClient()
   const { shareByLink, getOwner, getSharingById } = useSharingContext()
@@ -47,6 +56,11 @@ const ShareByLink = ({
   const hasMailApp = mailUrl !== null
   const hasChatApp = chatUrl !== null
   const hasAppButtons = hasMailApp || hasChatApp
+  const buttonSize = isMobile ? 'large' : 'medium'
+  const roundButtonClassName = cx(
+    classes.roundButton,
+    'u-miw-auto u-ph-0 u-bdrs-circle'
+  )
 
   const [isEditDialogOpen, toggleEditDialogOpen] = useReducer(
     state => !state,
@@ -130,18 +144,19 @@ const ShareByLink = ({
 
   return (
     <div
-      className={cx('u-w-100 u-flex u-flex-items-center', {
+      className={cx('u-w-100 u-flex u-flex-items-center u-g-half', {
         'u-flex-justify-end': !hasAppButtons
       })}
     >
       <Button
+        className="u-flex-grow-1-s"
         label={
           isCopied
             ? t(`${documentType}.share.shareByLink.copiedButton`)
             : t(`${documentType}.share.shareByLink.copy`)
         }
         color={isCopied ? 'success' : undefined}
-        size="medium"
+        size={buttonSize}
         startIcon={<Icon icon={isCopied ? Check : Link} />}
         onClick={copyLink}
         busy={isGenerating}
@@ -155,10 +170,12 @@ const ShareByLink = ({
               target="_blank"
               rel="noopener noreferrer"
               aria-label={t('Share.publicAccess.sendByEmail')}
-              className={ROUND_BUTTON_CLASSNAME}
+              className={roundButtonClassName}
               classes={{ label: 'u-flex u-w-auto' }}
+              style={{ borderColor: 'var(--borderMainColor)' }}
               variant="secondary"
-              label={<Icon icon={EmailOpen} />}
+              size={buttonSize}
+              label={<Icon icon={EmailOpen} color="var(--primaryTextColor)" />}
             />
           )}
           {hasChatApp && (
@@ -168,12 +185,14 @@ const ShareByLink = ({
               target="_blank"
               rel="noopener noreferrer"
               aria-label={t('Share.publicAccess.sendByChat')}
-              className={cx(ROUND_BUTTON_CLASSNAME, {
+              className={cx(roundButtonClassName, {
                 'u-ml-half': hasMailApp
               })}
               classes={{ label: 'u-flex u-w-auto' }}
+              style={{ borderColor: 'var(--borderMainColor)' }}
               variant="secondary"
-              label={<Icon icon={Discuss} />}
+              size={buttonSize}
+              label={<Icon icon={Discuss} color="var(--primaryTextColor)" />}
             />
           )}
         </div>
