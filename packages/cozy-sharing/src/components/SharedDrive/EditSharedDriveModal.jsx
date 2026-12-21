@@ -63,7 +63,7 @@ export const EditSharedDriveModal = withLocales(({ onClose, document }) => {
       onClose={onClose}
       content={
         <>
-          <div className="u-ph-2 u-pt-2">
+          <div className="u-ph-2 u-ph-1-s u-pt-2">
             <SharedDriveHeader
               title={t('SharedDrive.editSharedDriveModal.title')}
             />
