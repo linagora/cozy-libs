@@ -96,11 +96,9 @@
       "shared": "Compartido",
       "sharedWithMe": "Compartido conmigo",
       "shareByLink": {
-        "send": "Enviar el enlace",
         "copy": "Copiar el enlace",
         "copiedButton": "Copiado",
-        "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo.",
-        "shareDescription": "Este es el enlace al documento %{name}:"
+        "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo."
       },
       "shareByEmail": {
         "emailPlaceholder": "Añadir contactos",
@@ -133,11 +131,9 @@
       "shared": "Compartido",
       "sharedWithMe": "Compartido conmigo",
       "shareByLink": {
-        "send": "Enviar el enlace",
         "copy": "Copiar el enlace",
         "copiedButton": "Copiado",
-        "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo.",
-        "shareDescription": "Este es el enlace al documento %{name}:"
+        "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo."
       },
       "shareByEmail": {
         "emailPlaceholder": "Introduzca la dirección de correo electrónico o el nombre del destinatario",
@@ -171,11 +167,9 @@
       "shared": "Compartido",
       "sharedWithMe": "Compartido conmigo",
       "shareByLink": {
-        "send": "Enviar el enlace",
         "copy": "Copiar el enlace",
         "copiedButton": "Copiado",
-        "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo.",
-        "shareDescription": "Este es el enlace al documento %{name}:"
+        "permserror": "Se ha producido un error al cambiar los permisos del enlace. Inténtelo de nuevo."
       },
       "shareByEmail": {
         "emailPlaceholder": "Introduzca la dirección de correo electrónico o el nombre del destinatario",

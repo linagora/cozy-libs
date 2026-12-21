@@ -10,3 +10,10 @@ Categories: UX, UI, Product, Architecture, Infra, Tech.
 - Decided by: Crash-- (CTO), Paseo session, 2026-12-11.
 - Why: jsdom 31 is faster than jsdom 26 and closer to what browsers do.
 - Scope: cozy-sharing, all its specs; the environment is shared by the packages that run DOM tests in the monorepo.
+
+## 2026-12-17, \[Product] The share dialog does not open the native share sheet
+
+- Decision: on mobile, the link bar passes the public link on with "Copy link"; no button opens the share sheet of the phone (`navigator.share`).
+- Decided by: Bob Podvalnyi (PO), [linagora/twake-drive#4737](https://github.com/linagora/twake-drive/issues/4737).
+- Why: "Copy link" is the main action of the bar and takes most of its width.
+- Scope: mobile, every dialog that shows the link bar (`ShareByLink`).

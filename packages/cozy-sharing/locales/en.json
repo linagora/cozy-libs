@@ -96,11 +96,9 @@
       "shared": "Shared",
       "sharedWithMe": "Shared with me",
       "shareByLink": {
-        "send": "Send link",
         "copy": "Copy link",
         "copiedButton": "Copied",
-        "permserror": "An error occurred while changing the permissions of the link, please try again.",
-        "shareDescription": "Here is the link to the document %{name}:"
+        "permserror": "An error occurred while changing the permissions of the link, please try again."
       },
       "shareByEmail": {
         "emailPlaceholder": "Add contacts",
@@ -133,11 +131,9 @@
       "shared": "Shared",
       "sharedWithMe": "Shared with me",
       "shareByLink": {
-        "send": "Send link",
         "copy": "Copy link",
         "copiedButton": "Copied",
-        "permserror": "An error occurred while changing the permissions of the link, please try again.",
-        "shareDescription": "Here is the link to the document %{name}:"
+        "permserror": "An error occurred while changing the permissions of the link, please try again."
       },
       "shareByEmail": {
         "emailPlaceholder": "Enter the email address or name of the recipient",
@@ -171,11 +167,9 @@
       "shared": "Shared",
       "sharedWithMe": "Shared with me",
       "shareByLink": {
-        "send": "Send link",
         "copy": "Copy link",
         "copiedButton": "Copied",
-        "permserror": "An error occurred while changing the permissions of the link, please try again.",
-        "shareDescription": "Here is the link to the document %{name}:"
+        "permserror": "An error occurred while changing the permissions of the link, please try again."
       },
       "shareByEmail": {
         "emailPlaceholder": "Enter the email address or name of the recipient",
