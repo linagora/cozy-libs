@@ -3,7 +3,7 @@ import React, { useState } from 'react'
 
 import { useClient } from 'cozy-client'
 import Button from 'cozy-ui/transpiled/react/Buttons'
-import { FixedDialog } from 'cozy-ui/transpiled/react/CozyDialogs'
+import { FixedActionsDialog } from 'cozy-ui/transpiled/react/CozyDialogs'
 import TextField from 'cozy-ui/transpiled/react/TextField'
 import Typography from 'cozy-ui/transpiled/react/Typography'
 import { useSubmitWithLoader } from 'cozy-ui/transpiled/react/hooks/useSubmitWithLoader'
@@ -13,7 +13,6 @@ import withLocales from '../../hoc/withLocales'
 import { usePendingRecipients } from '../../hooks/usePendingRecipients'
 import { useResolveRecipients } from '../../hooks/useResolveRecipients'
 import { useSharingContext } from '../../hooks/useSharingContext'
-import styles from '../../styles/share.styl'
 import { default as DumbShareByEmail } from '../ShareByEmail'
 import WhoHasAccessWrapper from '../WhoHasAccessWrapper'
 import SharedDriveHeader from './SharedDriveHeader'
@@ -58,18 +57,12 @@ export const EditSharedDriveModal = withLocales(({ onClose, document }) => {
   const existingRecipients = document ? getRecipients(document._id) : []
 
   return (
-    <FixedDialog
+    <FixedActionsDialog
       open
       disableGutters
       onClose={onClose}
-      classes={{ paper: 'u-ov-visible' }}
-      componentsProps={{
-        dialogContent: {
-          className: styles['share-dialog-scrollable-content']
-        }
-      }}
       content={
-        <div className={styles['share-dialog-scrollable-body']}>
+        <>
           <div className="u-ph-2 u-pt-2">
             <SharedDriveHeader
               title={t('SharedDrive.editSharedDriveModal.title')}
@@ -102,42 +95,41 @@ export const EditSharedDriveModal = withLocales(({ onClose, document }) => {
             recipients={existingRecipients}
             document={document}
             documentType="Files"
-            className={`${styles['share-dialog-members']} u-flex u-flex-column`}
             onRevoke={revoke}
           />
-          <div className="u-flex u-ph-2 u-pv-1">
-            <Button
-              variant="text"
-              label={t('SharedDrive.sharedDriveModal.cancel')}
-              className="u-w-100 u-m-1"
-              size="large"
-              onClick={onClose}
-              disabled={isLoading}
-            />
-            <Button
-              variant="primary"
-              label={t('SharedDrive.sharedDriveModal.save')}
-              className="u-w-100 u-m-1"
-              size="large"
-              onClick={() =>
-                onSubmit({
-                  submit: onSave,
-                  success: {
-                    action: onClose,
-                    message: t(
-                      'SharedDrive.editSharedDriveModal.successNotification'
-                    )
-                  },
-                  error: {
-                    message: () =>
-                      t('SharedDrive.editSharedDriveModal.errorNotification')
-                  }
-                })
-              }
-              busy={isLoading}
-            />
-          </div>
-        </div>
+        </>
+      }
+      actions={
+        <>
+          <Button
+            variant="text"
+            label={t('SharedDrive.sharedDriveModal.cancel')}
+            size="large"
+            onClick={onClose}
+            disabled={isLoading}
+          />
+          <Button
+            variant="primary"
+            label={t('SharedDrive.sharedDriveModal.save')}
+            size="large"
+            onClick={() =>
+              onSubmit({
+                submit: onSave,
+                success: {
+                  action: onClose,
+                  message: t(
+                    'SharedDrive.editSharedDriveModal.successNotification'
+                  )
+                },
+                error: {
+                  message: () =>
+                    t('SharedDrive.editSharedDriveModal.errorNotification')
+                }
+              })
+            }
+            busy={isLoading}
+          />
+        </>
       }
     />
   )
