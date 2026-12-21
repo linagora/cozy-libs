@@ -8,7 +8,7 @@ import Typography from 'cozy-ui/transpiled/react/Typography'
  * separated by a blank line, and **bold**: no markdown renderer for them.
  */
 const PaywallContent = ({ content }) =>
-  content.split(/\n{2,}/).map((paragraph, index) => (
+  content.split(/\n\s*\n/).map((paragraph, index) => (
     <Typography key={index} variant="body1" className="u-mb-1">
       {paragraph
         .trim()
