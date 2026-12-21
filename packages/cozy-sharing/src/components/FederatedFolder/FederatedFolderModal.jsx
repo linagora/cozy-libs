@@ -226,7 +226,6 @@ const FederatedFolderModalContent = ({
       disableGutters
       onClose={handleCloseRequest}
       title={t('FederatedFolder.shareTitle', { name: folderName })}
-      classes={{ paper: 'u-ov-visible' }}
       componentsProps={{
         dialogContent: {
           className: styles['share-dialog-scrollable-content']
