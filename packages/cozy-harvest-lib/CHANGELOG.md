@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [39.2.62](https://github.com/linagora/cozy-libs/compare/cozy-harvest-lib@39.2.61...cozy-harvest-lib@39.2.62) (2026-12-21)
+
+**Note:** Version bump only for package cozy-harvest-lib
+
+
+
+
+
 ## [39.2.61](https://github.com/linagora/cozy-libs/compare/cozy-harvest-lib@39.2.60...cozy-harvest-lib@39.2.61) (2026-12-16)
 
 **Note:** Version bump only for package cozy-harvest-lib

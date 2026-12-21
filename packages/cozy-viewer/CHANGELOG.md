@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [33.0.28](https://github.com/linagora/cozy-libs/compare/cozy-viewer@33.0.27...cozy-viewer@33.0.28) (2026-12-21)
+
+**Note:** Version bump only for package cozy-viewer
+
+
+
+
+
 ## [33.0.27](https://github.com/linagora/cozy-libs/compare/cozy-viewer@33.0.26...cozy-viewer@33.0.27) (2026-12-16)
 
 

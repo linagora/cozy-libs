@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [15.0.26](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.25...cozy-ui-plus@15.0.26) (2026-12-21)
+
+
+### Bug Fixes
+
+* **cozy-ui-plus:** Document the formatting of the paywall texts ([ce4845a](https://github.com/linagora/cozy-libs/commit/ce4845aa5b5cd8bca6c2db2944de4a172e5fe430))
+* **cozy-ui-plus:** Render the paywall texts without a markdown parser ([7eabbfa](https://github.com/linagora/cozy-libs/commit/7eabbfa9f08d4c93b4785b5dc26b0dcd75415432))
+
+
+
+
+
 ## [15.0.25](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.24...cozy-ui-plus@15.0.25) (2026-12-16)
 
 

@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [38.2.9](https://github.com/linagora/cozy-libs/compare/cozy-bar@38.2.8...cozy-bar@38.2.9) (2026-12-21)
+
+**Note:** Version bump only for package cozy-bar
+
+
+
+
+
 ## [38.2.8](https://github.com/linagora/cozy-libs/compare/cozy-bar@38.2.7...cozy-bar@38.2.8) (2026-12-16)
 
 **Note:** Version bump only for package cozy-bar
