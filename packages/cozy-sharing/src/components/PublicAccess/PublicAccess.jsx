@@ -100,12 +100,17 @@ const PublicAccess = ({
 
   return (
     <div className="u-mt-1">
-      <Divider textAlign="center" className="u-ph-2 u-ph-1-s">
+      <Divider
+        textAlign="center"
+        color={isMobile ? 'textSecondary' : undefined}
+        className="u-ph-2 u-ph-1-s"
+      >
         {t('Share.publicAccess.divider')}
       </Divider>
       <div className="u-flex u-flex-items-center u-flex-justify-between u-mt-1 u-ph-2 u-ph-1-s">
         <Typography variant="h6">{t('Share.publicAccess.title')}</Typography>
         <IconButton
+          size={isMobile ? 'small' : undefined}
           aria-label={t('Share.publicAccess.settings')}
           onClick={() => setSettingsOpen(true)}
         >
@@ -119,11 +124,18 @@ const PublicAccess = ({
           ellipsis={false}
         >
           <ListItemIcon>
-            <Avatar size="m" color="none" border innerBorder>
+            <Avatar
+              size="m"
+              color="var(--defaultBackgroundColor)"
+              textColor="var(--secondaryTextColor)"
+            >
               <Icon icon={link ? Link : Lock} />
             </Avatar>
           </ListItemIcon>
-          <ListItemText primary={statusText} />
+          <ListItemText
+            primary={statusText}
+            primaryTypographyProps={{ variant: 'caption' }}
+          />
           <PublicAccessMenu
             value={menuValue}
             isViewerOnly={isViewerOnly}
