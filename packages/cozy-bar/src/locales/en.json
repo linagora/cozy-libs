@@ -55,6 +55,7 @@
     "createBusinessAccount": "Create business account",
     "storage": "Storage",
     "storageAvailable": "%{smart_count} GB available",
+    "storageUsed": "%{smart_count} GB used",
     "emailDomainNotActive": "Email not active",
     "logOut": "Log out"
   },

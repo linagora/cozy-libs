@@ -33,7 +33,7 @@ const UserMenu = ({
 
   const { isMobile } = useBreakpoints()
 
-  const { isLoaded, instance, diskUsage } = useInstanceInfo()
+  const { isLoaded, instance, diskUsage, personalUsage } = useInstanceInfo()
 
   const toggleMenu = () => {
     setOpen(!isOpen)
@@ -63,6 +63,7 @@ const UserMenu = ({
               onLogOut={onLogOut}
               instance={instance}
               diskUsage={diskUsage}
+              personalUsage={personalUsage}
               isSettingsAppInstalled={isSettingsAppInstalled}
               closeMenu={toggleMenu}
             />
@@ -102,6 +103,7 @@ const UserMenu = ({
             onLogOut={onLogOut}
             instance={instance}
             diskUsage={diskUsage}
+            personalUsage={personalUsage}
             isSettingsAppInstalled={isSettingsAppInstalled}
             closeMenu={toggleMenu}
           />

@@ -55,6 +55,7 @@
     "createBusinessAccount": "Geschäftskonto erstellen",
     "storage": "Speicher",
     "storageAvailable": "%{smart_count} GB verfügbar",
+    "storageUsed": "%{smart_count} GB belegt",
     "emailDomainNotActive": "E-Mail nicht aktiv",
     "logOut": "Abmelden"
   },
