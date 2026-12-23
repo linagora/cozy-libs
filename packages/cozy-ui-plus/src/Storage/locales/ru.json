@@ -2,6 +2,7 @@
   "Storage": {
     "title": "Хранилище",
     "availability": "%{smart_count} ГБ доступно",
+    "used": "%{smart_count} ГБ использовано",
     "increase": "Увеличить место"
   }
 }

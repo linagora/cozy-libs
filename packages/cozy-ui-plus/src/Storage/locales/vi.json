@@ -2,6 +2,7 @@
   "Storage": {
     "title": "Lưu trữ",
     "availability": "%{smart_count} GB có sẵn",
+    "used": "Đã sử dụng %{smart_count} GB",
     "increase": "Tăng dung lượng"
   }
 }
