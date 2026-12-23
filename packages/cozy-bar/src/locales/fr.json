@@ -55,6 +55,7 @@
     "createBusinessAccount": "Créer un compte entreprise",
     "storage": "Stockage",
     "storageAvailable": "%{smart_count} Go disponible",
+    "storageUsed": "%{smart_count} Go utilisés",
     "emailDomainNotActive": "E-mail inactif",
     "logOut": "Se déconnecter"
   },

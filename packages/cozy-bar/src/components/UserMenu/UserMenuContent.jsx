@@ -31,6 +31,7 @@ const UserMenuContent = ({
   onLogOut,
   instance,
   diskUsage,
+  personalUsage,
   showEmailDomainChip,
   isSettingsAppInstalled,
   closeMenu
@@ -45,10 +46,12 @@ const UserMenuContent = ({
     data: { public_name, email }
   } = instance
 
+  const usage = personalUsage?.data ?? diskUsage.data
   const { humanDiskQuota, humanDiskUsage } = makeDiskInfos(
-    diskUsage.data.used,
-    diskUsage.data.quota
+    usage.used,
+    usage.quota
   )
+  const hasNoLimit = personalUsage?.data && !personalUsage.data.quota
 
   const profileLink = getSettingsLink({ client, hash: 'menu' })
   const storageLink = getSettingsLink({ client, hash: 'storage' })
@@ -110,10 +113,16 @@ const UserMenuContent = ({
             </ListItemIcon>
             <ListItemText
               primary={t('userMenu.storage')}
-              secondary={t(
-                'userMenu.storageAvailable',
-                humanDiskQuota - humanDiskUsage
-              )}
+              secondary={
+                hasNoLimit
+                  ? t('userMenu.storageUsed', Number(humanDiskUsage))
+                  : t(
+                      'userMenu.storageAvailable',
+                      Number(
+                        Math.max(humanDiskQuota - humanDiskUsage, 0).toFixed(2)
+                      )
+                    )
+              }
             />
             <ListItemIcon>
               <Icon icon={Right} />
