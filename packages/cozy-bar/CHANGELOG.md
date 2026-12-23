@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [38.3.0](https://github.com/linagora/cozy-libs/compare/cozy-bar@38.2.11...cozy-bar@38.3.0) (2026-12-23)
+
+
+### Features
+
+* **cozy-bar:** Show the member's storage limit in the user menu ([804350a](https://github.com/linagora/cozy-libs/commit/804350a59ac2a4f6f9b6a9c5e20059d810a759db))
+
+
+
+
+
 ## [38.2.11](https://github.com/linagora/cozy-libs/compare/cozy-bar@38.2.10...cozy-bar@38.2.11) (2026-12-21)
 
 **Note:** Version bump only for package cozy-bar

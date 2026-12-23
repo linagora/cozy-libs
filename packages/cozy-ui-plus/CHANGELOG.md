@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [15.1.0](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.28...cozy-ui-plus@15.1.0) (2026-12-23)
+
+
+### Features
+
+* **cozy-ui-plus:** Show the member's storage limit in Storage ([cf1473d](https://github.com/linagora/cozy-libs/commit/cf1473d6d469f884f0255a50a5471d6a8c26bb15))
+
+
+
+
+
 ## [15.0.28](https://github.com/linagora/cozy-libs/compare/cozy-ui-plus@15.0.27...cozy-ui-plus@15.0.28) (2026-12-21)
 
 **Note:** Version bump only for package cozy-ui-plus
