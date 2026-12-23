@@ -16,12 +16,14 @@ const StorageProgress = () => {
   useExtendI18n(locales)
   const { t } = useI18n()
 
-  const { diskUsage } = useInstanceInfo()
+  const { isLoaded, diskUsage, personalUsage } = useInstanceInfo()
 
+  const usage = personalUsage?.data ?? diskUsage.data
   const { humanDiskQuota, humanDiskUsage, percentUsage } = makeDiskInfos(
-    diskUsage.data?.used,
-    diskUsage.data?.quota
+    usage?.used,
+    usage?.quota
   )
+  const hasNoLimit = personalUsage?.data && !personalUsage.data.quota
 
   return (
     <>
@@ -34,16 +36,25 @@ const StorageProgress = () => {
         />
         <Typography variant="caption">{t('Storage.title')}</Typography>
       </div>
-      <LinearProgress
-        className="u-mv-half"
-        variant="determinate"
-        value={parseInt(percentUsage)}
-      />
-      <Typography variant="caption">
-        {t('Storage.availability', {
-          smart_count: (humanDiskQuota - humanDiskUsage).toFixed(2)
-        })}
-      </Typography>
+      {isLoaded && !hasNoLimit && (
+        <LinearProgress
+          className="u-mv-half"
+          variant="determinate"
+          value={Math.min(parseInt(percentUsage), 100)}
+        />
+      )}
+      {isLoaded && (
+        <Typography variant="caption">
+          {hasNoLimit
+            ? t('Storage.used', { smart_count: humanDiskUsage })
+            : t('Storage.availability', {
+                smart_count: Math.max(
+                  humanDiskQuota - humanDiskUsage,
+                  0
+                ).toFixed(2)
+              })}
+        </Typography>
+      )}
     </>
   )
 }

@@ -2,6 +2,7 @@
   "Storage": {
     "title": "Stockage",
     "availability": "%{smart_count} Go disponible",
+    "used": "%{smart_count} Go utilisés",
     "increase": "Augmenter l'espace"
   }
 }
