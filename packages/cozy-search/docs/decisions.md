@@ -31,3 +31,10 @@ Categories: UX, UI, Product, Architecture, Infra, Tech.
 - Decided by: Crash-- (CTO), Paseo session, 2026-12-11.
 - Why: jsdom 31 is faster than jsdom 26 and closer to what browsers do.
 - Scope: cozy-search, all its specs; the environment is shared by the packages that run DOM tests in the monorepo.
+
+## 2026-12-17, \[UX] A file found by its text shows its snippet under its folder
+
+- Decision: the search results show the snippet the stack returns in `meta.highlights` under the folder of the hit, on 2 lines at most, with the matched words in the primary color. A hit found by its name only, or by DataProxy, has no snippet.
+- Decided by: shepilov (author), as in the search page of Drive ([twake-drive#4735](https://github.com/linagora/twake-drive/pull/4735)).
+- Why: a file found by a word of its text has nothing in its name or folder that matches; the snippet says why it is there. The stack sends plain text with ranges in UTF-16 code units, the unit of JavaScript strings, so the results render text and never HTML from a file.
+- Scope: `normalizeStackHit`, `useFetchResult`, `ResultMenuContent`, `ResultMenuItem`, `ResultMenuItemSnippet`; the desktop search bar and `SearchDialog`, in the apps that set `searchOptions.stackSearch`.
