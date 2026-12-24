@@ -13,6 +13,10 @@ const getSharingId = permission => {
   return sharingId
 }
 
+/**
+ * @param {string} [previewPath] - Path of the preview page of a sharing
+ * @returns {{ sharing: object | undefined, loading: boolean, addSharingLink: string | undefined, syncSharingLink: string | undefined, createCozyLink: string, isSharingShortcutCreated: boolean }} The sharing of the preview page and the links to add it to a Cozy; the sharing and its links stay undefined outside of the preview page
+ */
 export const useSharingInfos = (previewPath = '/preview') => {
   const client = useClient()
 

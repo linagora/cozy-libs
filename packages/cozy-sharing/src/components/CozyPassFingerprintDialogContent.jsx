@@ -26,6 +26,8 @@ const renderWithBoldValues = (text, values) =>
  * using 2 steps confirmation
  *
  * This should be the case when ShareModal is called from `cozy-pass-web`
+ *
+ * @param {{ recipientConfirmationData: { name: string, email: string, fingerprintPhrase: string } }} props
  */
 export const CozyPassFingerprintDialogContent = ({
   recipientConfirmationData

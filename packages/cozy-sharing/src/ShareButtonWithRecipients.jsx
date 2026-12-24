@@ -8,6 +8,9 @@ import { ShareButton } from './ShareButton'
 import { SharedRecipients } from './SharedRecipients'
 import SharingContext from './context'
 
+/**
+ * @param {{ docId: string, onClick?: Function, [prop: string]: any }} props - The props it does not use go to ShareButton
+ */
 export const ShareButtonWithRecipients = ({ docId, onClick, ...props }) => {
   const { isMobile } = useBreakpoints()
 

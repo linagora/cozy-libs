@@ -4,6 +4,7 @@ import { AvatarList } from './components/Avatar/AvatarList'
 import SharingContext from './context'
 import withLocales from './hoc/withLocales'
 
+/** @type {React.ComponentType<{ docId: string, className?: string, noSharedClassName?: string, onClick?: Function, showMeAsOwner?: boolean }>} */
 export const SharedStatus = withLocales(
   ({ docId, className, noSharedClassName, onClick, showMeAsOwner }) => (
     <SharingContext.Consumer>

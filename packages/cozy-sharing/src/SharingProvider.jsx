@@ -75,7 +75,7 @@ export class SharingProvider extends Component {
 
     this.fetchAllSharings = this.fetchAllSharings.bind(this)
     this.state = {
-      byDocId: {},
+      byDocId: /** @type {Record<string, any>} */ ({}),
       sharings: [],
       permissions: [],
       sharedFolderPaths: [],
@@ -812,4 +812,18 @@ export class SharingProvider extends Component {
   }
 }
 
-export default withClient(SharingProvider)
+/**
+ * @typedef {object} SharingProviderProps
+ * @property {string} [doctype] - Doctype of the shared documents
+ * @property {string} [documentType] - Kind of document named in the wordings; `Document` by default
+ * @property {string} [previewPath] - Path of the preview page of a sharing; `/preview` by default
+ * @property {boolean} [isPublic] - Whether the app runs on a public page
+ * @property {boolean} [contactsSuggestEnabled] - Given as is to the consumers of the context
+ * @property {Function} [onShared] - Called once a document has been shared
+ * @property {React.ReactNode} [children]
+ */
+
+/** @type {React.ComponentType<SharingProviderProps>} */
+const SharingProviderWithClient = withClient(SharingProvider)
+
+export default SharingProviderWithClient

@@ -1,6 +1,13 @@
 /* eslint-disable no-console */
 import { useEffect } from 'react'
 
+/**
+ * Subscribes to realtime events for as long as the component is mounted
+ *
+ * @param {object} client - A CozyClient with the realtime plugin registered
+ * @param {Record<string, Record<string, Function>>} specs - The handlers, by doctype then by event: `{ 'io.cozy.files': { created: handler } }`
+ * @param {any[]} [deps] - Dependencies of the effect that subscribes
+ */
 const useRealtime = (client, specs, deps) => {
   useEffect(() => {
     const subscribeRealtime = () => {

@@ -9,6 +9,9 @@ import { useI18n, useExtendI18n } from 'twake-i18n'
 import { makeOptions, makeSearchOptions } from './helpers'
 import { locales } from './locales'
 
+/**
+ * @param {{ file: object, title?: string, noDataLabel?: string, onClose?: Function }} props
+ */
 const QualificationModal = ({ file, title, noDataLabel, onClose }) => {
   useExtendI18n(locales)
   const client = useClient()

@@ -86,6 +86,9 @@ const themeIconByLabel = {
   others: 'dots'
 }
 
+/**
+ * @param {{ theme?: string, qualification?: string, [prop: string]: any }} props - The props it does not use go to Icon
+ */
 const QualificationIcon = ({ theme, qualification, ...props }) => {
   const _Icon = qualification
     ? IconByLabel[getIconByLabel(qualification)]

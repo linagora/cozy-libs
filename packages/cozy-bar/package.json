@@ -3,6 +3,7 @@
   "version": "38.3.0",
   "description": "cozy-bar.js library, a small lib provided by cozy-stack to inject the Cozy-bar component into each app",
   "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "author": "Cozy Cloud <contact@cozycloud.cc> (https://cozy.io/)",
   "files": [
     "dist"
@@ -18,8 +19,9 @@
   },
   "license": "MIT",
   "scripts": {
-    "build": "yarn build:clean && yarn build:lib && yarn build:standalone",
+    "build": "yarn build:clean && yarn build:types && yarn build:lib && yarn build:standalone",
     "build:clean": "rm -rf ./dist",
+    "build:types": "tsc",
     "build:lib": "babel --extensions .js,.jsx --ignore '**/*.spec.jsx','**/*.spec.js','src/standalone' ./src -d ./dist --copy-files --no-copy-ignored",
     "build:watch": "yarn build:clean && yarn build:lib --watch",
     "build:standalone": "rspack build --config rspack.config.mjs",
@@ -58,7 +60,8 @@
     "react-router-dom": "6.14.2",
     "stylus": "^0.64.0",
     "stylus-loader": "^9.0.0",
-    "twake-i18n": "^0.3.0"
+    "twake-i18n": "^0.3.0",
+    "typescript": "7.0.2"
   },
   "dependencies": {
     "classnames": "^2.5.1",

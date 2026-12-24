@@ -1,0 +1,7 @@
+{
+  "extends": "cozy-tsconfig/library",
+  "exclude": ["**/*.spec.js"],
+  "compilerOptions": {
+    "strict": false
+  }
+}

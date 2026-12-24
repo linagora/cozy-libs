@@ -87,6 +87,9 @@ const SquareAppIconSpinner = ({ variant, animationState }) => {
   return <Spinner className={cx(styles['SquareAppIcon-spinner'], 'u-m-0')} />
 }
 
+/**
+ * @param {{ display?: 'compact' | 'detailed', name?: string, variant?: 'default' | 'loading' | 'ghost' | 'maintenance' | 'error' | 'add' | 'shortcut', IconContent?: React.ReactNode, description?: string, hideShortcutBadge?: boolean, [prop: string]: any }} props - The props it does not use go to AppIcon
+ */
 export const SquareAppIcon = ({
   display,
   name,

@@ -4,6 +4,7 @@ import { default as RecipientsList } from './components/WhoHasAccessLight'
 import SharingContext from './context'
 import withLocales from './hoc/withLocales'
 
+/** @type {React.ComponentType<{ docId: string, [prop: string]: any }>} */
 export const SharedRecipientsList = withLocales(({ docId, ...rest }) => (
   <SharingContext.Consumer>
     {({ byDocId, isOwner, getRecipients } = {}) =>
