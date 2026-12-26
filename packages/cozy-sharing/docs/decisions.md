@@ -24,3 +24,10 @@ Categories: UX, UI, Product, Architecture, Infra, Tech.
 - Decided by: JF-Cozy, [linagora/cozy-libs#3290](https://github.com/linagora/cozy-libs/pull/3290).
 - Why: filling the height needs a layout mechanism through every level of the dialog, for little visual gain.
 - Scope: mobile, share dialogs with the members empty state; the card itself is `EmptyMembers` in cozy-ui.
+
+## 2026-12-26, \[UX] A contact suggestion shows an address once
+
+- Decision: under its name, a suggested contact shows its instance address, else its primary email, else "-"; there is no second line when it would repeat the name.
+- Decided by: Crash-- (CTO), 2026-12-26.
+- Why: a contact without a known instance is recognised by the email that gets the invitation.
+- Scope: desktop and mobile, the suggestions of the share dialog (`makeMemberFromContact`).

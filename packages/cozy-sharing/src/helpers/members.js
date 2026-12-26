@@ -227,10 +227,13 @@ export const makeMemberFromContact = ({ contact, t, instanceUri }) => {
     }
   }
 
+  const name = getDisplayName(contact)
+  const subtitle = getPrimaryCozy(contact) || getPrimaryEmail(contact) || '-'
+
   return {
     id: contact._id ?? contact.id ?? contact.email,
-    name: getDisplayName(contact),
-    subtitle: getPrimaryCozy(contact) || '-',
+    name,
+    subtitle: subtitle === name ? undefined : subtitle,
     email: getPrimaryEmail(contact),
     initials: getInitials(contact),
     avatarUrl: makeAvatarUrl(contact, instanceUri),
