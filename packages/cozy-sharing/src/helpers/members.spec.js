@@ -290,6 +290,36 @@ describe('makeMemberFromContact', () => {
     })
   })
 
+  it.each([
+    [
+      'named contact',
+      {
+        _type: 'io.cozy.contacts',
+        displayName: 'Bob Sponge',
+        email: [{ address: 'bob@example.com', primary: true }]
+      },
+      'bob@example.com'
+    ],
+    [
+      'nameless contact',
+      {
+        _type: 'io.cozy.contacts',
+        email: [{ address: 'bob@example.com', primary: true }]
+      },
+      undefined
+    ],
+    ['typed email', { email: 'bob@example.com' }, undefined],
+    [
+      'contact without email',
+      { _type: 'io.cozy.contacts', displayName: 'Bob Sponge' },
+      '-'
+    ]
+  ])('gives a %s without a Cozy its subtitle', (_, contact, subtitle) => {
+    expect(makeMemberFromContact({ contact, t, instanceUri }).subtitle).toBe(
+      subtitle
+    )
+  })
+
   it('identifies a typed email by itself', () => {
     expect(
       makeMemberFromContact({
@@ -300,7 +330,6 @@ describe('makeMemberFromContact', () => {
     ).toMatchObject({
       id: 'carol@cozy.cc',
       name: 'carol@cozy.cc',
-      subtitle: '-',
       email: 'carol@cozy.cc'
     })
   })
