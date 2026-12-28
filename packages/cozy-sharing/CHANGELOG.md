@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [48.1.2](https://github.com/linagora/cozy-libs/compare/cozy-sharing@48.1.1...cozy-sharing@48.1.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **cozy-sharing:** Show the email of contacts without a Cozy ([b410526](https://github.com/linagora/cozy-libs/commit/b41052624189c300684b7df4f8d638acf901450e))
+
+
+
+
+
 ## [48.1.1](https://github.com/linagora/cozy-libs/compare/cozy-sharing@48.1.0...cozy-sharing@48.1.1) (2026-12-23)
 
 **Note:** Version bump only for package cozy-sharing
