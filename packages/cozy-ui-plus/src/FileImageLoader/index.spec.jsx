@@ -103,6 +103,22 @@ describe('FileImageLoader', () => {
     expect(getMock).toHaveBeenCalled()
   })
 
+  it('should refresh an expired thumbnail from the shared drive', async () => {
+    const sharedFile = { ...file, _id: 'shared-image', driveId: 'shared-drive' }
+    const large = 'https://example.org/fresh-thumbnail'
+    checkImageSource.mockRejectedValueOnce('KO').mockResolvedValueOnce('OK')
+    getMock.mockResolvedValueOnce({ data: { links: { large } } })
+
+    const { root } = setup({ file: sharedFile })
+    const img = await root.findByTestId('img_image')
+
+    expect(client.collection).toHaveBeenLastCalledWith('io.cozy.files', {
+      driveId: sharedFile.driveId
+    })
+    expect(getMock).toHaveBeenLastCalledWith(sharedFile._id)
+    expect(img.src).toEqual(large)
+  })
+
   it('should fallback to fallback if other request failed ', async () => {
     const file = {
       _id: 'image',

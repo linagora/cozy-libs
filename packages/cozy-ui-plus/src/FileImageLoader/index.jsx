@@ -74,7 +74,7 @@ export class FileImageLoader extends Component {
 
   async fetchFileLinks(file) {
     const response = await this.props.client
-      .collection('io.cozy.files')
+      .collection('io.cozy.files', { driveId: file.driveId })
       .get(this.getFileId(file))
 
     if (!response.data.links) throw new Error('Could not fetch file links')
