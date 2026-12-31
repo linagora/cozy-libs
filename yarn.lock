@@ -9026,21 +9026,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rsdoctor/client@npm:2.0.4":
-  version: 2.0.4
-  resolution: "@rsdoctor/client@npm:2.0.4"
-  checksum: 10c0/d4034d6bad19416de3887aff5da80871613e2b490aaeab829854c92efec3fecbf91be4e24d02833212b423d59d9cb8f15a48c501960d0ca8be7cf2eaa81bd30b
+"@rsdoctor/client@npm:2.0.5":
+  version: 2.0.5
+  resolution: "@rsdoctor/client@npm:2.0.5"
+  checksum: 10c0/6367a06d75d5642c02e91edc9544fd777b7fa6e6e7aee50296569ae52c3887ca94088f6127aadbe1170803c81c774be58bc0ed97a076c439cd7857ca3c13483f
   languageName: node
   linkType: hard
 
-"@rsdoctor/core@npm:2.0.4":
-  version: 2.0.4
-  resolution: "@rsdoctor/core@npm:2.0.4"
+"@rsdoctor/core@npm:2.0.5":
+  version: 2.0.5
+  resolution: "@rsdoctor/core@npm:2.0.5"
   dependencies:
-    "@rsdoctor/client": "npm:2.0.4"
-    "@rsdoctor/shared": "npm:2.0.4"
+    "@rsdoctor/client": "npm:2.0.5"
+    "@rsdoctor/shared": "npm:2.0.5"
     "@swc-next/parser": "npm:0.6.1"
-    caniuse-lite: "npm:^1.0.30001826"
+    caniuse-lite: "npm:^1.0.30001830"
     sirv: "npm:3.0.2"
     source-map: "npm:^0.8.0"
   peerDependencies:
@@ -9048,13 +9048,13 @@ __metadata:
   peerDependenciesMeta:
     "@rspack/core":
       optional: true
-  checksum: 10c0/f0f144da65705d62224fa0cca981f7fead2409129e4d275614dc10d24dda3623601bfd465b820bb24ccd59410152e9d9dc691c94acd7e5514a2929a20c31def8
+  checksum: 10c0/05e7769bbf543045579ee7f30380d719cf0df08cc89148df88ddbf6f9b3b2ee0954f2347e658f35e9d28febcf8481bb27320955f5c081d37d2ba66c9b398cf0a
   languageName: node
   linkType: hard
 
-"@rsdoctor/shared@npm:2.0.4":
-  version: 2.0.4
-  resolution: "@rsdoctor/shared@npm:2.0.4"
+"@rsdoctor/shared@npm:2.0.5":
+  version: 2.0.5
+  resolution: "@rsdoctor/shared@npm:2.0.5"
   dependencies:
     "@rspack/lite-tapable": "npm:^1.3.0"
     "@streamparser/json": "npm:0.0.26"
@@ -9069,7 +9069,7 @@ __metadata:
   peerDependenciesMeta:
     "@rspack/core":
       optional: true
-  checksum: 10c0/46cecff300a7fe20071868bc838fd6de29d3703b9126389ffdb3f0b2c7e7d9e884237b9066b7fd10138fadc597ee93252cb108049b79fd8ec70c4129d6543d71
+  checksum: 10c0/a46a8f1c0d3044b3a32db98ecc2c84949a316423701f3fa69aae961ef98c76f2e1f225432e618630db67fad0a469ea51a7ad90b6dc1e7d71c8a7ae81375bc4ac
   languageName: node
   linkType: hard
 
@@ -15988,10 +15988,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"caniuse-lite@npm:^1.0.30001826":
-  version: 1.0.30001829
-  resolution: "caniuse-lite@npm:1.0.30001829"
-  checksum: 10c0/b852b9481faa8688b38eb1dbf89369a7888d2d45b331826c94dc24ed0d460a07bff0c0f6c4f6155bf4c3888ad00469471d2d8f47fb32c6072e569167fe39d1b8
+"caniuse-lite@npm:^1.0.30001830":
+  version: 1.0.30001835
+  resolution: "caniuse-lite@npm:1.0.30001835"
+  checksum: 10c0/e471c4c5becc8e4d9c2339ca024c5a190a6dcbb092d91b07f2e444d4df0cc9006b482c395e7f16a3650176ce1bb7e285348797d7191d32487ddd69d0b13af95b
   languageName: node
   linkType: hard
 
@@ -36736,7 +36736,7 @@ __metadata:
     "@rsbuild/plugin-react": "npm:2.1.1"
     "@rsbuild/plugin-stylus": "npm:2.1.1"
     "@rsbuild/plugin-svgr": "npm:2.0.7"
-    "@rsdoctor/core": "npm:2.0.4"
+    "@rsdoctor/core": "npm:2.0.5"
     core-js: "npm:3.50.0"
     cozy-ui: "npm:113.2.0"
     rsbuild-plugin-ejs: "npm:2.1.0"
