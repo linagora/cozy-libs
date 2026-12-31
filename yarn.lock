@@ -9007,9 +9007,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rsbuild/plugin-svgr@npm:2.0.5":
-  version: 2.0.5
-  resolution: "@rsbuild/plugin-svgr@npm:2.0.5"
+"@rsbuild/plugin-svgr@npm:2.0.7":
+  version: 2.0.7
+  resolution: "@rsbuild/plugin-svgr@npm:2.0.7"
   dependencies:
     "@rsbuild/plugin-react": "npm:^2.0.0"
     "@svgr/core": "npm:8.1.0"
@@ -9022,7 +9022,7 @@ __metadata:
   peerDependenciesMeta:
     "@rsbuild/core":
       optional: true
-  checksum: 10c0/0c3f4d21e9680d37956e365bbf60e57ef49c10ca93dbb30106fd7d6890ced2c4543bd36202843ce5d44f325871763d88648464f5909779662779824d4bbbbf0c
+  checksum: 10c0/6cb263321c1e33ecedb2cf615e28a44993555900d2db8b99fe744b6030c80e9121565841364c8891defb63e6bfa7d3eb8dee104b187248fddc6de9c69c7814a2
   languageName: node
   linkType: hard
 
@@ -36735,7 +36735,7 @@ __metadata:
     "@rsbuild/plugin-node-polyfill": "npm:1.4.6"
     "@rsbuild/plugin-react": "npm:2.1.1"
     "@rsbuild/plugin-stylus": "npm:2.0.1"
-    "@rsbuild/plugin-svgr": "npm:2.0.5"
+    "@rsbuild/plugin-svgr": "npm:2.0.7"
     "@rsdoctor/core": "npm:2.0.4"
     core-js: "npm:3.50.0"
     cozy-ui: "npm:113.2.0"
