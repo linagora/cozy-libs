@@ -8991,9 +8991,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rsbuild/plugin-stylus@npm:2.0.1":
-  version: 2.0.1
-  resolution: "@rsbuild/plugin-stylus@npm:2.0.1"
+"@rsbuild/plugin-stylus@npm:2.1.1":
+  version: 2.1.1
+  resolution: "@rsbuild/plugin-stylus@npm:2.1.1"
   dependencies:
     deepmerge: "npm:^4.3.1"
     stylus: "npm:0.64.0"
@@ -9003,7 +9003,7 @@ __metadata:
   peerDependenciesMeta:
     "@rsbuild/core":
       optional: true
-  checksum: 10c0/1a9617ddad97c9a51ce69a24a71106ac07739e6ea78d843b256f9a9857aa1d98d1a6fd1d4e12325596a89b333d05151e28b58306b7370bbb63c9508f41ac0b99
+  checksum: 10c0/f91d89c6a04e222b431f1a75beccd5d001145fbd20763531eb7f10cd0e345cef362cdf9a596fcfdc99eaf6ea7d706e09d4382f66bcb47d854212db7f8027cace
   languageName: node
   linkType: hard
 
@@ -36734,7 +36734,7 @@ __metadata:
     "@rsbuild/core": "npm:2.4.0"
     "@rsbuild/plugin-node-polyfill": "npm:1.4.6"
     "@rsbuild/plugin-react": "npm:2.1.1"
-    "@rsbuild/plugin-stylus": "npm:2.0.1"
+    "@rsbuild/plugin-stylus": "npm:2.1.1"
     "@rsbuild/plugin-svgr": "npm:2.0.7"
     "@rsdoctor/core": "npm:2.0.4"
     core-js: "npm:3.50.0"
