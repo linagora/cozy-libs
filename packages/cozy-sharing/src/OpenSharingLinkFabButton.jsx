@@ -21,11 +21,11 @@ const makeStyles = customStyle => {
  * OpenSharingLinkFabButton component renders a ExtendableFab button
  * that opens an link for Add/Synchronize/Create Cozy when clicked.
  *
- * @param {Object} props - The props for the component.
- * @param {string} props.link - The URL to be opened when the button is clicked.
- * @param {boolean} [props.isSharingShortcutCreated=false] - Indicates if a sharing shortcut has been created. (default false)
- * @param {boolean} [props.isShortLabel] - Display a short label for the button.
- * @param {Object} [props] - Additional props to be passed to the ExtendableFab component.
+ * `link` is the URL to be opened when the button is clicked,
+ * `isSharingShortcutCreated` indicates if a sharing shortcut has been created
+ * (default false) and `isShortLabel` displays a short label for the button.
+ *
+ * @param {{ link: string, isSharingShortcutCreated?: boolean, isShortLabel?: boolean, [prop: string]: any }} props - The props it does not use go to the ExtendableFab component.
  */
 const OpenSharingLinkFabButton = ({
   link,

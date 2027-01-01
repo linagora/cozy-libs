@@ -343,6 +343,7 @@ const FederatedFolderModalWrapper = ({ document, ...props }) => {
   )
 }
 
+/** @type {React.ComponentType<{ onClose: Function, document: object, enableActivityReport?: boolean, onRevokeSuccess?: Function, autoOpenShareRestriction?: boolean, [prop: string]: any }>} */
 export const FederatedFolderModal = withLocales(
   ({ enableActivityReport = false, ...props }) => (
     <ActivityReportContext.Provider value={enableActivityReport}>

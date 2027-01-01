@@ -58,6 +58,19 @@ TypeScript only checks the types and emits nothing, the bundler compiles the cod
 }
 ```
 
+Playwright reads `paths` from your `tsconfig.json` as well, but it does not replace `${configDir}` (checked with Playwright 1.64). With the preset alone, a spec that reaches a module imported through `@/*` fails with `Cannot find module` and its tests are not listed. If your application has Playwright specs, write the alias in your own `tsconfig.json`:
+
+```json
+{
+  "extends": "cozy-tsconfig/app",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}
+```
+
 `paths` is replaced as a whole when you define it. To add an alias, repeat the one of the preset:
 
 ```json

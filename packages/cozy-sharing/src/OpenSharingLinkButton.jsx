@@ -18,6 +18,9 @@ import withLocales from './hoc/withLocales'
  * @param {boolean} [props.isShortLabel] - Display a short label for the button.
  * @param {Object} [props] - Additional props to be passed to the Button component.
  */
+/**
+ * @param {{ link?: string, isSharingShortcutCreated?: boolean, isShortLabel?: boolean, [prop: string]: any }} props - The props it does not use go to Button
+ */
 const OpenSharingLinkButton = ({
   link,
   isSharingShortcutCreated = false,

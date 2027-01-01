@@ -7,6 +7,9 @@ export { useCozyTheme } from 'cozy-ui/transpiled/react/providers/CozyTheme'
 
 import CozyThemeWithQuery from './CozyThemeWithQuery'
 
+/**
+ * @param {{ ignoreCozySettings?: boolean, ignoreItself?: boolean, className?: string, children?: React.ReactNode, [prop: string]: any }} props - Props of the theme; the ones it does not use go to the theme of cozy-ui
+ */
 const CozyTheme = ({ ignoreCozySettings, ...props }) => {
   const Comp =
     ignoreCozySettings || process.env.NODE_ENV === 'test' || isRsg

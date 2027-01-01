@@ -7,6 +7,7 @@ import { useI18n } from 'twake-i18n'
 import withLocales from '../../hoc/withLocales'
 import { SharedDriveForm } from './SharedDriveForm'
 
+/** @type {React.ComponentType<{ onClose: Function }>} */
 export const SharedDriveModal = withLocales(({ onClose }) => {
   const { t } = useI18n()
   return (

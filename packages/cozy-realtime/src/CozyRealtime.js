@@ -22,7 +22,8 @@ import {
 
 /**
  * A cozy-client instance.
- * @typedef {import("cozy-client/dist/index").CozyClient} CozyClient
+ * @typedef {import("cozy-client").default} CozyClient
+ * @typedef {import("./config").EventName} EventName
  */
 
 /**
@@ -344,10 +345,10 @@ class CozyRealtime {
    *
    * @see `normalizeSubscription()` which describe the special signature
    *
-   * @param {EventName} event
+   * @param {EventName | Lowercase<EventName>} event - In upper or lower case
    * @param {string} type
    * @param {string|undefined|function} id - (or handler is `handler` is undefined)
-   * @param {function|undefined} handler - (not used if `id` is a function)
+   * @param {function} [handler] - (not used if `id` is a function)
    */
   subscribe(event, type, id, handler) {
     const sub = this.normalizeSubscription(event, type, id, handler)
@@ -365,10 +366,10 @@ class CozyRealtime {
    *
    * @see `normalizeSubscription()` which describe the special signature
    *
-   * @param {EventName} event
+   * @param {EventName | Lowercase<EventName>} event - In upper or lower case
    * @param {string} type
    * @param {string|undefined|function} id - (or handler is `handler` is undefined)
-   * @param {function|undefined} handler - (not used if `id` is a function)
+   * @param {function} [handler] - (not used if `id` is a function)
    */
   unsubscribe(event, type, id, handler) {
     const sub = this.normalizeSubscription(event, type, id, handler)

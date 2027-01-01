@@ -13,16 +13,15 @@ import {
 import defaultLogger from './logger'
 
 /**
+ * @typedef {import('./config').EventName} EventName
+ */
+
+/**
  * @typedef {object} SubscriptionRequest
  * @property {EventName} event
  * @property {string} type
  * @property {string|undefined|function} id - (or handler is `handler` is undefined)
  * @property {function|undefined} handler - (not used if `id` is a function)
- */
-
-/**
- * @typedef {object} RealtimeEvent
- * @property {event}
  */
 
 /**

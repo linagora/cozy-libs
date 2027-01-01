@@ -19,6 +19,9 @@ const defaultClient = {
   })
 }
 
+/**
+ * @param {{ client?: object, children?: React.ReactNode, [prop: string]: any }} props - Without a client, a minimal fake one is provided; the other props go to the demo provider of cozy-ui
+ */
 const DemoProvider = ({ client, children, ...props }) => {
   return (
     <CozyProvider client={client || defaultClient}>

@@ -10,6 +10,7 @@ import {
 import SharingContext from './context'
 import withLocales from './hoc/withLocales'
 
+/** @type {React.ComponentType<{ docId: string, useShortLabel?: boolean, [prop: string]: any }>} */
 export const ShareButton = withLocales(({ docId, useShortLabel, ...rest }) => {
   const { t } = useI18n()
   return (

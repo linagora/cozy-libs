@@ -75,6 +75,23 @@ function ReactPortal({
   return createPortal(children, wrapperElement)
 }
 
+/**
+ * @typedef {object} BarComponentProps
+ * @property {string} [appName] - Read from the page by default, as the other `app*` props and `iconPath`
+ * @property {string} [appNamePrefix]
+ * @property {string} [appSlug]
+ * @property {string} [iconPath]
+ * @property {boolean} [isPublic] - Forced on the `/public` paths
+ * @property {Function} [onLogOut]
+ * @property {React.ReactNode} [appIcon] - A URL or an element
+ * @property {React.ReactNode} [appTextIcon] - A URL or an element
+ * @property {{ enabled?: boolean, [option: string]: any }} [searchOptions]
+ * @property {{ [component: string]: object }} [componentsProps] - Props given to the components of the bar, by name
+ */
+
+/**
+ * @param {BarComponentProps} props
+ */
 const BarComponent = ({
   appName = getAppName(),
   appNamePrefix = getAppNamePrefix(),

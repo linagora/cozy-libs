@@ -32,6 +32,7 @@ const ShareByEmailSection = memo(function ShareByEmailSection({
   )
 })
 
+/** @type {React.ComponentType<{ onSuccess: Function, onCancel: Function }>} */
 export const SharedDriveForm = withLocales(({ onSuccess, onCancel }) => {
   const { t } = useI18n()
   const {

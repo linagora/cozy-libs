@@ -11,6 +11,9 @@ import { useMemberTypeChange } from '../../hooks/useMemberTypeChange'
 import { getDisplayName, getInitials } from '../../models'
 import DowngradePermissionConfirmDialog from './DowngradePermissionConfirmDialog'
 
+/**
+ * @param {{ sharingId: string, memberIndex: number, type: string, document: object, recipient?: import('../../../types').SharingRecipient }} props
+ */
 const PermissionTypeMenuWrapper = ({
   sharingId,
   memberIndex,

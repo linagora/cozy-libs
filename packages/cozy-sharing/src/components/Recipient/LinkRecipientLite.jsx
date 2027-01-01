@@ -12,6 +12,9 @@ import { useI18n } from 'twake-i18n'
 import { checkIsReadOnlyPermissions } from '../../helpers/permissions'
 import withLocales from '../../hoc/withLocales'
 
+/**
+ * @param {{ permissions?: object[], link?: string }} props
+ */
 const LinkRecipientLite = ({ permissions, link }) => {
   const { t } = useI18n()
 

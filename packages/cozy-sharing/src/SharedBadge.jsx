@@ -4,6 +4,7 @@ import { default as DumbSharedBadge } from './components/SharedBadge'
 import SharingContext from './context'
 import withLocales from './hoc/withLocales'
 
+/** @type {React.ComponentType<{ docId: string, [prop: string]: any }>} */
 export const SharedBadge = withLocales(({ docId, ...rest }) => (
   <SharingContext.Consumer>
     {({ byDocId, isOwner } = {}) =>

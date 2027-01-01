@@ -18,7 +18,9 @@ export const getActionsI18n = () => getI18n(undefined, lang => locales[lang])
 /**
  * Adds cozy-sharing translations in the React context
  *
- * @param {Function} Component - React component
+ * @template P
+ * @param {React.ComponentType<P>} Component - React component
+ * @returns {React.ComponentType<P>} The component, which takes the same props
  */
 const withLocales = Component =>
   translate()(({ t, f, lang, ...props }) => {

@@ -10,6 +10,8 @@ const BarContext = createContext()
 
 /**
  * This provider allows you to hide banners while browsing the site
+ *
+ * @param {{ children?: React.ReactNode }} props
  */
 const BarProvider = ({ children }) => {
   const [barCenter, setBarCenter] = useState(null)

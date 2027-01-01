@@ -9,6 +9,9 @@ import useBreakpoints from 'cozy-ui/transpiled/react/providers/Breakpoints'
 import StorageButton from './StorageButton'
 import StorageProgress from './StorageProgress'
 
+/**
+ * @param {{ onlyDesktop?: boolean }} props
+ */
 const Storage = ({ onlyDesktop }) => {
   const { isDesktop, isMobile } = useBreakpoints()
   const instanceInfo = useInstanceInfo()

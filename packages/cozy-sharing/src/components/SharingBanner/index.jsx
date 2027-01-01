@@ -24,4 +24,5 @@ Plugin.propTypes = {
   hideCreateCozyAction: PropTypes.bool
 }
 
+/** @type {React.ComponentType<{ previewPath?: string, hideCreateCozyAction?: boolean }>} */
 export const SharingBannerPlugin = withLocales(Plugin)

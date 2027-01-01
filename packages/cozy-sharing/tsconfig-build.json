@@ -1,0 +1,15 @@
+{
+  "extends": "cozy-tsconfig/library",
+  "include": ["src/**/*", "types.d.ts"],
+  "exclude": [
+    "**/*.spec.js",
+    "**/*.spec.jsx",
+    "**/*.stories.js",
+    "**/*.stories.jsx",
+    "**/*.test.js",
+    "**/*.test.jsx"
+  ],
+  "compilerOptions": {
+    "strict": false
+  }
+}

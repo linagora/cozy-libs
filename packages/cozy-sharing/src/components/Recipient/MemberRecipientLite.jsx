@@ -14,6 +14,9 @@ import { getDisplayName } from '../../models'
 import { MemberAvatarWrapper } from '../Avatar/MemberAvatarWrapper'
 import MemberRecipientStatus from './MemberRecipientStatus'
 
+/**
+ * @param {{ recipient?: import('../../../types').SharingRecipient, isOwner?: boolean, [prop: string]: any }} props
+ */
 const MemberRecipientLite = ({ recipient, isOwner, ...props }) => {
   const { t } = useI18n()
   const client = useClient()

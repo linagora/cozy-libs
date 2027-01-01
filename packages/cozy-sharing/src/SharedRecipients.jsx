@@ -4,6 +4,7 @@ import { AvatarList } from './components/Avatar/AvatarList'
 import SharingContext from './context'
 import withLocales from './hoc/withLocales'
 
+/** @type {React.ComponentType<{ docId: string, onClick?: Function, [prop: string]: any }>} */
 export const SharedRecipients = withLocales(({ docId, onClick, ...rest }) => (
   <SharingContext.Consumer>
     {({ byDocId, getRecipients, getSharingLink, isOwner } = {}) =>

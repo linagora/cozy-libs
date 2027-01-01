@@ -2,6 +2,9 @@ import React from 'react'
 
 import SharingContext from './context'
 
+/**
+ * @param {{ docId: string, driveId?: string, children: (sharing: { hasWriteAccess: boolean, isShared: any, isSharedByMe: boolean, isSharedWithMe: boolean, recipients: import('../types').SharingRecipient[], link: boolean, onFileDelete: Function, onLeave: Function }) => React.ReactNode }} props - `children` is a function, called with the state of the sharing of the document
+ */
 export const SharedDocument = ({ docId, children, driveId }) => (
   <SharingContext.Consumer>
     {({

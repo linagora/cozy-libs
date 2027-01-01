@@ -4,6 +4,7 @@ import { default as DumbConfirmTrustedRecipientsDialog } from './components/Conf
 import SharingContext from './context'
 import withLocales from './hoc/withLocales'
 
+/** @type {React.ComponentType<{ document: object, [prop: string]: any }>} */
 export const ConfirmTrustedRecipientsDialog = withLocales(
   ({ document, ...rest }) => (
     <SharingContext.Consumer>

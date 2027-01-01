@@ -3,6 +3,9 @@ import React from 'react'
 
 import Paywall from './Paywall'
 
+/**
+ * @param {{ onClose: Function, isPublic?: boolean, [prop: string]: any }} props - The props it does not use go to Paywall
+ */
 const OnlyOfficePaywall = ({ onClose, isPublic, ...props }) => {
   return (
     <Paywall

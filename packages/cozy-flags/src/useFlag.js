@@ -2,6 +2,14 @@ import { useState, useEffect } from 'react'
 
 import flag from './flag'
 
+/**
+ * Returns the value of a flag, and renders the component again when the flag
+ * changes
+ *
+ * @template T
+ * @param {string} name - Name of the flag
+ * @returns {T} Value of the flag
+ */
 export default function useFlag(name) {
   const [flagValue, setFlag] = useState(flag(name))
   useEffect(() => {

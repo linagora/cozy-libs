@@ -7,6 +7,9 @@ import { makeAvatarUrl } from '../../helpers/recipients'
 import logger from '../../logger'
 import { getInitials } from '../../models'
 
+/**
+ * @param {{ recipient: import('../../../types').SharingRecipient, [prop: string]: any }} props - The props it does not use go to MemberAvatar
+ */
 const MemberAvatarWrapper = ({ recipient, ...avatarProps }) => {
   const client = useClient()
 

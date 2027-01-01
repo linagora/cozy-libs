@@ -9,6 +9,9 @@ import { useI18n, useExtendI18n } from 'twake-i18n'
 
 import { locales } from './locales'
 
+/**
+ * @param {{ className?: string }} props
+ */
 const StorageButton = ({ className }) => {
   useExtendI18n(locales)
   const { t } = useI18n()

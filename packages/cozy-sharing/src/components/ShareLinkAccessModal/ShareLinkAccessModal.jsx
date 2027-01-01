@@ -21,6 +21,9 @@ import { ShareLinkSettings } from '../ShareRestrictionModal/ShareLinkSettings'
 
 const DIALOG_CLASSES = { paper: 'u-h-auto' }
 const DOCUMENT_ICON_SIZE = 18
+/**
+ * @param {{ documents: object[], onCancel: Function, onSuccess: Function, renderDocumentIcon?: Function }} props
+ */
 export const ShareLinkAccessModal = ({
   documents,
   onCancel,
