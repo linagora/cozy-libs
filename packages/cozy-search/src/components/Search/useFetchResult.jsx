@@ -94,6 +94,7 @@ export const useFetchResult = (searchValue, searchOptions = {}) => {
           secondaryUrl: r.secondaryUrl,
           primary: r.title,
           secondary: r.subTitle,
+          snippet: r.snippet,
           onClick: () => {
             if (r.slug === client.appMetadata.slug) {
               try {

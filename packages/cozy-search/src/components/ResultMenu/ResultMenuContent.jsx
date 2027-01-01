@@ -38,6 +38,7 @@ const SearchResult = ({ onClear }) => {
       primaryText={result.primary}
       secondaryText={result.secondary}
       secondaryUrl={result.secondaryUrl}
+      snippet={result.snippet}
       query={searchValue}
       highlightQuery="true"
       selected={selectedIndex === idx}

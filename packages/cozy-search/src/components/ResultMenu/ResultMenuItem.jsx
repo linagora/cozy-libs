@@ -6,6 +6,7 @@ import ListItemIcon from 'cozy-ui/transpiled/react/ListItemIcon'
 import ListItemText from 'cozy-ui/transpiled/react/ListItemText'
 import AppIcon from 'cozy-ui-plus/dist/AppIcon'
 
+import ResultMenuItemSnippet from './ResultMenuItemSnippet'
 import SuggestionItemTextHighlighted from './SuggestionItemTextHighlighted'
 import SuggestionItemTextSecondary from './SuggestionItemTextSecondary'
 import styles from './styles.styl'
@@ -16,6 +17,7 @@ const ResultMenuItem = ({
   primaryText,
   secondaryText,
   secondaryUrl,
+  snippet,
   slug,
   selected,
   query,
@@ -39,15 +41,22 @@ const ResultMenuItem = ({
     primaryText
   )
 
-  const secondary = highlightQuery ? (
-    <SuggestionItemTextSecondary
-      text={secondaryText}
-      query={query}
-      slug={slug}
-      url={secondaryUrl}
-    />
-  ) : (
-    secondaryText
+  const secondary = (
+    <>
+      {highlightQuery ? (
+        <SuggestionItemTextSecondary
+          text={secondaryText}
+          query={query}
+          slug={slug}
+          url={secondaryUrl}
+        />
+      ) : (
+        secondaryText
+      )}
+      {snippet && (
+        <ResultMenuItemSnippet text={snippet.text} ranges={snippet.ranges} />
+      )}
+    </>
   )
 
   useEffect(() => {

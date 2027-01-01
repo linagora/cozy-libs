@@ -33,7 +33,8 @@ describe('useFetchResult', () => {
   it('uses the stack search without DataProxy', async () => {
     const dataProxy = { dataProxyServicesAvailable: false, search: jest.fn() }
     useDataProxy.mockReturnValue(dataProxy)
-    searchFilesOnStack.mockResolvedValue([result('Report.pdf')])
+    const snippet = { text: 'the report of May', ranges: [[4, 6]] }
+    searchFilesOnStack.mockResolvedValue([{ ...result('Report.pdf'), snippet }])
 
     const { result: hook, waitFor } = renderHook(() =>
       useFetchResult('rep', stack)
@@ -41,6 +42,7 @@ describe('useFetchResult', () => {
     await waitFor(() => expect(hook.current.isLoading).toBe(false))
 
     expect(hook.current.results.map(r => r.primary)).toEqual(['Report.pdf'])
+    expect(hook.current.results[0].snippet).toEqual(snippet)
     expect(dataProxy.search).not.toHaveBeenCalled()
   })
 
