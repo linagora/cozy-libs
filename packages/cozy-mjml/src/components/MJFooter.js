@@ -42,27 +42,17 @@ class MJFooter extends core.BodyComponent {
   }
 
   cozyHelp(locale) {
-    let blog = "Twake Workplace's blog"
     let help = 'Help &amp; support'
-    let link = 'https://help.cozy.io/'
+    let link = 'https://twake-academy.twake.app/en/'
     if (locale == 'fr') {
-      blog = 'Blog de Twake Workplace'
       help = 'Aide et support'
-      link = 'https://support.cozy.io/'
+      link = 'https://twake-academy.twake.app/fr/'
     }
     return `
       <mj-section padding="0">
-        <mj-group>
-          <mj-column width="49.5%" padding="0">
-            <mj-button href="https://blog.cozy.io/${locale}/" mj-class="primary-link" font-size="12px" align="right">${blog}</mj-button>
-          </mj-column>
-          <mj-column width="1%" padding="0">
-            <mj-text align="center" padding="5px 0" color="#95999d" font-size="16px">|</mj-text>
-          </mj-column>
-          <mj-column width="49.5%" padding="0">
-            <mj-button href="${link}" mj-class="primary-link" font-size="12px" align="left">${help}</mj-button>
-          </mj-column>
-        </mj-group>
+        <mj-column>
+          <mj-button href="${link}" mj-class="primary-link" font-size="12px" align="center">${help}</mj-button>
+        </mj-column>
       </mj-section>`
   }
 
@@ -77,13 +67,13 @@ class MJFooter extends core.BodyComponent {
       <mj-section padding-bottom="5px">
         <mj-group>
           <mj-column width="50%">
-            <mj-image align="right" alt="Appstore" padding="4px" width="130px" src="https://files.cozycloud.cc/cozy-mjml/twake-appstore-${locale}.png" href="https://itunes.apple.com/${itunesLang}/developer/cozy-cloud/id1131616091?mt=8"></mj-image>
+            <mj-image align="right" alt="Appstore" padding="4px" width="130px" src="https://files.cozycloud.cc/cozy-mjml/twake-appstore-${locale}.png" href="https://apps.apple.com/${itunesLang}/developer/linagora/id1110867042"></mj-image>
           </mj-column>
           <mj-column width="50%">
-            <mj-image align="left" alt="Play Store" padding="4px" width="130px" src="https://files.cozycloud.cc/cozy-mjml/twake-playstore-${locale}.png" href="https://play.google.com/store/apps/developer?id=Cozy+Cloud${playParams}"></mj-image>
+            <mj-image align="left" alt="Play Store" padding="4px" width="130px" src="https://files.cozycloud.cc/cozy-mjml/twake-playstore-${locale}.png" href="https://play.google.com/store/apps/dev?id=8845244706987756601${playParams}"></mj-image>
           </mj-column>
           <mj-column width="100%">
-            <mj-image align="center" alt="Cozy Desktop" padding="4px" width="130px" src="https://files.cozycloud.cc/cozy-mjml/twake-desktop-${locale}.png" href="https://cozy.io/${locale}/download/#desktop"></mj-image>
+            <mj-image align="center" alt="Twake Desktop" padding="4px" width="130px" src="https://files.cozycloud.cc/cozy-mjml/twake-desktop-${locale}.png" href="https://twake.app/download/"></mj-image>
           </mj-column>
         </mj-group>
       </mj-section>`
@@ -98,7 +88,7 @@ class MJFooter extends core.BodyComponent {
       <mj-section padding="0">
         <mj-column>
           <mj-text align="center" font-size="12px">
-            <a href="https://cozy.io/${locale}/legal/" style="color:#5d6165;">${text}</a>
+            <a href="https://twake.app/en/terms-of-use/" style="color:#5d6165;">${text}</a>
           </mj-text>
         </mj-column>
       </mj-section>`
