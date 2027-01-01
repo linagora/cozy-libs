@@ -3,6 +3,33 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [0.12.0](https://github.com/linagora/cozy-libs/compare/rsbuild-config-cozy-app@0.11.1...rsbuild-config-cozy-app@0.12.0) (2027-01-01)
+
+
+### Bug Fixes
+
+* **rsbuild-config-cozy-app:** Upgrade @rsbuild/plugin-stylus to 2.1.1 ([8f48b73](https://github.com/linagora/cozy-libs/commit/8f48b732275359c9d233f29309d5170bb735481d))
+* **rsbuild-config-cozy-app:** Upgrade @rsbuild/plugin-svgr to 2.0.7 ([fa60118](https://github.com/linagora/cozy-libs/commit/fa6011871e068fa367bd291e752b9fd81559a56d))
+* **rsbuild-config-cozy-app:** Upgrade to Rsdoctor 2.0.5 ([2093aa1](https://github.com/linagora/cozy-libs/commit/2093aa139109ea8f48af99b906e69d0bfb367fe9))
+
+
+### Features
+
+* **rsbuild-config-cozy-app:** Require @rsbuild/core 2.4.0 ([58d2470](https://github.com/linagora/cozy-libs/commit/58d2470de0bc60cf9248eb4e40177c9387e3f3e4))
+
+
+### BREAKING CHANGES
+
+* **rsbuild-config-cozy-app:** the @rsbuild/core peer dependency now starts at 2.4.0.
+Apps must upgrade with `yarn up @rsbuild/core@^2.4.0` before upgrading
+rsbuild-config-cozy-app.
+
+Assisted-by: LLM
+
+
+
+
+
 ## [0.11.1](https://github.com/linagora/cozy-libs/compare/rsbuild-config-cozy-app@0.11.0...rsbuild-config-cozy-app@0.11.1) (2026-12-08)
 
 

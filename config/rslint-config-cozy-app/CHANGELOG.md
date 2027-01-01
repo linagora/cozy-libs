@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.3.2](https://github.com/linagora/cozy-libs/compare/rslint-config-cozy-app@0.3.1...rslint-config-cozy-app@0.3.2) (2027-01-01)
+
+
+### Bug Fixes
+
+* **rslint-config-cozy-app:** Accept rstack 0.11 ([04eedbc](https://github.com/linagora/cozy-libs/commit/04eedbc50de94edd0d4eefba77022261f998f1b7))
+
+
+
+
+
 ## [0.3.1](https://github.com/linagora/cozy-libs/compare/rslint-config-cozy-app@0.3.0...rslint-config-cozy-app@0.3.1) (2026-12-01)
 
 
